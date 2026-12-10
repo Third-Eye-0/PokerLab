@@ -5,6 +5,8 @@ a bet, how the number of opponents matters, and push or fold with a short stack.
 link to the page that goes deeper.
 """
 
+import contextlib
+import math
 from collections.abc import Callable
 
 import plotly.graph_objects as go
@@ -454,6 +456,14 @@ def opponents_form() -> None:
         )
 
 
+def normalise_cards(*keys: str) -> None:
+    """Rewrite card text such as "AsKs" (typed into a link) as "As Ks", the form the page
+    counts. Text that does not parse is left alone and reported further down."""
+    for key in keys:
+        with contextlib.suppress(ValueError):
+            st.session_state[key] = " ".join(cards_service.split(str(st.session_state[key])))
+
+
 st.title("Your hand")
 st.caption(
     "Pick your two cards, then the board if one has been dealt. Every number below follows "
@@ -461,6 +471,15 @@ st.caption(
 )
 notice.show()
 state.init(PAGE, DEFAULTS, CHOICES)
+state.clamp(
+    {
+        "y_opponents": (1, spots.MAX_OPPONENTS),
+        "y_pot": (1.0, math.inf),
+        "y_bet": (1.0, math.inf),
+        "y_stack": (1.0, spots.SHORT_STACK),
+    }
+)
+normalise_cards("y_hand", "y_board")
 cards.deck("y_hand", "y_board", "y_target")
 opponents_form()
 state.share(list(DEFAULTS))

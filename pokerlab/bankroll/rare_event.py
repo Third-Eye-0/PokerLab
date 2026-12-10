@@ -17,6 +17,12 @@ from pokerlab.bankroll.simulate import LOWER, first_passage, independent
 from pokerlab.bankroll.steps import Step
 
 
+class StepLimitError(RuntimeError):
+    """A tilted path had not reached ruin when the step limit ran out. Ruin is certain under
+    the tilted law, but with a weak drift a few paths take many times the mean number of
+    steps, so the estimate is withheld rather than biased."""
+
+
 @dataclass(frozen=True)
 class RareEventEstimate:
     """An importance-sampling estimate of a ruin probability, its standard error, the number of
@@ -45,7 +51,7 @@ def siegmund(
         independent(step.tilted(exponent)), np.full(paths, float(bankroll)), rng
     )
     if np.any(passage.state != LOWER):
-        raise RuntimeError("a tilted path did not reach ruin within the step limit")
+        raise StepLimitError("a tilted path did not reach ruin within the step limit")
     weight = np.exp(exponent * (passage.position - bankroll))
     return RareEventEstimate(
         float(weight.mean()),

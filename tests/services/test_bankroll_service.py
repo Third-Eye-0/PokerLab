@@ -90,3 +90,21 @@ def test_stake_policy() -> None:
 def test_invalid_input(call: object, message: str) -> None:
     with pytest.raises(ValueError, match=message):
         call()  # type: ignore[operator]
+
+
+@pytest.mark.parametrize(
+    ("win_rate", "deviation", "bankroll", "target"),
+    [(1.01, 152.4, 463.5, 1848.0), (0.188, 141.8, 385.2, None), (0.682, 171.1, 58.1, 213.0)],
+)
+def test_weak_drift_reports_the_formulas_instead_of_failing(
+    win_rate: float, deviation: float, bankroll: float, target: float | None
+) -> None:
+    """With a small win rate some tilted paths outrun the step limit; the report then
+    leaves out that simulated value rather than raising."""
+    report = ruin_report(WinRateInput(win_rate, deviation), bankroll, target=target)
+    assert 0 < report.point.diffusion < 1
+    for point in report.curve:
+        assert point.simulated is None or 0 <= point.simulated <= 1
+    if target is not None:
+        assert report.with_target is not None
+        assert report.with_target <= report.point.diffusion

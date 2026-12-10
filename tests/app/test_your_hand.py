@@ -4,6 +4,8 @@ from pathlib import Path
 
 from streamlit.testing.v1 import AppTest
 
+from pokerlab.services import spot_service as spots
+
 HOME = Path(__file__).resolve().parents[2] / "app" / "Home.py"
 
 
@@ -97,3 +99,26 @@ def test_four_colour_deck_labels() -> None:
     assert app.button(key="y_target_Ac").label == ":green[A♣]"
     assert app.button(key="y_target_Kd").label == ":blue[K♦]"
     assert app.button(key="y_target_Ks").label == "K♠"
+
+
+def test_cards_typed_into_a_link_without_spaces_are_read() -> None:
+    """A shared link written by hand as ?y_hand=AsKs&y_board=JsTs2h opens the analysis."""
+    app = AppTest.from_file(str(HOME), default_timeout=240)
+    app.query_params["y_hand"] = "AsKs"
+    app.query_params["y_board"] = "JsTs2h"
+    app = app.run()
+    assert not app.exception
+    assert app.session_state["y_hand"] == "As Ks"
+    assert app.session_state["y_board"] == "Js Ts 2h"
+    assert not any("Pick two cards" in info.value for info in app.info)
+    assert [m.value for m in app.metric][:4] == ["75.3%", "0.9%", "23.8%", "75.7%"]
+
+
+def test_out_of_range_numbers_in_a_link_go_to_the_nearest_end() -> None:
+    """?y_opponents=99&y_stack=500 gives 8 opponents and the largest stack, not the minimum."""
+    app = AppTest.from_file(str(HOME), default_timeout=240)
+    app.query_params.update({"y_hand": "As Ks", "y_opponents": "99", "y_stack": "500"})
+    app = app.run()
+    assert not app.exception
+    assert app.session_state["y_opponents"] == 8
+    assert app.session_state["y_stack"] == spots.SHORT_STACK

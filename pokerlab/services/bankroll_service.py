@@ -17,8 +17,15 @@ from scipy.special import ndtri
 from pokerlab.bankroll import kelly, posterior, ruin
 from pokerlab.bankroll.diffusion import WinRate, estimate
 from pokerlab.bankroll.lundberg import lundberg_bound, lundberg_exponent
-from pokerlab.bankroll.rare_event import siegmund
-from pokerlab.bankroll.simulate import LOWER, drawdowns, first_passage, independent, walk_paths
+from pokerlab.bankroll.rare_event import StepLimitError, siegmund
+from pokerlab.bankroll.simulate import (
+    CENSORED,
+    LOWER,
+    drawdowns,
+    first_passage,
+    independent,
+    walk_paths,
+)
 from pokerlab.bankroll.stake_policy import (
     DEFAULT_STAKES,
     Stake,
@@ -140,8 +147,12 @@ def _point(
         drift = -resolved.step.tilted(exponent).mean
         if paths * bankroll / drift <= MAX_TILTED_STEPS:
             rng = np.random.default_rng(np.random.SeedSequence(seed, spawn_key=(60, key)))
-            result = siegmund(resolved.step, bankroll, paths, rng)
-            simulated, error = result.estimate, result.se
+            try:
+                result = siegmund(resolved.step, bankroll, paths, rng)
+            except StepLimitError:
+                pass  # a path outran the step limit: report the formulas without simulation
+            else:
+                simulated, error = result.estimate, result.se
     return RuinPoint(bankroll, ruin.ruin_probability(rate, bankroll), bound, simulated, error)
 
 
@@ -185,8 +196,9 @@ def ruin_report(
             exits = first_passage(
                 independent(resolved.step), np.full(paths, bankroll), rng, upper=target
             )
-            walked = float(np.mean(exits.state == LOWER))
-            walked_se = math.sqrt(walked * (1 - walked) / paths)
+            if not np.any(exits.state == CENSORED):  # every walk ended at a barrier
+                walked = float(np.mean(exits.state == LOWER))
+                walked_se = math.sqrt(walked * (1 - walked) / paths)
     needed = ruin.required_bankroll(rate, risk) if rate.mu > 0 else None
     predictive = winner = None
     if resolved.hands is not None:

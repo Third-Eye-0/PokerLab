@@ -98,3 +98,9 @@ def test_suited_and_offsuit_partition_a_class() -> None:
 def test_bad_ranges_rejected(bad: str) -> None:
     with pytest.raises(ValueError, match=r"."):
         parse_range(bad)
+
+
+def test_duplicate_card_is_named_in_the_error() -> None:
+    """The message names the card ("As"), not its internal index."""
+    with pytest.raises(ValueError, match="duplicate card As"):
+        cards_to_mask([51, 51])

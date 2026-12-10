@@ -61,6 +61,15 @@ def init(page: str, defaults: Mapping[str, object], choices: Choices | None = No
         st.session_state[key] = value
 
 
+def clamp(bounds: Mapping[str, tuple[float, float]]) -> None:
+    """Bring numbers typed into a link inside their widget's range: Streamlit would
+    otherwise replace a value such as ``y_stack=500`` by the minimum, not the nearest end."""
+    for key, (low, high) in bounds.items():
+        value = st.session_state.get(key)
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            st.session_state[key] = type(value)(min(max(value, low), high))
+
+
 def values(keys: Sequence[str]) -> dict[str, str]:
     """The given widgets' current values, encoded as URL text."""
     return {k: _encode(st.session_state[k]) for k in keys if k in st.session_state}

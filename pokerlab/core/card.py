@@ -51,7 +51,8 @@ def cards_to_mask(cards: Iterable[int]) -> int:
     for card in cards:
         bit = 1 << check_card(card)
         if mask & bit:
-            raise ValueError(f"duplicate card {card}")
+            name = "23456789TJQKA"[card // NUM_SUITS] + "cdhs"[card % NUM_SUITS]
+            raise ValueError(f"duplicate card {name}")
         mask |= bit
     return mask
 

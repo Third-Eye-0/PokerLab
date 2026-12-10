@@ -13,13 +13,17 @@ ground truth, and 25 reproducible experiments report how well each one works.
 > not connect to, read from or assist play on live poker sites, and it must never be used
 > for real-time assistance in live online games, which most sites prohibit.
 
+![Demo: picking ace-king of spades and a jack-ten-two flop, reading the chances, the next card and the final hand, changing the bet, then the Tournament and Bankroll pages](docs/screenshots/demo.gif)
+
+*A 50-second tour of the running app ([MP4 version](docs/screenshots/demo.mp4)).*
+
 ## Quick start
 
 Requires [uv](https://docs.astral.sh/uv/) (on macOS: `brew install uv`), which installs the
 pinned Python and the locked dependencies.
 
 ```sh
-git clone <repository-url> PokerLab
+git clone https://github.com/Third-Eye-0/PokerLab.git
 cd PokerLab
 uv sync
 uv run streamlit run app/Home.py
@@ -55,8 +59,32 @@ calculation on some pages takes up to a minute while code compiles and caches bu
 | Experiments | Run any registered experiment and download its output |
 | Reference | Searchable list of every formula |
 
-Inputs are kept in the page address and can be saved as named scenarios. To try Hand
-Review without files of your own, load the bundled simulated sample.
+Inputs are kept in the page address and can be saved as named scenarios. A link such as
+<http://localhost:8501/?y_hand=AsKs&y_board=JsTs2h> opens Your hand with ace-king of spades
+on a jack-ten-two flop. To try Hand Review without files of your own, load the bundled
+simulated sample.
+
+### Screenshots
+
+![The Your hand page: ace-king of spades on a jack-ten-two flop, with win, split and lose chances and a chart of what each possible next card does](docs/screenshots/your-hand.png)
+
+| | |
+| --- | --- |
+| ![What the next card does and the hand you end with, counted exactly](docs/screenshots/your-hand-next-card.png) | ![Risk of ruin from the diffusion formula, the Lundberg bound and simulation, with simulated bankroll paths](docs/screenshots/bankroll.png) |
+| **Your hand:** the equity after every possible turn card and the chance of each final hand | **Bankroll and Risk:** risk of ruin three ways, and simulated bankroll paths |
+| ![CFR exploitability falling with iterations, and the value converging to the linear programme's](docs/screenshots/strategy-lab.png) | ![Prize equities and the risk premium of calling an all-in near the money](docs/screenshots/tournament.png) |
+| **Strategy Lab:** CFR converging to the equilibrium of Kuhn poker, checked against a linear programme | **Tournament (ICM):** prize equity, risk premium and bubble factor of an all-in call |
+
+## How it is checked
+
+- Every numerical routine is tested against an independent ground truth: exact
+  enumeration, closed-form results, published values or a second method.
+- Property-based tests (Hypothesis) check invariants on random inputs, such as the hand
+  evaluator's symmetries and ICM equities summing to the prize pool; other tests check that
+  equity averages to today's value over every possible next card.
+- App tests open every page with default, edge and invalid inputs; bad input is explained
+  on the page, never shown as a crash.
+- All randomness uses seeded NumPy generators, so every result can be reproduced.
 
 ## Using the engines from Python
 

@@ -297,6 +297,7 @@ the navigation on deep links.
 | `report/figures/` | 76 figure files (PDF and SVG) | experiments |
 | `report/results/` | CSV tables and one JSON provenance record per experiment | experiments |
 | `docs/derivations.tex` | Proofs of the identities used | hand-written |
+| `docs/screenshots/` | App screenshots and the demo shown in the README: `your-hand.png`, `your-hand-next-card.png`, `bankroll.png`, `strategy-lab.png`, `tournament.png`, `demo.gif` (50-second tour) and `demo.mp4` (the same tour as video) | captured from the running app |
 | `notebooks/E*.ipynb` | One notebook per experiment: stored run, tables, figures, optional rerun | `notebooks/make_notebooks.py` |
 | `notebooks/make_notebooks.py` | Notebook generator | – |
 
