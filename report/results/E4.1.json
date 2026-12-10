@@ -1,0 +1,48 @@
+{
+  "experiment": "E4.1",
+  "seed": 20261205,
+  "parameters": {
+    "mean": 0.6,
+    "variance": 36.0,
+    "supports": [
+      [
+        3,
+        32
+      ],
+      [
+        4,
+        17
+      ],
+      [
+        9,
+        8
+      ],
+      [
+        17,
+        4
+      ],
+      [
+        32,
+        3
+      ]
+    ]
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:31:00+00:00",
+  "runtime_seconds": 0.04,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "diffusion_over_exact_range": [
+      0.323451341528587,
+      30.597518112103923
+    ],
+    "smallest_bound_over_exact": 1.00868842099688
+  },
+  "files": [
+    "figures/E4.1_ruin_accuracy.pdf",
+    "figures/E4.1_ruin_accuracy.svg",
+    "results/E4.1_ruin.csv"
+  ]
+}

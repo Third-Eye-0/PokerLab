@@ -1,0 +1,627 @@
+{
+  "experiment": "E2.1",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "players": 40,
+    "train_sizes": [
+      10,
+      25,
+      50,
+      100,
+      200,
+      400
+    ],
+    "test_hands": 200,
+    "calibration_replicates": 3000,
+    "reliability_train": 2000,
+    "reliability_test": 500,
+    "change_players": 100,
+    "change_segment": 300,
+    "hazard": 0.005,
+    "window": 20,
+    "burn_in": 40,
+    "thresholds": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "pool": 300,
+    "seed": 20261205,
+    "raw_clip": 1e-06,
+    "statistics": [
+      "vpip",
+      "pfr",
+      "aggression"
+    ]
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:23:39+00:00",
+  "runtime_seconds": 51.68,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "aggregate": [
+      {
+        "statistic": "vpip",
+        "train_hands": 10,
+        "method": "raw frequency",
+        "log_loss": 0.8201507239203837,
+        "half_width": 0.038618865310158235,
+        "excess_over_hierarchical": 0.15350882595425905,
+        "excess_half_width": 0.03897313282794976,
+        "raw_contradiction_share": 0.011010361005787624
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 10,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6767830685938871,
+        "half_width": 0.0040062231698029084,
+        "excess_over_hierarchical": 0.010141170627762493,
+        "excess_half_width": 0.0038089364589663326,
+        "raw_contradiction_share": 0.011010361005787624
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 10,
+        "method": "hierarchical prior",
+        "log_loss": 0.6666418979661246,
+        "half_width": 0.003306722311726673,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.011010361005787624
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 25,
+        "method": "raw frequency",
+        "log_loss": 0.6658579341613079,
+        "half_width": 0.006175142941880105,
+        "excess_over_hierarchical": 0.011996411679704232,
+        "excess_half_width": 0.005669200750925346,
+        "raw_contradiction_share": 0.00022607385079125844
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 25,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6579708335622466,
+        "half_width": 0.003548330452702293,
+        "excess_over_hierarchical": 0.004109311080642919,
+        "excess_half_width": 0.0012294157965746153,
+        "raw_contradiction_share": 0.00022607385079125844
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 25,
+        "method": "hierarchical prior",
+        "log_loss": 0.6538615224816038,
+        "half_width": 0.003190414782206433,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.00022607385079125844
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 50,
+        "method": "raw frequency",
+        "log_loss": 0.6495530152805458,
+        "half_width": 0.0032314615460311926,
+        "excess_over_hierarchical": 0.00258532590318753,
+        "excess_half_width": 0.0006098596526001598,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 50,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6482479857034201,
+        "half_width": 0.003172634430406827,
+        "excess_over_hierarchical": 0.0012802963260619804,
+        "excess_half_width": 0.00046564553661803944,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 50,
+        "method": "hierarchical prior",
+        "log_loss": 0.646967689377358,
+        "half_width": 0.0030388559411841875,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 100,
+        "method": "raw frequency",
+        "log_loss": 0.6442934931286018,
+        "half_width": 0.003006319655309539,
+        "excess_over_hierarchical": 0.0007593992838375955,
+        "excess_half_width": 0.00034584836851855774,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 100,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6439523972870198,
+        "half_width": 0.0029830506611859416,
+        "excess_over_hierarchical": 0.00041830344225559274,
+        "excess_half_width": 0.00027196768029606175,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 100,
+        "method": "hierarchical prior",
+        "log_loss": 0.6435340938447641,
+        "half_width": 0.002880903694111174,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 200,
+        "method": "raw frequency",
+        "log_loss": 0.6409751006605369,
+        "half_width": 0.002972709294853721,
+        "excess_over_hierarchical": 0.0001603501349165315,
+        "excess_half_width": 0.00012783542634648177,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 200,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6409012985975449,
+        "half_width": 0.0029630843218896473,
+        "excess_over_hierarchical": 8.654807192444898e-05,
+        "excess_half_width": 0.00010322138875435501,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 200,
+        "method": "hierarchical prior",
+        "log_loss": 0.6408147505256202,
+        "half_width": 0.0029286543541638065,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 400,
+        "method": "raw frequency",
+        "log_loss": 0.6396392115361194,
+        "half_width": 0.002989685046110251,
+        "excess_over_hierarchical": 3.6942812877260864e-05,
+        "excess_half_width": 5.632062477168185e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 400,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6396208116699554,
+        "half_width": 0.0029847444747332502,
+        "excess_over_hierarchical": 1.8542946713188495e-05,
+        "excess_half_width": 4.678359670860366e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "vpip",
+        "train_hands": 400,
+        "method": "hierarchical prior",
+        "log_loss": 0.6396022687232423,
+        "half_width": 0.0029687705101736936,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 10,
+        "method": "raw frequency",
+        "log_loss": 0.8430219142558814,
+        "half_width": 0.034688907784664234,
+        "excess_over_hierarchical": 0.31332010120757786,
+        "excess_half_width": 0.034691442661467356,
+        "raw_contradiction_share": 0.02754779459441325
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 10,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5419716462518784,
+        "half_width": 0.004784334906013871,
+        "excess_over_hierarchical": 0.012269833203575109,
+        "excess_half_width": 0.0023357350219793045,
+        "raw_contradiction_share": 0.02754779459441325
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 10,
+        "method": "hierarchical prior",
+        "log_loss": 0.5297018130483033,
+        "half_width": 0.0045636654211211455,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.02754779459441325
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 25,
+        "method": "raw frequency",
+        "log_loss": 0.5730137965093967,
+        "half_width": 0.012694790548865654,
+        "excess_over_hierarchical": 0.05603707291022718,
+        "excess_half_width": 0.01308265401460701,
+        "raw_contradiction_share": 0.0047883314609851405
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 25,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5203213799644959,
+        "half_width": 0.004027479933002496,
+        "excess_over_hierarchical": 0.0033446563653264224,
+        "excess_half_width": 0.0010710680114259285,
+        "raw_contradiction_share": 0.0047883314609851405
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 25,
+        "method": "hierarchical prior",
+        "log_loss": 0.5169767235991695,
+        "half_width": 0.003888884905913686,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0047883314609851405
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 50,
+        "method": "raw frequency",
+        "log_loss": 0.519903679554027,
+        "half_width": 0.0050919700172472,
+        "excess_over_hierarchical": 0.009485518411681545,
+        "excess_half_width": 0.003573966259521258,
+        "raw_contradiction_share": 0.0006063523221813974
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 50,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5118917512169522,
+        "half_width": 0.003970933620956181,
+        "excess_over_hierarchical": 0.0014735900746065862,
+        "excess_half_width": 0.0004939222113957211,
+        "raw_contradiction_share": 0.0006063523221813974
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 50,
+        "method": "hierarchical prior",
+        "log_loss": 0.5104181611423456,
+        "half_width": 0.00386038864205411,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0006063523221813974
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 100,
+        "method": "raw frequency",
+        "log_loss": 0.5073011559301382,
+        "half_width": 0.004025221862526146,
+        "excess_over_hierarchical": 0.0010611758567572534,
+        "excess_half_width": 0.0004080569470865217,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 100,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5066771893316472,
+        "half_width": 0.003980016051001193,
+        "excess_over_hierarchical": 0.0004372092582661376,
+        "excess_half_width": 0.00019977250149054923,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 100,
+        "method": "hierarchical prior",
+        "log_loss": 0.506239980073381,
+        "half_width": 0.003933028273829319,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 200,
+        "method": "raw frequency",
+        "log_loss": 0.5040801693461324,
+        "half_width": 0.0038449677491893194,
+        "excess_over_hierarchical": 0.0002910179542565172,
+        "excess_half_width": 0.00014938721386618866,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 200,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5039107905731417,
+        "half_width": 0.003818134391622323,
+        "excess_over_hierarchical": 0.00012163918126581649,
+        "excess_half_width": 8.630562164525024e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 200,
+        "method": "hierarchical prior",
+        "log_loss": 0.5037891513918759,
+        "half_width": 0.0038057699420866627,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 400,
+        "method": "raw frequency",
+        "log_loss": 0.5028878768605192,
+        "half_width": 0.003808192164137051,
+        "excess_over_hierarchical": 9.740104029441846e-05,
+        "excess_half_width": 5.995557942423813e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 400,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.5028247212852907,
+        "half_width": 0.0037986218504674867,
+        "excess_over_hierarchical": 3.4245465065848206e-05,
+        "excess_half_width": 3.753831518511902e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "pfr",
+        "train_hands": 400,
+        "method": "hierarchical prior",
+        "log_loss": 0.5027904758202247,
+        "half_width": 0.0037964555053783696,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 10,
+        "method": "raw frequency",
+        "log_loss": 1.5874166555618057,
+        "half_width": 0.09094049447475593,
+        "excess_over_hierarchical": 0.9317787649493581,
+        "excess_half_width": 0.08863120522110528,
+        "raw_contradiction_share": 0.07611317366205998
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 10,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.673988343936213,
+        "half_width": 0.005226087530299458,
+        "excess_over_hierarchical": 0.018350453323765437,
+        "excess_half_width": 0.0029989712066141572,
+        "raw_contradiction_share": 0.07611317366205998
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 10,
+        "method": "hierarchical prior",
+        "log_loss": 0.6556378906124477,
+        "half_width": 0.004986961825867647,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.07611317366205998
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 25,
+        "method": "raw frequency",
+        "log_loss": 0.7854054667529387,
+        "half_width": 0.042549779768244145,
+        "excess_over_hierarchical": 0.14416085927001412,
+        "excess_half_width": 0.04216441491114062,
+        "raw_contradiction_share": 0.010389749574405855
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 25,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6518371615771559,
+        "half_width": 0.004459544796522697,
+        "excess_over_hierarchical": 0.010592554094231328,
+        "excess_half_width": 0.0018224367775274573,
+        "raw_contradiction_share": 0.010389749574405855
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 25,
+        "method": "hierarchical prior",
+        "log_loss": 0.6412446074829247,
+        "half_width": 0.003404999436312763,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.010389749574405855
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 50,
+        "method": "raw frequency",
+        "log_loss": 0.6449190656524485,
+        "half_width": 0.008031174756625422,
+        "excess_over_hierarchical": 0.01310255823066627,
+        "excess_half_width": 0.006478128238764752,
+        "raw_contradiction_share": 0.0004488203469514092
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 50,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6354319021968976,
+        "half_width": 0.0035540991520301244,
+        "excess_over_hierarchical": 0.003615394775115277,
+        "excess_half_width": 0.0011077311276715155,
+        "raw_contradiction_share": 0.0004488203469514092
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 50,
+        "method": "hierarchical prior",
+        "log_loss": 0.6318165074217822,
+        "half_width": 0.0032042385691426387,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0004488203469514092
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 100,
+        "method": "raw frequency",
+        "log_loss": 0.6271009996334596,
+        "half_width": 0.002869237507652155,
+        "excess_over_hierarchical": 0.002223996154845113,
+        "excess_half_width": 0.0005624934358172801,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 100,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.625989809263748,
+        "half_width": 0.0028283283472963407,
+        "excess_over_hierarchical": 0.001112805785133412,
+        "excess_half_width": 0.0003875340888321031,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 100,
+        "method": "hierarchical prior",
+        "log_loss": 0.6248770034786144,
+        "half_width": 0.0027471406893542637,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 200,
+        "method": "raw frequency",
+        "log_loss": 0.6211712823403222,
+        "half_width": 0.002867987249408463,
+        "excess_over_hierarchical": 0.00048230036335126977,
+        "excess_half_width": 0.00027363896954549606,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 200,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6209502999201308,
+        "half_width": 0.0028485152306670326,
+        "excess_over_hierarchical": 0.0002613179431599925,
+        "excess_half_width": 0.00021469951846205844,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 200,
+        "method": "hierarchical prior",
+        "log_loss": 0.6206889819769709,
+        "half_width": 0.0028133956370037703,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 400,
+        "method": "raw frequency",
+        "log_loss": 0.6188601407973116,
+        "half_width": 0.0027732174592974613,
+        "excess_over_hierarchical": 0.00011487571880501498,
+        "excess_half_width": 0.000102546934606017,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 400,
+        "method": "uniform prior Beta(1,1)",
+        "log_loss": 0.6188097375041662,
+        "half_width": 0.002760717886293196,
+        "excess_over_hierarchical": 6.447242565965627e-05,
+        "excess_half_width": 8.166713152648544e-05,
+        "raw_contradiction_share": 0.0
+      },
+      {
+        "statistic": "aggression",
+        "train_hands": 400,
+        "method": "hierarchical prior",
+        "log_loss": 0.6187452650785067,
+        "half_width": 0.002731315491021363,
+        "excess_over_hierarchical": 0.0,
+        "excess_half_width": 0.0,
+        "raw_contradiction_share": 0.0
+      }
+    ],
+    "hierarchical_calibration": [
+      {
+        "parameter": "alpha",
+        "truth": 6.0,
+        "mean_estimate": 6.08969012494044,
+        "sd_estimate": 0.5460566583428907,
+        "mean_se": 0.5370986733140111,
+        "z_mean": 0.059078754502380766,
+        "z_sd": 1.0007966256130518,
+        "coverage_2se": 0.9533333333333334,
+        "coverage_low": 0.945188493546841,
+        "coverage_high": 0.9603186836088636,
+        "replicates": 3000
+      },
+      {
+        "parameter": "beta",
+        "truth": 14.0,
+        "mean_estimate": 14.203562044973825,
+        "sd_estimate": 1.3020404351254713,
+        "mean_se": 1.2751517428402668,
+        "z_mean": 0.050795082367626906,
+        "z_sd": 1.0033764455126277,
+        "coverage_2se": 0.9546666666666667,
+        "coverage_low": 0.9466230198313007,
+        "coverage_high": 0.961547413727803,
+        "replicates": 3000
+      }
+    ]
+  },
+  "files": [
+    "figures/E2.1_shrinkage.pdf",
+    "figures/E2.1_shrinkage.svg",
+    "results/E2.1_by_replicate.csv",
+    "results/E2.1_hierarchical_calibration.csv",
+    "results/E2.1_summary.csv"
+  ]
+}

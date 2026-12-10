@@ -1,0 +1,20 @@
+# Streamlit settings for `streamlit run app/Home.py`: colours of the theme and a server
+# that listens only on this computer.
+[theme]
+primaryColor = "#0072B2"
+
+[theme.light]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F5F7"
+textColor = "#1A1A1A"
+
+[theme.dark]
+backgroundColor = "#111417"
+secondaryBackgroundColor = "#1C2126"
+textColor = "#E8EAED"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"

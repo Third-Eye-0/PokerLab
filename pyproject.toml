@@ -1,0 +1,86 @@
+# Package metadata, dependencies (installed by `uv sync`) and the settings of pytest, Ruff
+# and mypy. Exact versions are pinned in uv.lock.
+[project]
+name = "pokerlab"
+version = "0.1.0"
+description = "Stochastic modelling, Monte Carlo methods and equilibrium computation for decisions under uncertainty."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Varun A L" }]
+requires-python = ">=3.11"
+dependencies = [
+    "alembic",
+    "joblib>=1.6.0",
+    "kaleido>=1.5.2",
+    "numba",
+    "numpy",
+    "pandas",
+    "plotly",
+    "scikit-learn",
+    "scipy",
+    "sqlalchemy>=2.0",
+    "streamlit",
+]
+
+[dependency-groups]
+dev = [
+    "hypothesis",
+    "ipykernel",
+    "mypy",
+    "nbclient",
+    "nbformat",
+    "pandas-stubs",
+    "pre-commit",
+    "pytest",
+    "ruff",
+    "scipy-stubs",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["pokerlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--strict-markers", "--strict-config", "--import-mode=importlib"]
+filterwarnings = ["error"]
+xfail_strict = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "SIM", "TID", "NPY", "RUF", "PT", "D1"]
+# D1: every public module, class, method and function has a docstring; __init__ and magic
+# methods are described by their class. Tests are named for what they check.
+ignore = ["D105", "D107"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"streamlit".msg = "pokerlab/ must never import Streamlit (layering rule, see CONTRIBUTING.md)."
+"random".msg = "Use numpy.random.Generator with an explicit seed."
+
+[tool.ruff.lint.per-file-ignores]
+"app/**" = ["TID251", "N999"]
+"tests/app/**" = ["TID251", "D1"]
+"tests/**" = ["D1"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["pokerlab", "app", "tests", "report", "notebooks"]
+explicit_package_bases = true
+
+[[tool.mypy.overrides]]
+# nbformat is only partly annotated.
+module = ["notebooks.*", "tests.experiments.test_notebooks"]
+disallow_untyped_calls = false
+
+[[tool.mypy.overrides]]
+module = ["joblib", "nbclient.*", "nbformat.*", "plotly.*", "sklearn.*"]
+ignore_missing_imports = true

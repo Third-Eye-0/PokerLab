@@ -1,0 +1,7 @@
+subset,first,second,difference,half_width
+did not fold,"boosting, all cards","parametric, fitted per player",-0.01304635654,0.004313798283
+shown down,"boosting, all cards","parametric, fitted per player",-0.01153795377,0.005093198544
+did not fold,"boosting, all cards","boosting, showdowns only",0.1518852439,0.005850414561
+shown down,"boosting, all cards","boosting, showdowns only",0.1774644611,0.007136644402
+did not fold,true parametric model,"boosting, all cards",0.0281098396,0.003674875025
+shown down,true parametric model,"boosting, all cards",0.02680528254,0.004309849072

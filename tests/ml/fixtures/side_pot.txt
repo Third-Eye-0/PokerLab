@@ -1,0 +1,35 @@
+PokerStars Hand #1001:  Hold'em No Limit ($1/$2 USD) - 2024/01/05 12:00:00 ET
+Table 'Fixture' 6-max Seat #1 is the button
+Seat 1: Anna ($50 in chips)
+Seat 2: Boris Q: Public ($200 in chips)
+Seat 3: Clara ($200 in chips)
+Boris Q: Public: posts small blind $1
+Clara: posts big blind $2
+*** HOLE CARDS ***
+Dealt to Clara [7c 7d]
+Anna: raises $4 to $6
+Boris Q: Public: calls $5
+Clara said, "gl"
+Clara: calls $4
+*** FLOP *** [Ah 7h 2s]
+Boris Q: Public: bets $60
+Clara: calls $60
+Anna: calls $44 and is all-in
+*** TURN *** [Ah 7h 2s] [Kd]
+Boris Q: Public: checks
+Clara: checks
+*** RIVER *** [Ah 7h 2s Kd] [3c]
+Boris Q: Public: checks
+Clara: checks
+*** SHOW DOWN ***
+Boris Q: Public: shows [As Ks] (two pair, Aces and Kings)
+Clara: mucks hand
+Boris Q: Public collected $32 from side pot
+Anna: shows [Ad Ac] (three of a kind, Aces)
+Anna collected $147 from main pot
+*** SUMMARY ***
+Total pot $182 Main pot $150. Side pot $32. | Rake $3
+Board [Ah 7h 2s Kd 3c]
+Seat 1: Anna (button) showed [Ad Ac] and won ($147) with three of a kind, Aces
+Seat 2: Boris Q: Public (small blind) showed [As Ks] and won ($32) with two pair
+Seat 3: Clara (big blind) mucked [7c 7d]

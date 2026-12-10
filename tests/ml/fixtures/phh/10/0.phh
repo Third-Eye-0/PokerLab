@@ -1,0 +1,8 @@
+variant = 'NT'
+antes = [0, 0, 0]
+blinds_or_straddles = [5, 10, 0]
+min_bet = 10
+starting_stacks = [1000, 1000, 1000]
+actions = ['d dh p1 7c2d', 'd dh p2 9h8h', 'd dh p3 KdQd', 'p3 cbr 25', 'p1 f', 'p2 cc', 'd db Ts6h2s', 'p2 cc', 'p3 cbr 30', 'p2 sm']
+players = ['Ann', 'Bob', 'Cid']
+finishing_stacks = [995, 975, 1030]

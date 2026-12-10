@@ -1,0 +1,1627 @@
+task,features,model,variant,class,forecast,observed
+fold,public,logistic regression,raw,continue,0.360455558,0.4247104247
+fold,public,logistic regression,raw,continue,0.4539784676,0.444980695
+fold,public,logistic regression,raw,continue,0.4984242617,0.5048262548
+fold,public,logistic regression,raw,continue,0.5350042375,0.5217391304
+fold,public,logistic regression,raw,continue,0.5911188835,0.6013513514
+fold,public,logistic regression,raw,continue,0.6330912829,0.6206563707
+fold,public,logistic regression,raw,continue,0.6882859081,0.6995169082
+fold,public,logistic regression,raw,continue,0.730027264,0.7364864865
+fold,public,logistic regression,raw,continue,0.7588465611,0.7287644788
+fold,public,logistic regression,raw,continue,0.7827466768,0.7951690821
+fold,public,logistic regression,raw,continue,0.8049599687,0.7876447876
+fold,public,logistic regression,raw,continue,0.8191843463,0.8127413127
+fold,public,logistic regression,raw,continue,0.8377366031,0.8405797101
+fold,public,logistic regression,raw,continue,0.8651967823,0.8832046332
+fold,public,logistic regression,raw,continue,0.9162681404,0.8909266409
+fold,public,logistic regression,raw,fold,0.08373185963,0.1090733591
+fold,public,logistic regression,raw,fold,0.1348032177,0.1167953668
+fold,public,logistic regression,raw,fold,0.1622748077,0.1592664093
+fold,public,logistic regression,raw,fold,0.1808221568,0.1874396135
+fold,public,logistic regression,raw,fold,0.1950400313,0.2123552124
+fold,public,logistic regression,raw,fold,0.217264688,0.2046332046
+fold,public,logistic regression,raw,fold,0.241165155,0.2714975845
+fold,public,logistic regression,raw,fold,0.269972736,0.2635135135
+fold,public,logistic regression,raw,fold,0.3117382968,0.3001930502
+fold,public,logistic regression,raw,fold,0.366937817,0.3797101449
+fold,public,logistic regression,raw,fold,0.4088811165,0.3986486486
+fold,public,logistic regression,raw,fold,0.4650108438,0.4787644788
+fold,public,logistic regression,raw,fold,0.5015959854,0.4946859903
+fold,public,logistic regression,raw,fold,0.5460215324,0.555019305
+fold,public,logistic regression,raw,fold,0.639544442,0.5752895753
+fold,public,logistic regression,isotonic,continue,0.4140367652,0.4239130435
+fold,public,logistic regression,isotonic,continue,0.4417054994,0.4786418401
+fold,public,logistic regression,isotonic,continue,0.5073680925,0.5119402985
+fold,public,logistic regression,isotonic,continue,0.5963990064,0.5981595092
+fold,public,logistic regression,isotonic,continue,0.6503973536,0.6270553064
+fold,public,logistic regression,isotonic,continue,0.7228370218,0.7285714286
+fold,public,logistic regression,isotonic,continue,0.7645383163,0.7424242424
+fold,public,logistic regression,isotonic,continue,0.8150394178,0.7992760777
+fold,public,logistic regression,isotonic,continue,0.8333025444,0.7952755906
+fold,public,logistic regression,isotonic,continue,0.8515520185,0.8375451264
+fold,public,logistic regression,isotonic,continue,0.8869867611,0.8920510304
+fold,public,logistic regression,isotonic,continue,0.9201498495,0.8981693364
+fold,public,logistic regression,isotonic,fold,0.08761503682,0.1129394166
+fold,public,logistic regression,isotonic,fold,0.1303509492,0.1193124368
+fold,public,logistic regression,isotonic,fold,0.1552702779,0.1685393258
+fold,public,logistic regression,isotonic,fold,0.1849558507,0.2009868421
+fold,public,logistic regression,isotonic,fold,0.223255814,0.2478070175
+fold,public,logistic regression,isotonic,fold,0.2703052726,0.2693166592
+fold,public,logistic regression,isotonic,fold,0.3311391531,0.3456561922
+fold,public,logistic regression,isotonic,fold,0.3819255403,0.3903467666
+fold,public,logistic regression,isotonic,fold,0.4882183188,0.4859943978
+fold,public,logistic regression,isotonic,fold,0.5563011085,0.5158501441
+fold,public,logistic regression,isotonic,fold,0.5649075516,0.5594573025
+fold,public,logistic regression,isotonic,fold,0.6206136511,0.5945512821
+fold,public,gradient boosting,raw,continue,0.4157779074,0.3877159309
+fold,public,gradient boosting,raw,continue,0.4790452328,0.4714424008
+fold,public,gradient boosting,raw,continue,0.5031833862,0.490403071
+fold,public,gradient boosting,raw,continue,0.5356805961,0.5027422303
+fold,public,gradient boosting,raw,continue,0.5857925701,0.5783505155
+fold,public,gradient boosting,raw,continue,0.6521531514,0.6524500907
+fold,public,gradient boosting,raw,continue,0.704782056,0.6866597725
+fold,public,gradient boosting,raw,continue,0.7505470497,0.7422779923
+fold,public,gradient boosting,raw,continue,0.7801523704,0.7722007722
+fold,public,gradient boosting,raw,continue,0.8004873573,0.7444649446
+fold,public,gradient boosting,raw,continue,0.8111106356,0.8139963168
+fold,public,gradient boosting,raw,continue,0.8204125501,0.8004268943
+fold,public,gradient boosting,raw,continue,0.8384319437,0.8550724638
+fold,public,gradient boosting,raw,continue,0.8712850709,0.8829084042
+fold,public,gradient boosting,raw,continue,0.9137527802,0.9230009872
+fold,public,gradient boosting,raw,fold,0.08741120217,0.07951356408
+fold,public,gradient boosting,raw,fold,0.1298454322,0.1166500499
+fold,public,gradient boosting,raw,fold,0.161577527,0.1447876448
+fold,public,gradient boosting,raw,fold,0.1802011582,0.1891117479
+fold,public,gradient boosting,raw,fold,0.1896754955,0.2024029575
+fold,public,gradient boosting,raw,fold,0.2002244777,0.254601227
+fold,public,gradient boosting,raw,fold,0.2198557696,0.2280193237
+fold,public,gradient boosting,raw,fold,0.2494529503,0.2577220077
+fold,public,gradient boosting,raw,fold,0.299113887,0.320361991
+fold,public,gradient boosting,raw,fold,0.3510498971,0.3450413223
+fold,public,gradient boosting,raw,fold,0.415865544,0.4170661553
+fold,public,gradient boosting,raw,fold,0.4674854849,0.5018726592
+fold,public,gradient boosting,raw,fold,0.4975993878,0.5158730159
+fold,public,gradient boosting,raw,fold,0.5211876062,0.5306122449
+fold,public,gradient boosting,raw,fold,0.5849335131,0.6112730807
+fold,public,gradient boosting,isotonic,continue,0.3881523885,0.3985793212
+fold,public,gradient boosting,isotonic,continue,0.4737216597,0.4812206573
+fold,public,gradient boosting,isotonic,continue,0.4890510949,0.4913448735
+fold,public,gradient boosting,isotonic,continue,0.5300489027,0.5238461538
+fold,public,gradient boosting,isotonic,continue,0.5923484124,0.6044098573
+fold,public,gradient boosting,isotonic,continue,0.6596340924,0.6533333333
+fold,public,gradient boosting,isotonic,continue,0.7245062346,0.7008547009
+fold,public,gradient boosting,isotonic,continue,0.7654558592,0.7563714903
+fold,public,gradient boosting,isotonic,continue,0.817510612,0.7908704883
+fold,public,gradient boosting,isotonic,continue,0.8329611036,0.8410138249
+fold,public,gradient boosting,isotonic,continue,0.9008229455,0.8926681784
+fold,public,gradient boosting,isotonic,continue,0.9398847302,0.9306625578
+fold,public,gradient boosting,isotonic,fold,0.06656979335,0.07898894155
+fold,public,gradient boosting,isotonic,fold,0.1536777184,0.1484084332
+fold,public,gradient boosting,isotonic,fold,0.1824590386,0.2089238845
+fold,public,gradient boosting,isotonic,fold,0.2340668011,0.2437128487
+fold,public,gradient boosting,isotonic,fold,0.2646196765,0.2758201701
+fold,public,gradient boosting,isotonic,fold,0.3091417728,0.3210649961
+fold,public,gradient boosting,isotonic,fold,0.3854543284,0.391598916
+fold,public,gradient boosting,isotonic,fold,0.419402112,0.4300111982
+fold,public,gradient boosting,isotonic,fold,0.5093062675,0.5057316251
+fold,public,gradient boosting,isotonic,fold,0.5209125475,0.5063788027
+fold,public,gradient boosting,isotonic,fold,0.5712584452,0.5704154002
+fold,public,gradient boosting,isotonic,fold,0.6551997613,0.6419294991
+fold,public,neural network,raw,continue,0.3794691128,0.388996139
+fold,public,neural network,raw,continue,0.4451066811,0.4623552124
+fold,public,neural network,raw,continue,0.5099700166,0.5231660232
+fold,public,neural network,raw,continue,0.5463715424,0.5053140097
+fold,public,neural network,raw,continue,0.5995637763,0.5569498069
+fold,public,neural network,raw,continue,0.6453100264,0.6303088803
+fold,public,neural network,raw,continue,0.704450937,0.6898550725
+fold,public,neural network,raw,continue,0.747970868,0.750965251
+fold,public,neural network,raw,continue,0.7772165893,0.7615830116
+fold,public,neural network,raw,continue,0.7992985413,0.7806763285
+fold,public,neural network,raw,continue,0.811138819,0.7741312741
+fold,public,neural network,raw,continue,0.8288244677,0.8243243243
+fold,public,neural network,raw,continue,0.8540468874,0.8405797101
+fold,public,neural network,raw,continue,0.8856597093,0.8745173745
+fold,public,neural network,raw,continue,0.9319079363,0.9295366795
+fold,public,neural network,raw,fold,0.06809206365,0.07046332046
+fold,public,neural network,raw,fold,0.1143402907,0.1254826255
+fold,public,neural network,raw,fold,0.1459660243,0.1592664093
+fold,public,neural network,raw,fold,0.1711869776,0.1758454106
+fold,public,neural network,raw,fold,0.188861181,0.2258687259
+fold,public,neural network,raw,fold,0.2007102107,0.2191119691
+fold,public,neural network,raw,fold,0.2227959855,0.238647343
+fold,public,neural network,raw,fold,0.252029132,0.249034749
+fold,public,neural network,raw,fold,0.2955740856,0.3098455598
+fold,public,neural network,raw,fold,0.3547220678,0.3700483092
+fold,public,neural network,raw,fold,0.4004362237,0.4430501931
+fold,public,neural network,raw,fold,0.4536450964,0.4951737452
+fold,public,neural network,raw,fold,0.4900484991,0.4763285024
+fold,public,neural network,raw,fold,0.5548933189,0.5376447876
+fold,public,neural network,raw,fold,0.6205308872,0.611003861
+fold,public,neural network,isotonic,continue,0.3805885751,0.3902968863
+fold,public,neural network,isotonic,continue,0.4536098604,0.5078895464
+fold,public,neural network,isotonic,continue,0.5029999088,0.5102167183
+fold,public,neural network,isotonic,continue,0.5176988555,0.5318181818
+fold,public,neural network,isotonic,continue,0.6089987294,0.5592705167
+fold,public,neural network,isotonic,continue,0.6769751653,0.6399383192
+fold,public,neural network,isotonic,continue,0.7246996138,0.7180925666
+fold,public,neural network,isotonic,continue,0.7509881423,0.7659906396
+fold,public,neural network,isotonic,continue,0.7675819573,0.7655016911
+fold,public,neural network,isotonic,continue,0.8161708619,0.7979854505
+fold,public,neural network,isotonic,continue,0.8276448561,0.8302718589
+fold,public,neural network,isotonic,continue,0.8330934178,0.8416988417
+fold,public,neural network,isotonic,continue,0.9184960641,0.9023517382
+fold,public,neural network,isotonic,continue,1,0.9375
+fold,public,neural network,isotonic,fold,0.06787767017,0.07415406767
+fold,public,neural network,isotonic,fold,0.1134675763,0.1472148541
+fold,public,neural network,isotonic,fold,0.1713505343,0.156895128
+fold,public,neural network,isotonic,fold,0.1825308204,0.2045344911
+fold,public,neural network,isotonic,fold,0.2324159021,0.2347629797
+fold,public,neural network,isotonic,fold,0.2490004023,0.233826968
+fold,public,neural network,isotonic,fold,0.2622699387,0.2660550459
+fold,public,neural network,isotonic,fold,0.3168368689,0.3408929837
+fold,public,neural network,isotonic,fold,0.3391286314,0.3916532905
+fold,public,neural network,isotonic,fold,0.4239125464,0.4595185996
+fold,public,neural network,isotonic,fold,0.4928386351,0.4956803456
+fold,public,neural network,isotonic,fold,0.5046156548,0.4733395697
+fold,public,neural network,isotonic,fold,0.5843539263,0.5666063894
+fold,public,neural network,isotonic,fold,0.6928439279,0.6386554622
+fold,public,"logistic, class-weighted (control)",raw,continue,0.1978764541,0.4266409266
+fold,public,"logistic, class-weighted (control)",raw,continue,0.2701874422,0.4469111969
+fold,public,"logistic, class-weighted (control)",raw,continue,0.3062789529,0.4951737452
+fold,public,"logistic, class-weighted (control)",raw,continue,0.3399778587,0.5333333333
+fold,public,"logistic, class-weighted (control)",raw,continue,0.3930717625,0.5936293436
+fold,public,"logistic, class-weighted (control)",raw,continue,0.4355479808,0.6187258687
+fold,public,"logistic, class-weighted (control)",raw,continue,0.4959686297,0.7043478261
+fold,public,"logistic, class-weighted (control)",raw,continue,0.5483486119,0.7297297297
+fold,public,"logistic, class-weighted (control)",raw,continue,0.5870133315,0.7268339768
+fold,public,"logistic, class-weighted (control)",raw,continue,0.6192761619,0.7971014493
+fold,public,"logistic, class-weighted (control)",raw,continue,0.6518199966,0.7915057915
+fold,public,"logistic, class-weighted (control)",raw,continue,0.6737499912,0.8079150579
+fold,public,"logistic, class-weighted (control)",raw,continue,0.7019170505,0.8396135266
+fold,public,"logistic, class-weighted (control)",raw,continue,0.7444587582,0.88996139
+fold,public,"logistic, class-weighted (control)",raw,continue,0.8318428812,0.8918918919
+fold,public,"logistic, class-weighted (control)",raw,fold,0.1681571188,0.1081081081
+fold,public,"logistic, class-weighted (control)",raw,fold,0.2555412418,0.11003861
+fold,public,"logistic, class-weighted (control)",raw,fold,0.2981012032,0.1602316602
+fold,public,"logistic, class-weighted (control)",raw,fold,0.3262589521,0.1922705314
+fold,public,"logistic, class-weighted (control)",raw,fold,0.3481800034,0.2084942085
+fold,public,"logistic, class-weighted (control)",raw,fold,0.3807393292,0.2027027027
+fold,public,"logistic, class-weighted (control)",raw,fold,0.4130023343,0.2734299517
+fold,public,"logistic, class-weighted (control)",raw,fold,0.4516513881,0.2702702703
+fold,public,"logistic, class-weighted (control)",raw,fold,0.5040637176,0.2963320463
+fold,public,"logistic, class-weighted (control)",raw,fold,0.564478018,0.3806763285
+fold,public,"logistic, class-weighted (control)",raw,fold,0.6069282375,0.4063706564
+fold,public,"logistic, class-weighted (control)",raw,fold,0.6600337501,0.4662162162
+fold,public,"logistic, class-weighted (control)",raw,fold,0.6937419864,0.5053140097
+fold,public,"logistic, class-weighted (control)",raw,fold,0.7298125578,0.5530888031
+fold,public,"logistic, class-weighted (control)",raw,fold,0.8021235459,0.5733590734
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.4158437395,0.428343949
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.4470453113,0.4936886396
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.5020520431,0.5155520995
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.5998762148,0.5852059925
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.612183293,0.6027874564
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.6473686704,0.6325543916
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.717528146,0.7221163012
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.7762798936,0.7417289221
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.8151629073,0.799591002
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.8488404586,0.844840962
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.9000995759,0.8881664499
+fold,public,"logistic, class-weighted (control)",isotonic,continue,0.9586678239,0.938697318
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.08675326164,0.1147540984
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.1346326574,0.1252408478
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.1842924446,0.2007684918
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.2188679245,0.2408088235
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.2660694062,0.2682044324
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.3395751945,0.3485436893
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.3778632162,0.3981841764
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.3932558423,0.4032753327
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.4957847254,0.489146165
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.5528483545,0.5084269663
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.5608555683,0.5479723046
+fold,public,"logistic, class-weighted (control)",isotonic,fold,0.6109519099,0.5970319635
+fold,with cards,logistic regression,raw,continue,0.04166064161,0.07528957529
+fold,with cards,logistic regression,raw,continue,0.1212592449,0.1496138996
+fold,with cards,logistic regression,raw,continue,0.2355531144,0.2355212355
+fold,with cards,logistic regression,raw,continue,0.3674558479,0.3352657005
+fold,with cards,logistic regression,raw,continue,0.4912136974,0.4835907336
+fold,with cards,logistic regression,raw,continue,0.6133016091,0.6158301158
+fold,with cards,logistic regression,raw,continue,0.7291099433,0.747826087
+fold,with cards,logistic regression,raw,continue,0.8140382006,0.8503861004
+fold,with cards,logistic regression,raw,continue,0.8809678507,0.9102316602
+fold,with cards,logistic regression,raw,continue,0.9300843897,0.9507246377
+fold,with cards,logistic regression,raw,continue,0.962917166,0.972007722
+fold,with cards,logistic regression,raw,continue,0.9833617434,0.9777992278
+fold,with cards,logistic regression,raw,continue,0.9946700498,0.9903381643
+fold,with cards,logistic regression,raw,continue,0.9992548994,0.999034749
+fold,with cards,logistic regression,raw,continue,0.9999903681,1
+fold,with cards,logistic regression,raw,fold,9.631890318e-06,0
+fold,with cards,logistic regression,raw,fold,0.0007451006293,0.0009652509653
+fold,with cards,logistic regression,raw,fold,0.005334147624,0.009652509653
+fold,with cards,logistic regression,raw,fold,0.01664498105,0.02222222222
+fold,with cards,logistic regression,raw,fold,0.037082834,0.02799227799
+fold,with cards,logistic regression,raw,fold,0.06993551983,0.04922779923
+fold,with cards,logistic regression,raw,fold,0.1190596761,0.08985507246
+fold,with cards,logistic regression,raw,fold,0.1859617994,0.1496138996
+fold,with cards,logistic regression,raw,fold,0.2709427232,0.2519305019
+fold,with cards,logistic regression,raw,fold,0.3867575655,0.3845410628
+fold,with cards,logistic regression,raw,fold,0.5087863026,0.5164092664
+fold,with cards,logistic regression,raw,fold,0.6326071947,0.6650579151
+fold,with cards,logistic regression,raw,fold,0.7645112244,0.7642512077
+fold,with cards,logistic regression,raw,fold,0.8787407551,0.8503861004
+fold,with cards,logistic regression,raw,fold,0.9583393584,0.9247104247
+fold,with cards,logistic regression,isotonic,continue,0.07697237228,0.08901251739
+fold,with cards,logistic regression,isotonic,continue,0.1381120421,0.1629834254
+fold,with cards,logistic regression,isotonic,continue,0.2360525022,0.2421383648
+fold,with cards,logistic regression,isotonic,continue,0.3298939924,0.3526405451
+fold,with cards,logistic regression,isotonic,continue,0.4980300014,0.4991273997
+fold,with cards,logistic regression,isotonic,continue,0.6543422638,0.6506550218
+fold,with cards,logistic regression,isotonic,continue,0.7716734061,0.7636195753
+fold,with cards,logistic regression,isotonic,continue,0.8514428187,0.8640350877
+fold,with cards,logistic regression,isotonic,continue,0.8887155628,0.9155672823
+fold,with cards,logistic regression,isotonic,continue,0.97184619,0.9576439444
+fold,with cards,logistic regression,isotonic,continue,0.9823788546,0.9825581395
+fold,with cards,logistic regression,isotonic,continue,0.9869869385,0.9796511628
+fold,with cards,logistic regression,isotonic,continue,0.9947703489,0.9929133858
+fold,with cards,logistic regression,isotonic,continue,0.9983475786,1
+fold,with cards,logistic regression,isotonic,continue,1,1
+fold,with cards,logistic regression,isotonic,fold,0.001145533908,0
+fold,with cards,logistic regression,isotonic,fold,0.0042370832,0.002610966057
+fold,with cards,logistic regression,isotonic,fold,0.0109420751,0.01824104235
+fold,with cards,logistic regression,isotonic,fold,0.01761865753,0.01739130435
+fold,with cards,logistic regression,isotonic,fold,0.02105263158,0.03625
+fold,with cards,logistic regression,isotonic,fold,0.0432404673,0.05056179775
+fold,with cards,logistic regression,isotonic,fold,0.1308455478,0.1035714286
+fold,with cards,logistic regression,isotonic,fold,0.1929152852,0.2116040956
+fold,with cards,logistic regression,isotonic,fold,0.2891196791,0.2921348315
+fold,with cards,logistic regression,isotonic,fold,0.389124191,0.3948598131
+fold,with cards,logistic regression,isotonic,fold,0.5728471699,0.5554842848
+fold,with cards,logistic regression,isotonic,fold,0.7256428437,0.7170154686
+fold,with cards,logistic regression,isotonic,fold,0.8064179407,0.8060606061
+fold,with cards,logistic regression,isotonic,fold,0.8895208823,0.8627906977
+fold,with cards,logistic regression,isotonic,fold,0.9383292589,0.9346938776
+fold,with cards,gradient boosting,raw,continue,0.07107801068,0.07142857143
+fold,with cards,gradient boosting,raw,continue,0.1407633288,0.1417550627
+fold,with cards,gradient boosting,raw,continue,0.2336122267,0.2241545894
+fold,with cards,gradient boosting,raw,continue,0.3545968034,0.3285163776
+fold,with cards,gradient boosting,raw,continue,0.4729842425,0.4985479187
+fold,with cards,gradient boosting,raw,continue,0.6049192977,0.6264367816
+fold,with cards,gradient boosting,raw,continue,0.7397525651,0.7446601942
+fold,with cards,gradient boosting,raw,continue,0.8432399831,0.839303001
+fold,with cards,gradient boosting,raw,continue,0.9033231226,0.9092664093
+fold,with cards,gradient boosting,raw,continue,0.941063568,0.947826087
+fold,with cards,gradient boosting,raw,continue,0.9663427721,0.9778206365
+fold,with cards,gradient boosting,raw,continue,0.9817867517,0.9903846154
+fold,with cards,gradient boosting,raw,continue,0.9886566385,0.996124031
+fold,with cards,gradient boosting,raw,continue,0.9925911903,0.9990338164
+fold,with cards,gradient boosting,raw,continue,0.9962890107,1
+fold,with cards,gradient boosting,raw,fold,0.003714716155,0
+fold,with cards,gradient boosting,raw,fold,0.007417898878,0.0009652509653
+fold,with cards,gradient boosting,raw,fold,0.011378006,0.003842459174
+fold,with cards,gradient boosting,raw,fold,0.01828280373,0.009699321048
+fold,with cards,gradient boosting,raw,fold,0.03368325508,0.02224371373
+fold,with cards,gradient boosting,raw,fold,0.0589522606,0.05212355212
+fold,with cards,gradient boosting,raw,fold,0.0966974977,0.09082125604
+fold,with cards,gradient boosting,raw,fold,0.1570189298,0.1597690087
+fold,with cards,gradient boosting,raw,fold,0.2613278382,0.2577220077
+fold,with cards,gradient boosting,raw,fold,0.3959049419,0.3740310078
+fold,with cards,gradient boosting,raw,fold,0.5272417747,0.5024108004
+fold,with cards,gradient boosting,raw,fold,0.6460708795,0.6733909702
+fold,with cards,gradient boosting,raw,fold,0.7668663064,0.7747572816
+fold,with cards,gradient boosting,raw,fold,0.8593176498,0.8579710145
+fold,with cards,gradient boosting,raw,fold,0.9289219893,0.9285714286
+fold,with cards,gradient boosting,isotonic,continue,0.04992206185,0.07067812798
+fold,with cards,gradient boosting,isotonic,continue,0.149931053,0.1615875266
+fold,with cards,gradient boosting,isotonic,continue,0.2438020955,0.2506912442
+fold,with cards,gradient boosting,isotonic,continue,0.3923515181,0.4149203688
+fold,with cards,gradient boosting,isotonic,continue,0.5529046668,0.5477239354
+fold,with cards,gradient boosting,isotonic,continue,0.6616354549,0.6685575365
+fold,with cards,gradient boosting,isotonic,continue,0.7855636096,0.7736916549
+fold,with cards,gradient boosting,isotonic,continue,0.8504454148,0.8643006263
+fold,with cards,gradient boosting,isotonic,continue,0.9145095109,0.9248
+fold,with cards,gradient boosting,isotonic,continue,0.9639096,0.9509345794
+fold,with cards,gradient boosting,isotonic,continue,0.9902846928,0.9844179652
+fold,with cards,gradient boosting,isotonic,continue,0.9957519116,0.9956873315
+fold,with cards,gradient boosting,isotonic,continue,1,0.9994697773
+fold,with cards,gradient boosting,isotonic,fold,0,0.0005302226935
+fold,with cards,gradient boosting,isotonic,fold,0.00424808836,0.004312668464
+fold,with cards,gradient boosting,isotonic,fold,0.008571428571,0.01411290323
+fold,with cards,gradient boosting,isotonic,fold,0.02313812715,0.03542780749
+fold,with cards,gradient boosting,isotonic,fold,0.04757353094,0.05496453901
+fold,with cards,gradient boosting,isotonic,fold,0.1263713581,0.1085942705
+fold,with cards,gradient boosting,isotonic,fold,0.1982575152,0.2024793388
+fold,with cards,gradient boosting,isotonic,fold,0.2522938448,0.2626262626
+fold,with cards,gradient boosting,isotonic,fold,0.4067915585,0.4055087988
+fold,with cards,gradient boosting,isotonic,fold,0.5823974054,0.5265700483
+fold,with cards,gradient boosting,isotonic,fold,0.7237495354,0.7248189598
+fold,with cards,gradient boosting,isotonic,fold,0.7946894259,0.8051724138
+fold,with cards,gradient boosting,isotonic,fold,0.894763775,0.8651452282
+fold,with cards,gradient boosting,isotonic,fold,0.9508347672,0.9349945829
+fold,with cards,neural network,raw,continue,0.04635585113,0.06467181467
+fold,with cards,neural network,raw,continue,0.1043788295,0.1361003861
+fold,with cards,neural network,raw,continue,0.192569078,0.2191119691
+fold,with cards,neural network,raw,continue,0.3051807014,0.3352657005
+fold,with cards,neural network,raw,continue,0.4369447907,0.4913127413
+fold,with cards,neural network,raw,continue,0.5801543119,0.6283783784
+fold,with cards,neural network,raw,continue,0.713492238,0.7429951691
+fold,with cards,neural network,raw,continue,0.8218736022,0.8561776062
+fold,with cards,neural network,raw,continue,0.8978414233,0.8928571429
+fold,with cards,neural network,raw,continue,0.9448625847,0.961352657
+fold,with cards,neural network,raw,continue,0.9724480417,0.9758687259
+fold,with cards,neural network,raw,continue,0.9872807317,0.9922779923
+fold,with cards,neural network,raw,continue,0.9947447994,0.9980676329
+fold,with cards,neural network,raw,continue,0.9983651877,0.999034749
+fold,with cards,neural network,raw,continue,0.9997759438,1
+fold,with cards,neural network,raw,fold,0.0002240561769,0
+fold,with cards,neural network,raw,fold,0.001634812293,0.0009652509653
+fold,with cards,neural network,raw,fold,0.005257921664,0.001930501931
+fold,with cards,neural network,raw,fold,0.01272375628,0.007729468599
+fold,with cards,neural network,raw,fold,0.02755195834,0.02413127413
+fold,with cards,neural network,raw,fold,0.0551567169,0.03861003861
+fold,with cards,neural network,raw,fold,0.1021846876,0.1072463768
+fold,with cards,neural network,raw,fold,0.1781263978,0.1438223938
+fold,with cards,neural network,raw,fold,0.2865709677,0.2567567568
+fold,with cards,neural network,raw,fold,0.4199112503,0.3719806763
+fold,with cards,neural network,raw,fold,0.5630552093,0.5086872587
+fold,with cards,neural network,raw,fold,0.6948766931,0.6640926641
+fold,with cards,neural network,raw,fold,0.8074822756,0.7816425121
+fold,with cards,neural network,raw,fold,0.8956211705,0.8638996139
+fold,with cards,neural network,raw,fold,0.9536441489,0.9353281853
+fold,with cards,neural network,isotonic,continue,0.05151230312,0.06934931507
+fold,with cards,neural network,isotonic,continue,0.1247512403,0.1427027027
+fold,with cards,neural network,isotonic,continue,0.204467617,0.2142857143
+fold,with cards,neural network,isotonic,continue,0.3568288218,0.3567251462
+fold,with cards,neural network,isotonic,continue,0.5019600774,0.5176848875
+fold,with cards,neural network,isotonic,continue,0.6355678156,0.6374193548
+fold,with cards,neural network,isotonic,continue,0.7512706189,0.7535864979
+fold,with cards,neural network,isotonic,continue,0.8660907882,0.8694057227
+fold,with cards,neural network,isotonic,continue,0.9196224025,0.9228971963
+fold,with cards,neural network,isotonic,continue,0.965267526,0.9685929648
+fold,with cards,neural network,isotonic,continue,0.9841199503,0.9755600815
+fold,with cards,neural network,isotonic,continue,0.9963071965,0.9934156379
+fold,with cards,neural network,isotonic,continue,0.9985018426,0.9986104678
+fold,with cards,neural network,isotonic,continue,0.999994602,1
+fold,with cards,neural network,isotonic,fold,0.0007432006314,0.0008932559178
+fold,with cards,neural network,isotonic,fold,0.002568324533,0.002518891688
+fold,with cards,neural network,isotonic,fold,0.01108886826,0.01731343284
+fold,with cards,neural network,isotonic,fold,0.02325415118,0.02097902098
+fold,with cards,neural network,isotonic,fold,0.05923041486,0.05379188713
+fold,with cards,neural network,isotonic,fold,0.1119970425,0.1187175043
+fold,with cards,neural network,isotonic,fold,0.1873764225,0.1698113208
+fold,with cards,neural network,isotonic,fold,0.2782048226,0.2783430233
+fold,with cards,neural network,isotonic,fold,0.4287960396,0.4357976654
+fold,with cards,neural network,isotonic,fold,0.5981716689,0.5637651822
+fold,with cards,neural network,isotonic,fold,0.7102744681,0.7144089733
+fold,with cards,neural network,isotonic,fold,0.8302589592,0.8130277443
+fold,with cards,neural network,isotonic,fold,0.911806888,0.8803088803
+fold,with cards,neural network,isotonic,fold,0.9559714635,0.954787234
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.01874095643,0.07528957529
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.05796562205,0.1573359073
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.1213324193,0.2374517375
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.2105480991,0.3400966184
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.3082114858,0.4787644788
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.4236004947,0.6081081081
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.5542408382,0.7497584541
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.6688648002,0.8378378378
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.7721650203,0.9121621622
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.8584223405,0.9536231884
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.9213288752,0.9758687259
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.963423163,0.9777992278
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.9876371074,0.9903381643
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.9980804885,0.999034749
+fold,with cards,"logistic, class-weighted (control)",raw,continue,0.9999696608,1
+fold,with cards,"logistic, class-weighted (control)",raw,fold,3.033921631e-05,0
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.001919511544,0.0009652509653
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.01237201325,0.009652509653
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.03659110264,0.02222222222
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.0786711248,0.02413127413
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.1416161779,0.04633204633
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.2278797645,0.08792270531
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.3311351998,0.1621621622
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.4458219204,0.250965251
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.5764629086,0.3913043478
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.6917885142,0.5212355212
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.7894966636,0.6602316602
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.8787089734,0.7623188406
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.9420343779,0.8426640927
+fold,with cards,"logistic, class-weighted (control)",raw,fold,0.9812590436,0.9247104247
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.08589877583,0.0987654321
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.1518510323,0.1773913043
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.2426361965,0.2595818815
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.359016565,0.3772401434
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.5116387539,0.5
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.6494763532,0.6262975779
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.7638721403,0.7667342799
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.8415135309,0.8642061281
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9212861795,0.9279187817
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9745127417,0.9631024096
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9845315967,0.9818181818
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9878683365,0.9792605951
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9940416368,0.9935760171
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,0.9984423676,1
+fold,with cards,"logistic, class-weighted (control)",isotonic,continue,1,1
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.001084119928,0
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.004338394794,0.002652519894
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.01055035343,0.01709401709
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.01544197826,0.01822916667
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.02268826238,0.03532608696
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.04290262976,0.04684975767
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.1330772329,0.1081730769
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.1870549816,0.197693575
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.2590193243,0.2770949721
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.3926472598,0.3995077933
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.6056073098,0.5938951559
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.7310909909,0.6973180077
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.7821599421,0.7756916996
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.8945826973,0.8571428571
+fold,with cards,"logistic, class-weighted (control)",isotonic,fold,0.927337841,0.927672956
+response,public,logistic regression,raw,call,0.250405973,0.2160493827
+response,public,logistic regression,raw,call,0.3010974189,0.3024691358
+response,public,logistic regression,raw,call,0.3399101991,0.3652263374
+response,public,logistic regression,raw,call,0.3578017682,0.3744855967
+response,public,logistic regression,raw,call,0.3767721272,0.4413580247
+response,public,logistic regression,raw,call,0.3957415747,0.4146090535
+response,public,logistic regression,raw,call,0.4225324138,0.4773662551
+response,public,logistic regression,raw,call,0.4653617961,0.537037037
+response,public,logistic regression,raw,call,0.5153881991,0.5401234568
+response,public,logistic regression,raw,call,0.565537919,0.5874485597
+response,public,logistic regression,raw,call,0.6199696947,0.5997942387
+response,public,logistic regression,raw,call,0.6449347673,0.6430041152
+response,public,logistic regression,raw,call,0.6856103976,0.695473251
+response,public,logistic regression,raw,call,0.7273850363,0.7283950617
+response,public,logistic regression,raw,call,0.7989777414,0.7530864198
+response,public,logistic regression,raw,fold,0.111647893,0.133744856
+response,public,logistic regression,raw,fold,0.1457625748,0.1183127572
+response,public,logistic regression,raw,fold,0.1771143969,0.1882716049
+response,public,logistic regression,raw,fold,0.1964724848,0.1790123457
+response,public,logistic regression,raw,fold,0.2082884189,0.2057613169
+response,public,logistic regression,raw,fold,0.2217709237,0.2520576132
+response,public,logistic regression,raw,fold,0.2408582914,0.2448559671
+response,public,logistic regression,raw,fold,0.2785776829,0.2860082305
+response,public,logistic regression,raw,fold,0.3370607996,0.3353909465
+response,public,logistic regression,raw,fold,0.3842972442,0.3827160494
+response,public,logistic regression,raw,fold,0.4272679446,0.4218106996
+response,public,logistic regression,raw,fold,0.4800033501,0.4958847737
+response,public,logistic regression,raw,fold,0.5121257599,0.4989711934
+response,public,logistic regression,raw,fold,0.551486657,0.5380658436
+response,public,logistic regression,raw,fold,0.6505160131,0.5997942387
+response,public,logistic regression,raw,raise,0.01935066837,0.03600823045
+response,public,logistic regression,raw,raise,0.03220132467,0.04320987654
+response,public,logistic regression,raw,raise,0.0510770712,0.06172839506
+response,public,logistic regression,raw,raise,0.07693073483,0.06275720165
+response,public,logistic regression,raw,raise,0.08645428974,0.06378600823
+response,public,logistic regression,raw,raise,0.09847558937,0.09053497942
+response,public,logistic regression,raw,raise,0.1140763079,0.1028806584
+response,public,logistic regression,raw,raise,0.1312913731,0.1358024691
+response,public,logistic regression,raw,raise,0.1495385162,0.1306584362
+response,public,logistic regression,raw,raise,0.1732593511,0.1666666667
+response,public,logistic regression,raw,raise,0.2091692328,0.2047325103
+response,public,logistic regression,raw,raise,0.2519248586,0.2530864198
+response,public,logistic regression,raw,raise,0.3331263832,0.287037037
+response,public,logistic regression,raw,raise,0.4179454068,0.4002057613
+response,public,logistic regression,raw,raise,0.4645014308,0.4043209877
+response,public,logistic regression,isotonic,call,0.2587313799,0.2118226601
+response,public,logistic regression,isotonic,call,0.3022936486,0.3108108108
+response,public,logistic regression,isotonic,call,0.3473079478,0.381303813
+response,public,logistic regression,isotonic,call,0.3734971033,0.3899895725
+response,public,logistic regression,isotonic,call,0.4097765088,0.4097859327
+response,public,logistic regression,isotonic,call,0.4358508008,0.4546391753
+response,public,logistic regression,isotonic,call,0.454388145,0.4417475728
+response,public,logistic regression,isotonic,call,0.518017743,0.5648780488
+response,public,logistic regression,isotonic,call,0.5536015346,0.530994152
+response,public,logistic regression,isotonic,call,0.5976866751,0.5708542714
+response,public,logistic regression,isotonic,call,0.6393299453,0.6216216216
+response,public,logistic regression,isotonic,call,0.6718004366,0.6345733042
+response,public,logistic regression,isotonic,call,0.70049864,0.68275154
+response,public,logistic regression,isotonic,call,0.7391785494,0.7444764649
+response,public,logistic regression,isotonic,call,0.81303485,0.7530589544
+response,public,logistic regression,isotonic,fold,0.08820178561,0.1147540984
+response,public,logistic regression,isotonic,fold,0.1299868098,0.1449126413
+response,public,logistic regression,isotonic,fold,0.1776355545,0.1935779817
+response,public,logistic regression,isotonic,fold,0.1836017202,0.2017126546
+response,public,logistic regression,isotonic,fold,0.1901345384,0.1644498186
+response,public,logistic regression,isotonic,fold,0.2313948064,0.2450980392
+response,public,logistic regression,isotonic,fold,0.2506118511,0.2608257805
+response,public,logistic regression,isotonic,fold,0.2631144141,0.2946708464
+response,public,logistic regression,isotonic,fold,0.3261608106,0.3216080402
+response,public,logistic regression,isotonic,fold,0.3632413143,0.3718220339
+response,public,logistic regression,isotonic,fold,0.4060032305,0.4361493124
+response,public,logistic regression,isotonic,fold,0.4851292322,0.4848780488
+response,public,logistic regression,isotonic,fold,0.5308084464,0.499475341
+response,public,logistic regression,isotonic,fold,0.5644458698,0.5689655172
+response,public,logistic regression,isotonic,fold,0.6482947248,0.5901287554
+response,public,logistic regression,isotonic,raise,0.03068308179,0.0368852459
+response,public,logistic regression,isotonic,raise,0.04322129968,0.04334365325
+response,public,logistic regression,isotonic,raise,0.04704814514,0.04145601618
+response,public,logistic regression,isotonic,raise,0.06574123995,0.08196721311
+response,public,logistic regression,isotonic,raise,0.08094568022,0.07487520799
+response,public,logistic regression,isotonic,raise,0.08507767987,0.07724425887
+response,public,logistic regression,isotonic,raise,0.0999967378,0.09989701339
+response,public,logistic regression,isotonic,raise,0.123590081,0.125250501
+response,public,logistic regression,isotonic,raise,0.1391638269,0.1427203065
+response,public,logistic regression,isotonic,raise,0.1605937275,0.1705583756
+response,public,logistic regression,isotonic,raise,0.1813967497,0.2201735358
+response,public,logistic regression,isotonic,raise,0.2050251768,0.2399588054
+response,public,logistic regression,isotonic,raise,0.3316041537,0.3040685225
+response,public,logistic regression,isotonic,raise,0.3906783351,0.4018887723
+response,public,logistic regression,isotonic,raise,0.4382157659,0.3981385729
+response,public,gradient boosting,raw,call,0.2534141366,0.2280524723
+response,public,gradient boosting,raw,call,0.2933499009,0.3108108108
+response,public,gradient boosting,raw,call,0.3402547684,0.382868937
+response,public,gradient boosting,raw,call,0.364121644,0.3877973113
+response,public,gradient boosting,raw,call,0.3800868135,0.4030150754
+response,public,gradient boosting,raw,call,0.4066931675,0.4103375527
+response,public,gradient boosting,raw,call,0.4387729643,0.5051440329
+response,public,gradient boosting,raw,call,0.4677546965,0.4835390947
+response,public,gradient boosting,raw,call,0.511154979,0.512345679
+response,public,gradient boosting,raw,call,0.5593915293,0.5884773663
+response,public,gradient boosting,raw,call,0.6228469401,0.6203703704
+response,public,gradient boosting,raw,call,0.6681493181,0.6639511202
+response,public,gradient boosting,raw,call,0.6940215459,0.6819126819
+response,public,gradient boosting,raw,call,0.7384395157,0.7302371542
+response,public,gradient boosting,raw,call,0.7909750498,0.7714592275
+response,public,gradient boosting,raw,fold,0.08351692085,0.08425275827
+response,public,gradient boosting,raw,fold,0.12284993,0.1668404588
+response,public,gradient boosting,raw,fold,0.146895973,0.18125
+response,public,gradient boosting,raw,fold,0.1575684161,0.1851851852
+response,public,gradient boosting,raw,fold,0.1695706457,0.2170781893
+response,public,gradient boosting,raw,fold,0.1860919935,0.2127440904
+response,public,gradient boosting,raw,fold,0.2150805106,0.2438271605
+response,public,gradient boosting,raw,fold,0.2567710369,0.2851323829
+response,public,gradient boosting,raw,fold,0.3072904306,0.319214876
+response,public,gradient boosting,raw,fold,0.3662979562,0.3626943005
+response,public,gradient boosting,raw,fold,0.4163189976,0.4759959142
+response,public,gradient boosting,raw,fold,0.4549233598,0.5258883249
+response,public,gradient boosting,raw,fold,0.4765054764,0.4769392034
+response,public,gradient boosting,raw,fold,0.5042989803,0.5375901133
+response,public,gradient boosting,raw,fold,0.5879927054,0.6086508754
+response,public,gradient boosting,raw,raise,0.04143141717,0.03497942387
+response,public,gradient boosting,raw,raise,0.05223876554,0.02983539095
+response,public,gradient boosting,raw,raise,0.05973380969,0.05841584158
+response,public,gradient boosting,raw,raise,0.06660245163,0.07188160677
+response,public,gradient boosting,raw,raise,0.07385589774,0.071875
+response,public,gradient boosting,raw,raise,0.09676770403,0.08744855967
+response,public,gradient boosting,raw,raise,0.1147721569,0.1059670782
+response,public,gradient boosting,raw,raise,0.1382399079,0.131013306
+response,public,gradient boosting,raw,raise,0.1559103146,0.1358024691
+response,public,gradient boosting,raw,raise,0.1915871514,0.1467181467
+response,public,gradient boosting,raw,raise,0.2366702852,0.2235682819
+response,public,gradient boosting,raw,raise,0.3050983873,0.2502585315
+response,public,gradient boosting,raw,raise,0.4319299283,0.3138244198
+response,public,gradient boosting,raw,raise,0.5031885665,0.3786505539
+response,public,gradient boosting,raw,raise,0.5664615957,0.4120171674
+response,public,gradient boosting,isotonic,call,0.252328692,0.2035928144
+response,public,gradient boosting,isotonic,call,0.3145423333,0.3394941634
+response,public,gradient boosting,isotonic,call,0.3648376936,0.346695558
+response,public,gradient boosting,isotonic,call,0.3955654558,0.3891317926
+response,public,gradient boosting,isotonic,call,0.4094559296,0.351800554
+response,public,gradient boosting,isotonic,call,0.4340344433,0.46782988
+response,public,gradient boosting,isotonic,call,0.464058856,0.4567901235
+response,public,gradient boosting,isotonic,call,0.5100036084,0.4853700516
+response,public,gradient boosting,isotonic,call,0.5404311796,0.5582750583
+response,public,gradient boosting,isotonic,call,0.5876917352,0.6130820399
+response,public,gradient boosting,isotonic,call,0.6545096778,0.649122807
+response,public,gradient boosting,isotonic,call,0.6787829676,0.6371769384
+response,public,gradient boosting,isotonic,call,0.695030438,0.6897654584
+response,public,gradient boosting,isotonic,call,0.7395497355,0.7394540943
+response,public,gradient boosting,isotonic,call,0.7854297546,0.762295082
+response,public,gradient boosting,isotonic,fold,0.07782525249,0.08417849899
+response,public,gradient boosting,isotonic,fold,0.1649441996,0.1639194139
+response,public,gradient boosting,isotonic,fold,0.1788444628,0.1647982063
+response,public,gradient boosting,isotonic,fold,0.1911678185,0.1935483871
+response,public,gradient boosting,isotonic,fold,0.1971824929,0.229673093
+response,public,gradient boosting,isotonic,fold,0.1994656072,0.2060150376
+response,public,gradient boosting,isotonic,fold,0.2238605636,0.25
+response,public,gradient boosting,isotonic,fold,0.2724933655,0.268829664
+response,public,gradient boosting,isotonic,fold,0.3066694774,0.3234994914
+response,public,gradient boosting,isotonic,fold,0.3560078972,0.3790575916
+response,public,gradient boosting,isotonic,fold,0.416905339,0.4579055441
+response,public,gradient boosting,isotonic,fold,0.4699590281,0.5080160321
+response,public,gradient boosting,isotonic,fold,0.5021173377,0.4936842105
+response,public,gradient boosting,isotonic,fold,0.5342928073,0.5392561983
+response,public,gradient boosting,isotonic,fold,0.6122071631,0.6216494845
+response,public,gradient boosting,isotonic,raise,0.02982152245,0.03251318102
+response,public,gradient boosting,isotonic,raise,0.04752832985,0.04460093897
+response,public,gradient boosting,isotonic,raise,0.0573761201,0.0626349892
+response,public,gradient boosting,isotonic,raise,0.05962069837,0.06372045221
+response,public,gradient boosting,isotonic,raise,0.06244971674,0.06565656566
+response,public,gradient boosting,isotonic,raise,0.08807382185,0.08116232465
+response,public,gradient boosting,isotonic,raise,0.1050778798,0.1135458167
+response,public,gradient boosting,isotonic,raise,0.1211554361,0.1284302964
+response,public,gradient boosting,isotonic,raise,0.1271385542,0.1412133891
+response,public,gradient boosting,isotonic,raise,0.1417673433,0.1492842536
+response,public,gradient boosting,isotonic,raise,0.1784370533,0.217791411
+response,public,gradient boosting,isotonic,raise,0.2572291838,0.248502994
+response,public,gradient boosting,isotonic,raise,0.3787197109,0.3500338524
+response,public,gradient boosting,isotonic,raise,0.4248292385,0.3333333333
+response,public,gradient boosting,isotonic,raise,0.4841910598,0.4134715026
+response,public,neural network,raw,call,0.2280154178,0.2098765432
+response,public,neural network,raw,call,0.2869406135,0.3055555556
+response,public,neural network,raw,call,0.3219217593,0.3374485597
+response,public,neural network,raw,call,0.3475591051,0.4022633745
+response,public,neural network,raw,call,0.371243332,0.420781893
+response,public,neural network,raw,call,0.3985061509,0.4393004115
+response,public,neural network,raw,call,0.4240020463,0.4773662551
+response,public,neural network,raw,call,0.4585793799,0.4814814815
+response,public,neural network,raw,call,0.4971733467,0.5576131687
+response,public,neural network,raw,call,0.5396854689,0.5699588477
+response,public,neural network,raw,call,0.5860941053,0.6111111111
+response,public,neural network,raw,call,0.6316472301,0.6666666667
+response,public,neural network,raw,call,0.6591569635,0.6965020576
+response,public,neural network,raw,call,0.7156885341,0.7160493827
+response,public,neural network,raw,call,0.7777138188,0.7839506173
+response,public,neural network,raw,fold,0.1114811655,0.09773662551
+response,public,neural network,raw,fold,0.1482533383,0.1419753086
+response,public,neural network,raw,fold,0.1828992573,0.1594650206
+response,public,neural network,raw,fold,0.2047190883,0.1893004115
+response,public,neural network,raw,fold,0.2192631286,0.2325102881
+response,public,neural network,raw,fold,0.2345446306,0.2397119342
+response,public,neural network,raw,fold,0.2583554817,0.2397119342
+response,public,neural network,raw,fold,0.3086084444,0.2685185185
+response,public,neural network,raw,fold,0.363702136,0.3436213992
+response,public,neural network,raw,fold,0.4132062936,0.4012345679
+response,public,neural network,raw,fold,0.4664189452,0.4423868313
+response,public,neural network,raw,fold,0.5219680946,0.4547325103
+response,public,neural network,raw,fold,0.5539299319,0.5174897119
+response,public,neural network,raw,fold,0.5778528155,0.5360082305
+response,public,neural network,raw,fold,0.6538333671,0.616255144
+response,public,neural network,raw,raise,0.03372432104,0.03497942387
+response,public,neural network,raw,raise,0.05260427746,0.04938271605
+response,public,neural network,raw,raise,0.06507885042,0.04938271605
+response,public,neural network,raw,raise,0.0728683114,0.05144032922
+response,public,neural network,raw,raise,0.08109830494,0.07818930041
+response,public,neural network,raw,raise,0.09273042765,0.08950617284
+response,public,neural network,raw,raise,0.107670848,0.09053497942
+response,public,neural network,raw,raise,0.1234134041,0.116255144
+response,public,neural network,raw,raise,0.1387870772,0.1368312757
+response,public,neural network,raw,raise,0.1591951652,0.1687242798
+response,public,neural network,raw,raise,0.2057451419,0.2283950617
+response,public,neural network,raw,raise,0.2426549622,0.2458847737
+response,public,neural network,raw,raise,0.331661763,0.3024691358
+response,public,neural network,raw,raise,0.3985374527,0.3899176955
+response,public,neural network,raw,raise,0.4312663021,0.4115226337
+response,public,neural network,isotonic,call,0.2227482805,0.215885947
+response,public,neural network,isotonic,call,0.2793599212,0.3001038422
+response,public,neural network,isotonic,call,0.3421811465,0.3518867925
+response,public,neural network,isotonic,call,0.372150635,0.3959873284
+response,public,neural network,isotonic,call,0.4163314296,0.4092409241
+response,public,neural network,isotonic,call,0.4376471232,0.4434156379
+response,public,neural network,isotonic,call,0.4611957791,0.4851190476
+response,public,neural network,isotonic,call,0.5024809217,0.4984358707
+response,public,neural network,isotonic,call,0.5459631466,0.5395010395
+response,public,neural network,isotonic,call,0.5933371219,0.56725756
+response,public,neural network,isotonic,call,0.63281322,0.6136595311
+response,public,neural network,isotonic,call,0.6690720936,0.6741463415
+response,public,neural network,isotonic,call,0.693332684,0.6940789474
+response,public,neural network,isotonic,call,0.7392877092,0.7114989733
+response,public,neural network,isotonic,call,0.8020972341,0.7859358842
+response,public,neural network,isotonic,fold,0.09944764138,0.1028806584
+response,public,neural network,isotonic,fold,0.129076397,0.133744856
+response,public,neural network,isotonic,fold,0.142441956,0.1625514403
+response,public,neural network,isotonic,fold,0.1875171675,0.2047169811
+response,public,neural network,isotonic,fold,0.2066757037,0.2122905028
+response,public,neural network,isotonic,fold,0.2190859093,0.2285418821
+response,public,neural network,isotonic,fold,0.2402669527,0.2527918782
+response,public,neural network,isotonic,fold,0.2736187079,0.2756813417
+response,public,neural network,isotonic,fold,0.3280600537,0.3367662204
+response,public,neural network,isotonic,fold,0.3583360765,0.4036964981
+response,public,neural network,isotonic,fold,0.4389043696,0.4390507012
+response,public,neural network,isotonic,fold,0.4954628776,0.4633663366
+response,public,neural network,isotonic,fold,0.54636982,0.488172043
+response,public,neural network,isotonic,fold,0.5816093392,0.5674373796
+response,public,neural network,isotonic,fold,0.6614073905,0.6184649611
+response,public,neural network,isotonic,raise,0.02902065841,0.04276985743
+response,public,neural network,isotonic,raise,0.04301889641,0.04140786749
+response,public,neural network,isotonic,raise,0.05799311575,0.05257731959
+response,public,neural network,isotonic,raise,0.06737668845,0.05445544554
+response,public,neural network,isotonic,raise,0.07412612993,0.07384615385
+response,public,neural network,isotonic,raise,0.08275401778,0.07807486631
+response,public,neural network,isotonic,raise,0.09705507975,0.104040404
+response,public,neural network,isotonic,raise,0.1248308626,0.1118012422
+response,public,neural network,isotonic,raise,0.1333524569,0.131661442
+response,public,neural network,isotonic,raise,0.1575236303,0.1757518797
+response,public,neural network,isotonic,raise,0.1891580607,0.2247311828
+response,public,neural network,isotonic,raise,0.2397643271,0.2569892473
+response,public,neural network,isotonic,raise,0.3232029597,0.3096774194
+response,public,neural network,isotonic,raise,0.3875390359,0.4041884817
+response,public,neural network,isotonic,raise,0.4249511304,0.4023121387
+response,public,"logistic, class-weighted (control)",raw,call,0.1413598276,0.2530864198
+response,public,"logistic, class-weighted (control)",raw,call,0.1680460893,0.3137860082
+response,public,"logistic, class-weighted (control)",raw,call,0.188780403,0.3868312757
+response,public,"logistic, class-weighted (control)",raw,call,0.2047164433,0.3631687243
+response,public,"logistic, class-weighted (control)",raw,call,0.2251530836,0.4043209877
+response,public,"logistic, class-weighted (control)",raw,call,0.2400607306,0.4290123457
+response,public,"logistic, class-weighted (control)",raw,call,0.2666887213,0.4886831276
+response,public,"logistic, class-weighted (control)",raw,call,0.3020663788,0.5154320988
+response,public,"logistic, class-weighted (control)",raw,call,0.3523838131,0.5401234568
+response,public,"logistic, class-weighted (control)",raw,call,0.3883054898,0.5761316872
+response,public,"logistic, class-weighted (control)",raw,call,0.432179955,0.6224279835
+response,public,"logistic, class-weighted (control)",raw,call,0.4595836535,0.6234567901
+response,public,"logistic, class-weighted (control)",raw,call,0.5104780995,0.6893004115
+response,public,"logistic, class-weighted (control)",raw,call,0.5661901703,0.7109053498
+response,public,"logistic, class-weighted (control)",raw,call,0.6657670189,0.7592592593
+response,public,"logistic, class-weighted (control)",raw,fold,0.1061582216,0.1090534979
+response,public,"logistic, class-weighted (control)",raw,fold,0.1451705387,0.1399176955
+response,public,"logistic, class-weighted (control)",raw,fold,0.1758498608,0.2119341564
+response,public,"logistic, class-weighted (control)",raw,fold,0.1969748383,0.2170781893
+response,public,"logistic, class-weighted (control)",raw,fold,0.2179813165,0.2109053498
+response,public,"logistic, class-weighted (control)",raw,fold,0.2343976166,0.1841563786
+response,public,"logistic, class-weighted (control)",raw,fold,0.2596294086,0.2520576132
+response,public,"logistic, class-weighted (control)",raw,fold,0.3043160781,0.2788065844
+response,public,"logistic, class-weighted (control)",raw,fold,0.3617215346,0.3487654321
+response,public,"logistic, class-weighted (control)",raw,fold,0.4091939975,0.4115226337
+response,public,"logistic, class-weighted (control)",raw,fold,0.4478317033,0.4320987654
+response,public,"logistic, class-weighted (control)",raw,fold,0.4922888968,0.487654321
+response,public,"logistic, class-weighted (control)",raw,fold,0.53122265,0.4989711934
+response,public,"logistic, class-weighted (control)",raw,fold,0.5858007636,0.5113168724
+response,public,"logistic, class-weighted (control)",raw,fold,0.7067481799,0.5864197531
+response,public,"logistic, class-weighted (control)",raw,raise,0.04538543726,0.03806584362
+response,public,"logistic, class-weighted (control)",raw,raise,0.08039439234,0.04115226337
+response,public,"logistic, class-weighted (control)",raw,raise,0.1228197345,0.05864197531
+response,public,"logistic, class-weighted (control)",raw,raise,0.1646877421,0.06893004115
+response,public,"logistic, class-weighted (control)",raw,raise,0.1842781779,0.07304526749
+response,public,"logistic, class-weighted (control)",raw,raise,0.2197267417,0.08333333333
+response,public,"logistic, class-weighted (control)",raw,raise,0.2416029856,0.09567901235
+response,public,"logistic, class-weighted (control)",raw,raise,0.2822314938,0.1306584362
+response,public,"logistic, class-weighted (control)",raw,raise,0.3125736668,0.1409465021
+response,public,"logistic, class-weighted (control)",raw,raise,0.3402156246,0.1800411523
+response,public,"logistic, class-weighted (control)",raw,raise,0.3934353323,0.2098765432
+response,public,"logistic, class-weighted (control)",raw,raise,0.4421309742,0.2397119342
+response,public,"logistic, class-weighted (control)",raw,raise,0.5590821991,0.29218107
+response,public,"logistic, class-weighted (control)",raw,raise,0.6385961912,0.383744856
+response,public,"logistic, class-weighted (control)",raw,raise,0.6857938243,0.4074074074
+response,public,"logistic, class-weighted (control)",isotonic,call,0.2773352401,0.2150205761
+response,public,"logistic, class-weighted (control)",isotonic,call,0.3377476482,0.3042616452
+response,public,"logistic, class-weighted (control)",isotonic,call,0.3796289537,0.3782929399
+response,public,"logistic, class-weighted (control)",isotonic,call,0.3969098202,0.3895348837
+response,public,"logistic, class-weighted (control)",isotonic,call,0.4081282443,0.3953744493
+response,public,"logistic, class-weighted (control)",isotonic,call,0.4368723071,0.4420512821
+response,public,"logistic, class-weighted (control)",isotonic,call,0.4619832349,0.4799176107
+response,public,"logistic, class-weighted (control)",isotonic,call,0.4880011462,0.5105315948
+response,public,"logistic, class-weighted (control)",isotonic,call,0.5336612326,0.5693877551
+response,public,"logistic, class-weighted (control)",isotonic,call,0.5775137334,0.5661538462
+response,public,"logistic, class-weighted (control)",isotonic,call,0.626351689,0.5974025974
+response,public,"logistic, class-weighted (control)",isotonic,call,0.6527832128,0.6527093596
+response,public,"logistic, class-weighted (control)",isotonic,call,0.676401701,0.6967213115
+response,public,"logistic, class-weighted (control)",isotonic,call,0.7132126777,0.7473583093
+response,public,"logistic, class-weighted (control)",isotonic,call,0.7761548339,0.751393534
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.08785262539,0.1153846154
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.1379178204,0.1369294606
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.1923518415,0.1934112646
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.1998241558,0.2169014085
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.2049698635,0.1953449709
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.2130622204,0.2411128284
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.2286088567,0.2341513292
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.2737153207,0.2813141684
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.3363905607,0.3393034826
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.372358253,0.3843683084
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.4259183172,0.4362895005
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.4671768362,0.4710351377
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.5054957565,0.5025210084
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.5453442801,0.5913154534
+response,public,"logistic, class-weighted (control)",isotonic,fold,0.6001631462,0.5931603774
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.02567259581,0.0351758794
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.04013658773,0.04804804805
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.04446219951,0.05708245243
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.06668723586,0.06322444679
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.07786749768,0.08238928939
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.08506541602,0.08856926571
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.09052203205,0.07852564103
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.1344436644,0.1310043668
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.1413501696,0.1389759666
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.1585193707,0.1834532374
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.1910809524,0.2079414838
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.2287417281,0.2520661157
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.3519603895,0.2945736434
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.4255835004,0.401384083
+response,public,"logistic, class-weighted (control)",isotonic,raise,0.4882942323,0.3925619835
+response,with cards,logistic regression,raw,call,0.03773149562,0.02263374486
+response,with cards,logistic regression,raw,call,0.1017534663,0.08950617284
+response,with cards,logistic regression,raw,call,0.183858328,0.1563786008
+response,with cards,logistic regression,raw,call,0.2642769651,0.2582304527
+response,with cards,logistic regression,raw,call,0.3285694855,0.3497942387
+response,with cards,logistic regression,raw,call,0.3845870343,0.4032921811
+response,with cards,logistic regression,raw,call,0.4343088411,0.4567901235
+response,with cards,logistic regression,raw,call,0.4824153989,0.5658436214
+response,with cards,logistic regression,raw,call,0.5375549978,0.6306584362
+response,with cards,logistic regression,raw,call,0.6075523284,0.6944444444
+response,with cards,logistic regression,raw,call,0.6821653251,0.7314814815
+response,with cards,logistic regression,raw,call,0.7490385167,0.7592592593
+response,with cards,logistic regression,raw,call,0.8013524459,0.8024691358
+response,with cards,logistic regression,raw,call,0.8573968751,0.8621399177
+response,with cards,logistic regression,raw,call,0.935133819,0.8930041152
+response,with cards,logistic regression,raw,fold,1.984027455e-05,0
+response,with cards,logistic regression,raw,fold,0.001232350432,0
+response,with cards,logistic regression,raw,fold,0.007188640852,0.01028806584
+response,with cards,logistic regression,raw,fold,0.02070438717,0.02572016461
+response,with cards,logistic regression,raw,fold,0.04500192323,0.03189300412
+response,with cards,logistic regression,raw,fold,0.08310897883,0.0524691358
+response,with cards,logistic regression,raw,fold,0.137753912,0.121399177
+response,with cards,logistic regression,raw,fold,0.2096570935,0.1656378601
+response,with cards,logistic regression,raw,fold,0.3013749837,0.274691358
+response,with cards,logistic regression,raw,fold,0.4200322117,0.4248971193
+response,with cards,logistic regression,raw,fold,0.5357878291,0.5380658436
+response,with cards,logistic regression,raw,fold,0.6552806957,0.6759259259
+response,with cards,logistic regression,raw,fold,0.7798522265,0.7808641975
+response,with cards,logistic regression,raw,fold,0.8843973817,0.8528806584
+response,with cards,logistic regression,raw,fold,0.9595753821,0.9259259259
+response,with cards,logistic regression,raw,raise,0.0003328861436,0.02160493827
+response,with cards,logistic regression,raw,raise,0.002253985241,0.02160493827
+response,with cards,logistic regression,raw,raise,0.006346452827,0.02880658436
+response,with cards,logistic regression,raw,raise,0.01319578831,0.0329218107
+response,with cards,logistic regression,raw,raise,0.02378211296,0.02674897119
+response,with cards,logistic regression,raw,raise,0.03954948418,0.04115226337
+response,with cards,logistic regression,raw,raise,0.06045660685,0.04320987654
+response,with cards,logistic regression,raw,raise,0.0865923666,0.08436213992
+response,with cards,logistic regression,raw,raise,0.1181159331,0.1234567901
+response,with cards,logistic regression,raw,raise,0.1541977859,0.1471193416
+response,with cards,logistic regression,raw,raise,0.2021899215,0.2057613169
+response,with cards,logistic regression,raw,raise,0.2720994077,0.2057613169
+response,with cards,logistic regression,raw,raise,0.3721078292,0.304526749
+response,with cards,logistic regression,raw,raise,0.5107469442,0.445473251
+response,with cards,logistic regression,raw,raise,0.7093693357,0.7109053498
+response,with cards,logistic regression,isotonic,call,0.0412651973,0.02193419741
+response,with cards,logistic regression,isotonic,call,0.07485654151,0.09295199183
+response,with cards,logistic regression,isotonic,call,0.1738925036,0.1498405951
+response,with cards,logistic regression,isotonic,call,0.2292236784,0.2633165829
+response,with cards,logistic regression,isotonic,call,0.3058094016,0.347133758
+response,with cards,logistic regression,isotonic,call,0.3968648899,0.4092307692
+response,with cards,logistic regression,isotonic,call,0.4728016943,0.4613065327
+response,with cards,logistic regression,isotonic,call,0.5468444688,0.5343189018
+response,with cards,logistic regression,isotonic,call,0.6148953873,0.6534552846
+response,with cards,logistic regression,isotonic,call,0.6718422966,0.7044745057
+response,with cards,logistic regression,isotonic,call,0.7374480374,0.7485207101
+response,with cards,logistic regression,isotonic,call,0.7876851488,0.7407407407
+response,with cards,logistic regression,isotonic,call,0.8187498312,0.8089770355
+response,with cards,logistic regression,isotonic,call,0.8839550764,0.8588007737
+response,with cards,logistic regression,isotonic,call,0.9458481864,0.8952590959
+response,with cards,logistic regression,isotonic,fold,0.001078711445,0
+response,with cards,logistic regression,isotonic,fold,0.0034014295,0.002190580504
+response,with cards,logistic regression,isotonic,fold,0.008678890497,0.008359456635
+response,with cards,logistic regression,isotonic,fold,0.01444544314,0.02363823227
+response,with cards,logistic regression,isotonic,fold,0.02151956166,0.03242147923
+response,with cards,logistic regression,isotonic,fold,0.06009093024,0.05636743215
+response,with cards,logistic regression,isotonic,fold,0.1358610921,0.0999000999
+response,with cards,logistic regression,isotonic,fold,0.1821402042,0.1858500528
+response,with cards,logistic regression,isotonic,fold,0.2684039838,0.2814738997
+response,with cards,logistic regression,isotonic,fold,0.3863109382,0.4285714286
+response,with cards,logistic regression,isotonic,fold,0.5377362705,0.5360406091
+response,with cards,logistic regression,isotonic,fold,0.6868497634,0.6663190824
+response,with cards,logistic regression,isotonic,fold,0.7913786658,0.7814096016
+response,with cards,logistic regression,isotonic,fold,0.9025764771,0.8639175258
+response,with cards,logistic regression,isotonic,fold,0.9439709091,0.9234746639
+response,with cards,logistic regression,isotonic,raise,0.01362572029,0.01452081317
+response,with cards,logistic regression,isotonic,raise,0.01545165657,0.02280130293
+response,with cards,logistic regression,isotonic,raise,0.0180321905,0.03730569948
+response,with cards,logistic regression,isotonic,raise,0.02379083041,0.01330603889
+response,with cards,logistic regression,isotonic,raise,0.02537563543,0.04106776181
+response,with cards,logistic regression,isotonic,raise,0.03367163468,0.03715170279
+response,with cards,logistic regression,isotonic,raise,0.04867185895,0.04964539007
+response,with cards,logistic regression,isotonic,raise,0.07895025549,0.09738955823
+response,with cards,logistic regression,isotonic,raise,0.09712342293,0.123
+response,with cards,logistic regression,isotonic,raise,0.1381522146,0.1291759465
+response,with cards,logistic regression,isotonic,raise,0.1888995475,0.2008154944
+response,with cards,logistic regression,isotonic,raise,0.2104439928,0.2234809475
+response,with cards,logistic regression,isotonic,raise,0.2984282625,0.3018672199
+response,with cards,logistic regression,isotonic,raise,0.4654579534,0.4498977505
+response,with cards,logistic regression,isotonic,raise,0.7313428342,0.7080745342
+response,with cards,gradient boosting,raw,call,0.03273784893,0.01438848921
+response,with cards,gradient boosting,raw,call,0.09395566913,0.08238928939
+response,with cards,gradient boosting,raw,call,0.1543952763,0.146090535
+response,with cards,gradient boosting,raw,call,0.2195428814,0.2386831276
+response,with cards,gradient boosting,raw,call,0.2971500948,0.3148148148
+response,with cards,gradient boosting,raw,call,0.3773375745,0.4156378601
+response,with cards,gradient boosting,raw,call,0.4481376885,0.4814814815
+response,with cards,gradient boosting,raw,call,0.5131806441,0.5606995885
+response,with cards,gradient boosting,raw,call,0.5724507593,0.6193415638
+response,with cards,gradient boosting,raw,call,0.6350110404,0.6893004115
+response,with cards,gradient boosting,raw,call,0.7046932894,0.7479423868
+response,with cards,gradient boosting,raw,call,0.7658412985,0.780061665
+response,with cards,gradient boosting,raw,call,0.805038697,0.8105046344
+response,with cards,gradient boosting,raw,call,0.8476611348,0.8549382716
+response,with cards,gradient boosting,raw,call,0.9148793696,0.9197530864
+response,with cards,gradient boosting,raw,fold,0.002083742361,0
+response,with cards,gradient boosting,raw,fold,0.006145328846,0.001028806584
+response,with cards,gradient boosting,raw,fold,0.01132477053,0.003086419753
+response,with cards,gradient boosting,raw,fold,0.02108402722,0.01440329218
+response,with cards,gradient boosting,raw,fold,0.03978199321,0.02469135802
+response,with cards,gradient boosting,raw,fold,0.06647370345,0.05452674897
+response,with cards,gradient boosting,raw,fold,0.1099219405,0.1172839506
+response,with cards,gradient boosting,raw,fold,0.1812401789,0.1759259259
+response,with cards,gradient boosting,raw,fold,0.2943720671,0.2726337449
+response,with cards,gradient boosting,raw,fold,0.4147721772,0.4059609455
+response,with cards,gradient boosting,raw,fold,0.5370788672,0.5375901133
+response,with cards,gradient boosting,raw,fold,0.6649149116,0.6748971193
+response,with cards,gradient boosting,raw,fold,0.7844811145,0.7973251029
+response,with cards,gradient boosting,raw,fold,0.874634647,0.8684480987
+response,with cards,gradient boosting,raw,fold,0.9463870952,0.9330587024
+response,with cards,gradient boosting,raw,raise,0.004844139043,0
+response,with cards,gradient boosting,raw,raise,0.008742794469,0.01543209877
+response,with cards,gradient boosting,raw,raise,0.01500610203,0.01438848921
+response,with cards,gradient boosting,raw,raise,0.02293444383,0.01647785788
+response,with cards,gradient boosting,raw,raise,0.03174765854,0.03189300412
+response,with cards,gradient boosting,raw,raise,0.04302898162,0.06275720165
+response,with cards,gradient boosting,raw,raise,0.05933258927,0.05452674897
+response,with cards,gradient boosting,raw,raise,0.086584604,0.09259259259
+response,with cards,gradient boosting,raw,raise,0.1269098998,0.1193415638
+response,with cards,gradient boosting,raw,raise,0.1574044893,0.1543209877
+response,with cards,gradient boosting,raw,raise,0.1928262229,0.1820987654
+response,with cards,gradient boosting,raw,raise,0.2522758612,0.2150205761
+response,with cards,gradient boosting,raw,raise,0.3583898557,0.2890946502
+response,with cards,gradient boosting,raw,raise,0.5259279856,0.4526748971
+response,with cards,gradient boosting,raw,raise,0.7776456554,0.7427983539
+response,with cards,gradient boosting,isotonic,call,0.0175692,0.01883052527
+response,with cards,gradient boosting,isotonic,call,0.08064729151,0.08208955224
+response,with cards,gradient boosting,isotonic,call,0.1617684673,0.1491769547
+response,with cards,gradient boosting,isotonic,call,0.2121344708,0.2389289392
+response,with cards,gradient boosting,isotonic,call,0.2910287304,0.2948453608
+response,with cards,gradient boosting,isotonic,call,0.4145675129,0.404641776
+response,with cards,gradient boosting,isotonic,call,0.4801028233,0.5110178384
+response,with cards,gradient boosting,isotonic,call,0.5503402569,0.5607287449
+response,with cards,gradient boosting,isotonic,call,0.6057364901,0.6161825726
+response,with cards,gradient boosting,isotonic,call,0.6761454958,0.6966873706
+response,with cards,gradient boosting,isotonic,call,0.7456161147,0.7671794872
+response,with cards,gradient boosting,isotonic,call,0.7841553192,0.7764350453
+response,with cards,gradient boosting,isotonic,call,0.8302092499,0.7832460733
+response,with cards,gradient boosting,isotonic,call,0.8628099431,0.8591836735
+response,with cards,gradient boosting,isotonic,call,0.9343258677,0.9256544503
+response,with cards,gradient boosting,isotonic,fold,0,0
+response,with cards,gradient boosting,isotonic,fold,0.002969561972,0.0009813542689
+response,with cards,gradient boosting,isotonic,fold,0.004259577855,0.003397508494
+response,with cards,gradient boosting,isotonic,fold,0.01004626749,0.01527494908
+response,with cards,gradient boosting,isotonic,fold,0.01873449795,0.02505219207
+response,with cards,gradient boosting,isotonic,fold,0.05817286529,0.05338809035
+response,with cards,gradient boosting,isotonic,fold,0.118174985,0.1144329897
+response,with cards,gradient boosting,isotonic,fold,0.1811241968,0.1767109295
+response,with cards,gradient boosting,isotonic,fold,0.2585075269,0.2793354102
+response,with cards,gradient boosting,isotonic,fold,0.4115519739,0.4082051282
+response,with cards,gradient boosting,isotonic,fold,0.5292883018,0.5266393443
+response,with cards,gradient boosting,isotonic,fold,0.6864295364,0.6862139918
+response,with cards,gradient boosting,isotonic,fold,0.7930381173,0.799382716
+response,with cards,gradient boosting,isotonic,fold,0.8886512652,0.8555211558
+response,with cards,gradient boosting,isotonic,fold,0.9688294976,0.9411157025
+response,with cards,gradient boosting,isotonic,raise,0,0.002700270027
+response,with cards,gradient boosting,isotonic,raise,0.007132207095,0.0170261067
+response,with cards,gradient boosting,isotonic,raise,0.01461041286,0.01298701299
+response,with cards,gradient boosting,isotonic,raise,0.01526615132,0.01622718053
+response,with cards,gradient boosting,isotonic,raise,0.02174160924,0.03219106957
+response,with cards,gradient boosting,isotonic,raise,0.03862966444,0.06339468303
+response,with cards,gradient boosting,isotonic,raise,0.05027532557,0.05322415558
+response,with cards,gradient boosting,isotonic,raise,0.0740526162,0.09832635983
+response,with cards,gradient boosting,isotonic,raise,0.1209025064,0.112936345
+response,with cards,gradient boosting,isotonic,raise,0.1370395999,0.1525076766
+response,with cards,gradient boosting,isotonic,raise,0.1611570827,0.1865284974
+response,with cards,gradient boosting,isotonic,raise,0.2227261159,0.2150866463
+response,with cards,gradient boosting,isotonic,raise,0.3272668544,0.2922279793
+response,with cards,gradient boosting,isotonic,raise,0.4744999099,0.4524053224
+response,with cards,gradient boosting,isotonic,raise,0.7772898291,0.7419689119
+response,with cards,neural network,raw,call,0.02483545429,0.01543209877
+response,with cards,neural network,raw,call,0.07410411375,0.07613168724
+response,with cards,neural network,raw,call,0.144684713,0.158436214
+response,with cards,neural network,raw,call,0.2208410473,0.2335390947
+response,with cards,neural network,raw,call,0.3059205814,0.3230452675
+response,with cards,neural network,raw,call,0.3986605355,0.4187242798
+response,with cards,neural network,raw,call,0.4805514176,0.4537037037
+response,with cards,neural network,raw,call,0.5593163551,0.5689300412
+response,with cards,neural network,raw,call,0.627653025,0.6172839506
+response,with cards,neural network,raw,call,0.6888363812,0.6893004115
+response,with cards,neural network,raw,call,0.7418995828,0.7469135802
+response,with cards,neural network,raw,call,0.7888499636,0.7777777778
+response,with cards,neural network,raw,call,0.8369116903,0.8127572016
+response,with cards,neural network,raw,call,0.8827706397,0.8549382716
+response,with cards,neural network,raw,call,0.9322203527,0.9290123457
+response,with cards,neural network,raw,fold,0.0002612707144,0
+response,with cards,neural network,raw,fold,0.001356330995,0.001028806584
+response,with cards,neural network,raw,fold,0.004073117469,0.002057613169
+response,with cards,neural network,raw,fold,0.009904484654,0.01028806584
+response,with cards,neural network,raw,fold,0.02171241705,0.02366255144
+response,with cards,neural network,raw,fold,0.04502148948,0.05349794239
+response,with cards,neural network,raw,fold,0.08546533553,0.1100823045
+response,with cards,neural network,raw,fold,0.1507763841,0.1810699588
+response,with cards,neural network,raw,fold,0.2485578571,0.2798353909
+response,with cards,neural network,raw,fold,0.3784582953,0.4094650206
+response,with cards,neural network,raw,fold,0.5188608303,0.5318930041
+response,with cards,neural network,raw,fold,0.6609365663,0.6862139918
+response,with cards,neural network,raw,fold,0.7913043011,0.7973251029
+response,with cards,neural network,raw,fold,0.8885931409,0.8590534979
+response,with cards,neural network,raw,fold,0.9572670486,0.9351851852
+response,with cards,neural network,raw,raise,0.001328042326,0.005144032922
+response,with cards,neural network,raw,raise,0.005330968773,0.007201646091
+response,with cards,neural network,raw,raise,0.01069110415,0.0133744856
+response,with cards,neural network,raw,raise,0.01895868753,0.02057613169
+response,with cards,neural network,raw,raise,0.02980277903,0.03497942387
+response,with cards,neural network,raw,raise,0.04326866109,0.04732510288
+response,with cards,neural network,raw,raise,0.059931692,0.07510288066
+response,with cards,neural network,raw,raise,0.08124257175,0.07716049383
+response,with cards,neural network,raw,raise,0.1089579319,0.133744856
+response,with cards,neural network,raw,raise,0.1404996341,0.1327160494
+response,with cards,neural network,raw,raise,0.1817026427,0.1687242798
+response,with cards,neural network,raw,raise,0.238748343,0.2386831276
+response,with cards,neural network,raw,raise,0.3240468303,0.29218107
+response,with cards,neural network,raw,raise,0.5058803344,0.4619341564
+response,with cards,neural network,raw,raise,0.7790050541,0.7345679012
+response,with cards,neural network,isotonic,call,0.0212663091,0.01642710472
+response,with cards,neural network,isotonic,call,0.06437632904,0.08004052685
+response,with cards,neural network,isotonic,call,0.1396023571,0.1556948798
+response,with cards,neural network,isotonic,call,0.231521651,0.2288557214
+response,with cards,neural network,isotonic,call,0.305069008,0.3241590214
+response,with cards,neural network,isotonic,call,0.4043380864,0.41783029
+response,with cards,neural network,isotonic,call,0.4804545316,0.4632653061
+response,with cards,neural network,isotonic,call,0.5562700623,0.5856697819
+response,with cards,neural network,isotonic,call,0.6130128529,0.613800206
+response,with cards,neural network,isotonic,call,0.6940541419,0.6871165644
+response,with cards,neural network,isotonic,call,0.7438344331,0.7453608247
+response,with cards,neural network,isotonic,call,0.7890148625,0.7849794239
+response,with cards,neural network,isotonic,call,0.8334385394,0.794661191
+response,with cards,neural network,isotonic,call,0.8782172072,0.867357513
+response,with cards,neural network,isotonic,call,0.93829789,0.9228395062
+response,with cards,neural network,isotonic,fold,0,0
+response,with cards,neural network,isotonic,fold,0.002912775886,0.001319261214
+response,with cards,neural network,isotonic,fold,0.003031441508,0.001009081736
+response,with cards,neural network,isotonic,fold,0.007823201331,0.01371308017
+response,with cards,neural network,isotonic,fold,0.01646321117,0.02376033058
+response,with cards,neural network,isotonic,fold,0.05682740408,0.05371900826
+response,with cards,neural network,isotonic,fold,0.11194849,0.1137295082
+response,with cards,neural network,isotonic,fold,0.174092762,0.1849246231
+response,with cards,neural network,isotonic,fold,0.2627001963,0.2828282828
+response,with cards,neural network,isotonic,fold,0.4063031171,0.3987538941
+response,with cards,neural network,isotonic,fold,0.5440010635,0.5487288136
+response,with cards,neural network,isotonic,fold,0.675588864,0.6808943089
+response,with cards,neural network,isotonic,fold,0.796959705,0.7991587802
+response,with cards,neural network,isotonic,fold,0.8973250189,0.8552631579
+response,with cards,neural network,isotonic,fold,0.9621339085,0.9435146444
+response,with cards,neural network,isotonic,raise,0.001208870916,0.007976071785
+response,with cards,neural network,isotonic,raise,0.005011224571,0.004237288136
+response,with cards,neural network,isotonic,raise,0.01569608638,0.01547987616
+response,with cards,neural network,isotonic,raise,0.02014451656,0.022
+response,with cards,neural network,isotonic,raise,0.027641894,0.0328042328
+response,with cards,neural network,isotonic,raise,0.03825370914,0.04503582395
+response,with cards,neural network,isotonic,raise,0.05855647619,0.07135470527
+response,with cards,neural network,isotonic,raise,0.06290432652,0.08238928939
+response,with cards,neural network,isotonic,raise,0.1018211273,0.1334661355
+response,with cards,neural network,isotonic,raise,0.1302039515,0.1345338983
+response,with cards,neural network,isotonic,raise,0.1695403034,0.1719330855
+response,with cards,neural network,isotonic,raise,0.232303573,0.2485811578
+response,with cards,neural network,isotonic,raise,0.3173199146,0.2821576763
+response,with cards,neural network,isotonic,raise,0.4840224006,0.4733059548
+response,with cards,neural network,isotonic,raise,0.7715369683,0.7325702393
+response,with cards,"logistic, class-weighted (control)",raw,call,0.02851756892,0.02777777778
+response,with cards,"logistic, class-weighted (control)",raw,call,0.07182646558,0.09567901235
+response,with cards,"logistic, class-weighted (control)",raw,call,0.116634647,0.1934156379
+response,with cards,"logistic, class-weighted (control)",raw,call,0.1572443491,0.2572016461
+response,with cards,"logistic, class-weighted (control)",raw,call,0.1919009812,0.3559670782
+response,with cards,"logistic, class-weighted (control)",raw,call,0.2234031964,0.4094650206
+response,with cards,"logistic, class-weighted (control)",raw,call,0.2564209521,0.5133744856
+response,with cards,"logistic, class-weighted (control)",raw,call,0.2955949828,0.54218107
+response,with cards,"logistic, class-weighted (control)",raw,call,0.3470644642,0.5895061728
+response,with cards,"logistic, class-weighted (control)",raw,call,0.4077371479,0.646090535
+response,with cards,"logistic, class-weighted (control)",raw,call,0.4790716996,0.7160493827
+response,with cards,"logistic, class-weighted (control)",raw,call,0.547977188,0.7726337449
+response,with cards,"logistic, class-weighted (control)",raw,call,0.6121456836,0.8117283951
+response,with cards,"logistic, class-weighted (control)",raw,call,0.697790649,0.8590534979
+response,with cards,"logistic, class-weighted (control)",raw,call,0.845263989,0.8858024691
+response,with cards,"logistic, class-weighted (control)",raw,fold,3.62356284e-05,0
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.001741625333,0
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.009473487031,0.008230452675
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.02597594727,0.02057613169
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.05543173266,0.0329218107
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.1019898375,0.06481481481
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.1660306758,0.1121399177
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.2468755203,0.183127572
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.3465847771,0.2860082305
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.4674997321,0.4104938272
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.5845105957,0.5617283951
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.6978943372,0.6604938272
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.8108099236,0.7705761317
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.898959771,0.8446502058
+response,with cards,"logistic, class-weighted (control)",raw,fold,0.9635153475,0.9248971193
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.00116635343,0.0195473251
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.006801121396,0.0195473251
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.01787108913,0.0329218107
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.03597598739,0.03497942387
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.06241269114,0.02263374486
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.1010072836,0.04012345679
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.1499457772,0.04732510288
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.2074656882,0.0853909465
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.2702668832,0.1203703704
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.3369862329,0.1358024691
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.4141189507,0.1965020576
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.5090253685,0.2304526749
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.6204112396,0.3004115226
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.7409910753,0.4495884774
+response,with cards,"logistic, class-weighted (control)",raw,raise,0.8696307479,0.70781893
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.04762098172,0.02623612513
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.08207374915,0.08863399374
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.1842225333,0.1923474664
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.2470140202,0.2694672131
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.3414190176,0.3206577595
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.4286865534,0.4018499486
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.4901904888,0.450617284
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.540359113,0.5535535536
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.5915034769,0.6151385928
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.654343955,0.7107942974
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.7128120688,0.7357142857
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.7640176966,0.7623036649
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.8016059063,0.7991761071
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.8659755825,0.8661639962
+response,with cards,"logistic, class-weighted (control)",isotonic,call,0.9376792656,0.892412231
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.001035042309,0
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.003590020943,0.000999000999
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.006362530246,0.006376195537
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.01118302845,0.0246659815
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.02338346485,0.03083247688
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.06851977708,0.05924412666
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.1380169023,0.1163967611
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.2006403172,0.1678832117
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.2662961351,0.2941787942
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.390868432,0.4221351616
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.4949023337,0.5381310419
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.6129539483,0.6670124481
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.7533762424,0.7824310521
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.8924522145,0.8607350097
+response,with cards,"logistic, class-weighted (control)",isotonic,fold,0.9387969165,0.9267480577
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.01133117252,0.01388888889
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.01408522006,0.02763819095
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.01934559726,0.007186858316
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.0212496823,0.03409090909
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.02372467106,0.03758654797
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.03111763374,0.04564755839
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.04893985662,0.05301455301
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.07445000271,0.08959835221
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.09639617796,0.1221804511
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.143560598,0.1350737798
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.195605118,0.1930184805
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.2358422892,0.2320550639
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.332028184,0.3142857143
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.5135396506,0.4513089005
+response,with cards,"logistic, class-weighted (control)",isotonic,raise,0.7907199436,0.6993801653
+bet,public,logistic regression,raw,bet,0.0890613889,0.08918032787
+bet,public,logistic regression,raw,bet,0.1025620755,0.1127868852
+bet,public,logistic regression,raw,bet,0.1115242347,0.1299212598
+bet,public,logistic regression,raw,bet,0.1193796162,0.1167213115
+bet,public,logistic regression,raw,bet,0.1274055053,0.1358267717
+bet,public,logistic regression,raw,bet,0.1379052864,0.1298360656
+bet,public,logistic regression,raw,bet,0.15044885,0.1364829396
+bet,public,logistic regression,raw,bet,0.1885470324,0.1960655738
+bet,public,logistic regression,raw,bet,0.2722033918,0.2742782152
+bet,public,logistic regression,raw,bet,0.3187450704,0.3101639344
+bet,public,logistic regression,raw,bet,0.3463193326,0.3385826772
+bet,public,logistic regression,raw,bet,0.3692562647,0.3632786885
+bet,public,logistic regression,raw,bet,0.3943490111,0.3805774278
+bet,public,logistic regression,raw,bet,0.4371797502,0.4406557377
+bet,public,logistic regression,raw,bet,0.5508440806,0.5586885246
+bet,public,logistic regression,raw,check,0.4491559194,0.4413114754
+bet,public,logistic regression,raw,check,0.5628202498,0.5593442623
+bet,public,logistic regression,raw,check,0.6056509889,0.6194225722
+bet,public,logistic regression,raw,check,0.6307437353,0.6367213115
+bet,public,logistic regression,raw,check,0.6536806674,0.6614173228
+bet,public,logistic regression,raw,check,0.6812549296,0.6898360656
+bet,public,logistic regression,raw,check,0.7277966082,0.7257217848
+bet,public,logistic regression,raw,check,0.8114529676,0.8039344262
+bet,public,logistic regression,raw,check,0.84955115,0.8635170604
+bet,public,logistic regression,raw,check,0.8620947136,0.8701639344
+bet,public,logistic regression,raw,check,0.8725944947,0.8641732283
+bet,public,logistic regression,raw,check,0.8806203838,0.8832786885
+bet,public,logistic regression,raw,check,0.8884757653,0.8700787402
+bet,public,logistic regression,raw,check,0.8974379245,0.8872131148
+bet,public,logistic regression,raw,check,0.9109386111,0.9108196721
+bet,public,logistic regression,isotonic,bet,0.09141935227,0.09240573553
+bet,public,logistic regression,isotonic,bet,0.1163681181,0.1196509009
+bet,public,logistic regression,isotonic,bet,0.1334519573,0.1361788618
+bet,public,logistic regression,isotonic,bet,0.134057971,0.1258941345
+bet,public,logistic regression,isotonic,bet,0.1583964965,0.1513372472
+bet,public,logistic regression,isotonic,bet,0.2077294536,0.2124158564
+bet,public,logistic regression,isotonic,bet,0.2569193694,0.2789067975
+bet,public,logistic regression,isotonic,bet,0.320078525,0.3235202004
+bet,public,logistic regression,isotonic,bet,0.3609992283,0.3678996037
+bet,public,logistic regression,isotonic,bet,0.420394682,0.4068136273
+bet,public,logistic regression,isotonic,bet,0.4747251248,0.4737344795
+bet,public,logistic regression,isotonic,bet,0.6095584037,0.6257594168
+bet,public,logistic regression,isotonic,check,0.4643861816,0.4592673592
+bet,public,logistic regression,isotonic,check,0.5774865175,0.5907352316
+bet,public,logistic regression,isotonic,check,0.6093112323,0.6245847176
+bet,public,logistic regression,isotonic,check,0.6697856154,0.6601613323
+bet,public,logistic regression,isotonic,check,0.7075860019,0.7076719577
+bet,public,logistic regression,isotonic,check,0.7492855788,0.7228221742
+bet,public,logistic regression,isotonic,check,0.824398735,0.8305084746
+bet,public,logistic regression,isotonic,check,0.8659375282,0.8741658723
+bet,public,logistic regression,isotonic,check,0.8665480427,0.8638211382
+bet,public,logistic regression,isotonic,check,0.8836291913,0.8802816901
+bet,public,logistic regression,isotonic,check,0.8894090693,0.8966442953
+bet,public,logistic regression,isotonic,check,0.9210740513,0.9149122807
+bet,public,gradient boosting,raw,bet,0.0964054071,0.09896507115
+bet,public,gradient boosting,raw,bet,0.107389822,0.1156914894
+bet,public,gradient boosting,raw,bet,0.1124608691,0.1093647675
+bet,public,gradient boosting,raw,bet,0.1172339616,0.1160655738
+bet,public,gradient boosting,raw,bet,0.1228152019,0.130834977
+bet,public,gradient boosting,raw,bet,0.1300288206,0.125974026
+bet,public,gradient boosting,raw,bet,0.1415988498,0.1597084162
+bet,public,gradient boosting,raw,bet,0.1772799766,0.1954098361
+bet,public,gradient boosting,raw,bet,0.2795978298,0.2703412073
+bet,public,gradient boosting,raw,bet,0.3172832712,0.3154098361
+bet,public,gradient boosting,raw,bet,0.3428187542,0.343832021
+bet,public,gradient boosting,raw,bet,0.3668051041,0.3481675393
+bet,public,gradient boosting,raw,bet,0.3945841437,0.3850687623
+bet,public,gradient boosting,raw,bet,0.434799979,0.4200131666
+bet,public,gradient boosting,raw,bet,0.5424464024,0.5790163934
+bet,public,gradient boosting,raw,check,0.4575535976,0.4209836066
+bet,public,gradient boosting,raw,check,0.5652925578,0.5786369594
+bet,public,gradient boosting,raw,check,0.6055742963,0.6159895151
+bet,public,gradient boosting,raw,check,0.6332377306,0.6524310118
+bet,public,gradient boosting,raw,check,0.6571812458,0.656167979
+bet,public,gradient boosting,raw,check,0.6827167288,0.6845901639
+bet,public,gradient boosting,raw,check,0.7204021702,0.7296587927
+bet,public,gradient boosting,raw,check,0.8227200234,0.8045901639
+bet,public,gradient boosting,raw,check,0.8585360965,0.8413524057
+bet,public,gradient boosting,raw,check,0.8700558806,0.8735936466
+bet,public,gradient boosting,raw,check,0.8771919452,0.8695081967
+bet,public,gradient boosting,raw,check,0.8827804946,0.8839344262
+bet,public,gradient boosting,raw,check,0.8875446938,0.8903479974
+bet,public,gradient boosting,raw,check,0.8926912366,0.8831168831
+bet,public,gradient boosting,raw,check,0.903773804,0.9026490066
+bet,public,gradient boosting,isotonic,bet,0.09445789718,0.1000568505
+bet,public,gradient boosting,isotonic,bet,0.1135387358,0.1117152743
+bet,public,gradient boosting,isotonic,bet,0.1183740191,0.1141439206
+bet,public,gradient boosting,isotonic,bet,0.130794702,0.1198979592
+bet,public,gradient boosting,isotonic,bet,0.1325785693,0.1272034302
+bet,public,gradient boosting,isotonic,bet,0.1372504624,0.1417197452
+bet,public,gradient boosting,isotonic,bet,0.1520587548,0.1573333333
+bet,public,gradient boosting,isotonic,bet,0.2074322206,0.2064
+bet,public,gradient boosting,isotonic,bet,0.2881545845,0.2974735126
+bet,public,gradient boosting,isotonic,bet,0.3175866151,0.3268332876
+bet,public,gradient boosting,isotonic,bet,0.3681457763,0.3679046952
+bet,public,gradient boosting,isotonic,bet,0.4382055347,0.4069981584
+bet,public,gradient boosting,isotonic,bet,0.4870808599,0.4923312883
+bet,public,gradient boosting,isotonic,bet,0.5831478721,0.6072727273
+bet,public,gradient boosting,isotonic,check,0.4375454178,0.4210870989
+bet,public,gradient boosting,isotonic,check,0.561081288,0.5873015873
+bet,public,gradient boosting,isotonic,check,0.6225533121,0.6413721414
+bet,public,gradient boosting,isotonic,check,0.677490804,0.6612581839
+bet,public,gradient boosting,isotonic,check,0.7001708491,0.6910828025
+bet,public,gradient boosting,isotonic,check,0.7750881393,0.7765886288
+bet,public,gradient boosting,isotonic,check,0.8355863362,0.8358490566
+bet,public,gradient boosting,isotonic,check,0.8626613976,0.8578125
+bet,public,gradient boosting,isotonic,check,0.8674202808,0.8727965698
+bet,public,gradient boosting,isotonic,check,0.8692046562,0.880163182
+bet,public,gradient boosting,isotonic,check,0.8815426997,0.8853503185
+bet,public,gradient boosting,isotonic,check,0.8857578292,0.8857453754
+bet,public,gradient boosting,isotonic,check,0.9037360986,0.9027258151
+bet,public,gradient boosting,isotonic,check,0.9130434783,0.8723404255
+bet,public,neural network,raw,bet,0.0902978532,0.08524590164
+bet,public,neural network,raw,bet,0.1059995469,0.1154098361
+bet,public,neural network,raw,bet,0.1156605843,0.1108923885
+bet,public,neural network,raw,bet,0.1254624341,0.126557377
+bet,public,neural network,raw,bet,0.1360201299,0.1345144357
+bet,public,neural network,raw,bet,0.1483888028,0.1337704918
+bet,public,neural network,raw,bet,0.1657976709,0.1482939633
+bet,public,neural network,raw,bet,0.1996770203,0.1875409836
+bet,public,neural network,raw,bet,0.2501925747,0.2867454068
+bet,public,neural network,raw,bet,0.2875504532,0.297704918
+bet,public,neural network,raw,bet,0.3140340852,0.3477690289
+bet,public,neural network,raw,bet,0.3479415165,0.3547540984
+bet,public,neural network,raw,bet,0.386344476,0.3904199475
+bet,public,neural network,raw,bet,0.4341737449,0.4170491803
+bet,public,neural network,raw,bet,0.5270957316,0.5763934426
+bet,public,neural network,raw,check,0.4729042684,0.4236065574
+bet,public,neural network,raw,check,0.5658262551,0.5829508197
+bet,public,neural network,raw,check,0.613655524,0.6095800525
+bet,public,neural network,raw,check,0.6520584835,0.6452459016
+bet,public,neural network,raw,check,0.6859659148,0.6522309711
+bet,public,neural network,raw,check,0.7124495468,0.702295082
+bet,public,neural network,raw,check,0.7498074253,0.7132545932
+bet,public,neural network,raw,check,0.8003229797,0.8124590164
+bet,public,neural network,raw,check,0.8342023291,0.8517060367
+bet,public,neural network,raw,check,0.8516111972,0.8662295082
+bet,public,neural network,raw,check,0.8639798701,0.8654855643
+bet,public,neural network,raw,check,0.8745375659,0.873442623
+bet,public,neural network,raw,check,0.8843394157,0.8891076115
+bet,public,neural network,raw,check,0.8940004531,0.8845901639
+bet,public,neural network,raw,check,0.9097021468,0.9147540984
+bet,public,neural network,isotonic,bet,0.1063283381,0.1017209588
+bet,public,neural network,isotonic,bet,0.122826087,0.1151079137
+bet,public,neural network,isotonic,bet,0.1330891209,0.1323943662
+bet,public,neural network,isotonic,bet,0.1403211819,0.1353564547
+bet,public,neural network,isotonic,bet,0.1624203822,0.1613545817
+bet,public,neural network,isotonic,bet,0.2106559688,0.2202495202
+bet,public,neural network,isotonic,bet,0.3072741302,0.3000525486
+bet,public,neural network,isotonic,bet,0.3181818182,0.34663626
+bet,public,neural network,isotonic,bet,0.319301848,0.3399857448
+bet,public,neural network,isotonic,bet,0.3679275858,0.3752699784
+bet,public,neural network,isotonic,bet,0.4012208179,0.393907563
+bet,public,neural network,isotonic,bet,0.4600841029,0.4756410256
+bet,public,neural network,isotonic,bet,0.6016550388,0.6017316017
+bet,public,neural network,isotonic,check,0.4532854086,0.4452631579
+bet,public,neural network,isotonic,check,0.5950318879,0.6009749304
+bet,public,neural network,isotonic,check,0.61061822,0.6133738602
+bet,public,neural network,isotonic,check,0.675220526,0.6568859442
+bet,public,neural network,isotonic,check,0.6818181818,0.65336374
+bet,public,neural network,isotonic,check,0.6898907104,0.7081260365
+bet,public,neural network,isotonic,check,0.7504190536,0.7376137513
+bet,public,neural network,isotonic,check,0.8179143101,0.816091954
+bet,public,neural network,isotonic,check,0.8596787828,0.8645783133
+bet,public,neural network,isotonic,check,0.8666198174,0.863549981
+bet,public,neural network,isotonic,check,0.8736282345,0.8828093099
+bet,public,neural network,isotonic,check,0.8926302414,0.894679696
+bet,public,neural network,isotonic,check,0.8995320383,0.9185336049
+bet,public,"logistic, class-weighted (control)",raw,bet,0.2302293969,0.08721311475
+bet,public,"logistic, class-weighted (control)",raw,bet,0.2582940874,0.1160655738
+bet,public,"logistic, class-weighted (control)",raw,bet,0.2766624579,0.1167979003
+bet,public,"logistic, class-weighted (control)",raw,bet,0.2913959176,0.1252459016
+bet,public,"logistic, class-weighted (control)",raw,bet,0.3069932199,0.1404199475
+bet,public,"logistic, class-weighted (control)",raw,bet,0.3262693136,0.1272131148
+bet,public,"logistic, class-weighted (control)",raw,bet,0.3490202013,0.1391076115
+bet,public,"logistic, class-weighted (control)",raw,bet,0.4123623927,0.193442623
+bet,public,"logistic, class-weighted (control)",raw,bet,0.5296749552,0.2854330709
+bet,public,"logistic, class-weighted (control)",raw,bet,0.5871669778,0.2944262295
+bet,public,"logistic, class-weighted (control)",raw,bet,0.6166691042,0.3497375328
+bet,public,"logistic, class-weighted (control)",raw,bet,0.6398145259,0.3606557377
+bet,public,"logistic, class-weighted (control)",raw,bet,0.6646083897,0.3779527559
+bet,public,"logistic, class-weighted (control)",raw,bet,0.7020963186,0.44
+bet,public,"logistic, class-weighted (control)",raw,bet,0.7846071041,0.5593442623
+bet,public,"logistic, class-weighted (control)",raw,check,0.2153928959,0.4406557377
+bet,public,"logistic, class-weighted (control)",raw,check,0.2979036814,0.56
+bet,public,"logistic, class-weighted (control)",raw,check,0.3353916103,0.6220472441
+bet,public,"logistic, class-weighted (control)",raw,check,0.3601854741,0.6393442623
+bet,public,"logistic, class-weighted (control)",raw,check,0.3833308958,0.6502624672
+bet,public,"logistic, class-weighted (control)",raw,check,0.4128330222,0.7055737705
+bet,public,"logistic, class-weighted (control)",raw,check,0.4703250448,0.7145669291
+bet,public,"logistic, class-weighted (control)",raw,check,0.5876376073,0.806557377
+bet,public,"logistic, class-weighted (control)",raw,check,0.6509797987,0.8608923885
+bet,public,"logistic, class-weighted (control)",raw,check,0.6737306864,0.8727868852
+bet,public,"logistic, class-weighted (control)",raw,check,0.6930067801,0.8595800525
+bet,public,"logistic, class-weighted (control)",raw,check,0.7086040824,0.8747540984
+bet,public,"logistic, class-weighted (control)",raw,check,0.7233375421,0.8832020997
+bet,public,"logistic, class-weighted (control)",raw,check,0.7417059126,0.8839344262
+bet,public,"logistic, class-weighted (control)",raw,check,0.7697706031,0.9127868852
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.08970503976,0.09076262084
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.1180952381,0.1172816953
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.1267913216,0.1305021699
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.1433163708,0.1324444444
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.1630559068,0.169527897
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.2209677419,0.2060766182
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.2585563537,0.2848948375
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.3209887254,0.3254403696
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.3679056677,0.3696428571
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.4177305218,0.4067077872
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.48212939,0.4712535344
+bet,public,"logistic, class-weighted (control)",isotonic,bet,0.6043843544,0.6201923077
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.4640271002,0.4627181386
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.5818304489,0.5937254902
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.6240593423,0.6282327586
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.6772416232,0.6646229307
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.6853329377,0.7022375215
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.7572452311,0.7477106227
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.8365617433,0.825
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.8559002053,0.8685545224
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.8695969585,0.8677527552
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.8812848809,0.8798349665
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.8958333333,0.8939393939
+bet,public,"logistic, class-weighted (control)",isotonic,check,0.9195371619,0.9190140845
+bet,with cards,logistic regression,raw,bet,0.02663072366,0.02426229508
+bet,with cards,logistic regression,raw,bet,0.039996823,0.03475409836
+bet,with cards,logistic regression,raw,bet,0.05326182678,0.02887139108
+bet,with cards,logistic regression,raw,bet,0.06959931098,0.06819672131
+bet,with cards,logistic regression,raw,bet,0.0926454014,0.124671916
+bet,with cards,logistic regression,raw,bet,0.1219411944,0.1763934426
+bet,with cards,logistic regression,raw,bet,0.1544469177,0.2001312336
+bet,with cards,logistic regression,raw,bet,0.187514218,0.2078688525
+bet,with cards,logistic regression,raw,bet,0.2237569008,0.2014435696
+bet,with cards,logistic regression,raw,bet,0.2656408608,0.1875409836
+bet,with cards,logistic regression,raw,bet,0.3157381951,0.2427821522
+bet,with cards,logistic regression,raw,bet,0.3776820892,0.326557377
+bet,with cards,logistic regression,raw,bet,0.4576638751,0.4566929134
+bet,with cards,logistic regression,raw,bet,0.5749338104,0.6413114754
+bet,with cards,logistic regression,raw,bet,0.7674265347,0.7914754098
+bet,with cards,logistic regression,raw,check,0.2325734653,0.2085245902
+bet,with cards,logistic regression,raw,check,0.4250661896,0.3586885246
+bet,with cards,logistic regression,raw,check,0.5423361249,0.5433070866
+bet,with cards,logistic regression,raw,check,0.6223179108,0.673442623
+bet,with cards,logistic regression,raw,check,0.6842618049,0.7572178478
+bet,with cards,logistic regression,raw,check,0.7343591392,0.8124590164
+bet,with cards,logistic regression,raw,check,0.7762430992,0.7985564304
+bet,with cards,logistic regression,raw,check,0.812485782,0.7921311475
+bet,with cards,logistic regression,raw,check,0.8455530823,0.7998687664
+bet,with cards,logistic regression,raw,check,0.8780588056,0.8236065574
+bet,with cards,logistic regression,raw,check,0.9073545986,0.875328084
+bet,with cards,logistic regression,raw,check,0.930400689,0.9318032787
+bet,with cards,logistic regression,raw,check,0.9467381732,0.9711286089
+bet,with cards,logistic regression,raw,check,0.960003177,0.9652459016
+bet,with cards,logistic regression,raw,check,0.9733692763,0.9757377049
+bet,with cards,logistic regression,isotonic,bet,0.02796610169,0.02791996277
+bet,with cards,logistic regression,isotonic,bet,0.02824133504,0.02840909091
+bet,with cards,logistic regression,isotonic,bet,0.05230526438,0.03235014272
+bet,with cards,logistic regression,isotonic,bet,0.06264230328,0.07959401709
+bet,with cards,logistic regression,isotonic,bet,0.1284108869,0.1288998358
+bet,with cards,logistic regression,isotonic,bet,0.1867927029,0.1853685369
+bet,with cards,logistic regression,isotonic,bet,0.2107365735,0.1997811816
+bet,with cards,logistic regression,isotonic,bet,0.2127480273,0.207012488
+bet,with cards,logistic regression,isotonic,bet,0.2535434345,0.2648275862
+bet,with cards,logistic regression,isotonic,bet,0.3399664376,0.3401869159
+bet,with cards,logistic regression,isotonic,bet,0.4662504807,0.4843019372
+bet,with cards,logistic regression,isotonic,bet,0.6458878952,0.653559322
+bet,with cards,logistic regression,isotonic,bet,0.7825465443,0.795568263
+bet,with cards,logistic regression,isotonic,check,0.2511614914,0.2426914153
+bet,with cards,logistic regression,isotonic,check,0.4270990526,0.3984600577
+bet,with cards,logistic regression,isotonic,check,0.5679139715,0.5469468155
+bet,with cards,logistic regression,isotonic,check,0.6842081029,0.6931818182
+bet,with cards,logistic regression,isotonic,check,0.7853391343,0.7902735562
+bet,with cards,logistic regression,isotonic,check,0.7891404172,0.7996877091
+bet,with cards,logistic regression,isotonic,check,0.7974528168,0.7948207171
+bet,with cards,logistic regression,isotonic,check,0.8312711316,0.8359447005
+bet,with cards,logistic regression,isotonic,check,0.8913970785,0.8790436006
+bet,with cards,logistic regression,isotonic,check,0.9415027172,0.9448529412
+bet,with cards,logistic regression,isotonic,check,0.971728108,0.9719626168
+bet,with cards,logistic regression,isotonic,check,0.9720338983,0.9720800372
+bet,with cards,gradient boosting,raw,bet,0.02941239846,0.02229508197
+bet,with cards,gradient boosting,raw,bet,0.03426531055,0.03407601573
+bet,with cards,gradient boosting,raw,bet,0.03961617194,0.03083989501
+bet,with cards,gradient boosting,raw,bet,0.06083731675,0.04855643045
+bet,with cards,gradient boosting,raw,bet,0.1023457321,0.09251968504
+bet,with cards,gradient boosting,raw,bet,0.1323465607,0.131061599
+bet,with cards,gradient boosting,raw,bet,0.161964584,0.1503611293
+bet,with cards,gradient boosting,raw,bet,0.1890692058,0.2019672131
+bet,with cards,gradient boosting,raw,bet,0.2155429224,0.2128356254
+bet,with cards,gradient boosting,raw,bet,0.2474208169,0.2496714849
+bet,with cards,gradient boosting,raw,bet,0.2746097849,0.2795275591
+bet,with cards,gradient boosting,raw,bet,0.3111346852,0.3180327869
+bet,with cards,gradient boosting,raw,bet,0.4612525118,0.4717847769
+bet,with cards,gradient boosting,raw,bet,0.6647992876,0.6518032787
+bet,with cards,gradient boosting,raw,bet,0.79086153,0.817704918
+bet,with cards,gradient boosting,raw,check,0.20913847,0.182295082
+bet,with cards,gradient boosting,raw,check,0.3352007124,0.3481967213
+bet,with cards,gradient boosting,raw,check,0.5387474882,0.5282152231
+bet,with cards,gradient boosting,raw,check,0.6888653148,0.6819672131
+bet,with cards,gradient boosting,raw,check,0.7253902151,0.7204724409
+bet,with cards,gradient boosting,raw,check,0.7526153074,0.750327654
+bet,with cards,gradient boosting,raw,check,0.7845046061,0.7872619829
+bet,with cards,gradient boosting,raw,check,0.8109307942,0.7980327869
+bet,with cards,gradient boosting,raw,check,0.8380665087,0.8499344692
+bet,with cards,gradient boosting,raw,check,0.8676806268,0.8686802364
+bet,with cards,gradient boosting,raw,check,0.8976542679,0.907480315
+bet,with cards,gradient boosting,raw,check,0.9391846594,0.9508519004
+bet,with cards,gradient boosting,raw,check,0.9603958098,0.9691803279
+bet,with cards,gradient boosting,raw,check,0.9657390802,0.9665134603
+bet,with cards,gradient boosting,raw,check,0.9705876015,0.977704918
+bet,with cards,gradient boosting,isotonic,bet,0.01816902025,0.02227722772
+bet,with cards,gradient boosting,isotonic,bet,0.03180972773,0.03326180258
+bet,with cards,gradient boosting,isotonic,bet,0.0445705302,0.02947368421
+bet,with cards,gradient boosting,isotonic,bet,0.0610915663,0.05309033281
+bet,with cards,gradient boosting,isotonic,bet,0.08832249062,0.09494066209
+bet,with cards,gradient boosting,isotonic,bet,0.14143043,0.1410307631
+bet,with cards,gradient boosting,isotonic,bet,0.1880973835,0.1853188929
+bet,with cards,gradient boosting,isotonic,bet,0.2213542726,0.212628866
+bet,with cards,gradient boosting,isotonic,bet,0.2345056315,0.2524752475
+bet,with cards,gradient boosting,isotonic,bet,0.2710892503,0.245576787
+bet,with cards,gradient boosting,isotonic,bet,0.295561622,0.293901543
+bet,with cards,gradient boosting,isotonic,bet,0.3280110303,0.3261888814
+bet,with cards,gradient boosting,isotonic,bet,0.4599864977,0.500729927
+bet,with cards,gradient boosting,isotonic,bet,0.6764870074,0.6639188332
+bet,with cards,gradient boosting,isotonic,bet,0.8249781375,0.8239130435
+bet,with cards,gradient boosting,isotonic,check,0.1856435402,0.189258312
+bet,with cards,gradient boosting,isotonic,check,0.342873627,0.3510570147
+bet,with cards,gradient boosting,isotonic,check,0.5711096603,0.5316804408
+bet,with cards,gradient boosting,isotonic,check,0.6882346532,0.6899618806
+bet,with cards,gradient boosting,isotonic,check,0.7268690973,0.7519661222
+bet,with cards,gradient boosting,isotonic,check,0.7653244685,0.743767313
+bet,with cards,gradient boosting,isotonic,check,0.7755136297,0.7887700535
+bet,with cards,gradient boosting,isotonic,check,0.8108761078,0.7998624484
+bet,with cards,gradient boosting,isotonic,check,0.8498797776,0.8538622129
+bet,with cards,gradient boosting,isotonic,check,0.8893476145,0.8938381589
+bet,with cards,gradient boosting,isotonic,check,0.93240911,0.9304571797
+bet,with cards,gradient boosting,isotonic,check,0.9485060306,0.9598214286
+bet,with cards,gradient boosting,isotonic,check,0.9680696002,0.9651162791
+bet,with cards,gradient boosting,isotonic,check,0.9705130033,0.9719020173
+bet,with cards,gradient boosting,isotonic,check,0.986328628,0.9799809342
+bet,with cards,neural network,raw,bet,0.02278559065,0.02098360656
+bet,with cards,neural network,raw,bet,0.0339178149,0.0268852459
+bet,with cards,neural network,raw,bet,0.04668596628,0.04133858268
+bet,with cards,neural network,raw,bet,0.06692770353,0.05639344262
+bet,with cards,neural network,raw,bet,0.09772818027,0.1030183727
+bet,with cards,neural network,raw,bet,0.1341115776,0.1396721311
+bet,with cards,neural network,raw,bet,0.1661682123,0.1476377953
+bet,with cards,neural network,raw,bet,0.1914148708,0.1993442623
+bet,with cards,neural network,raw,bet,0.215557372,0.1968503937
+bet,with cards,neural network,raw,bet,0.242802541,0.2491803279
+bet,with cards,neural network,raw,bet,0.2775439163,0.2709973753
+bet,with cards,neural network,raw,bet,0.3279319455,0.3272131148
+bet,with cards,neural network,raw,bet,0.4334691292,0.4652230971
+bet,with cards,neural network,raw,bet,0.6568545431,0.6681967213
+bet,with cards,neural network,raw,bet,0.8194870084,0.8
+bet,with cards,neural network,raw,check,0.1805129916,0.2
+bet,with cards,neural network,raw,check,0.3431454569,0.3318032787
+bet,with cards,neural network,raw,check,0.5665308708,0.5347769029
+bet,with cards,neural network,raw,check,0.6720680545,0.6727868852
+bet,with cards,neural network,raw,check,0.7224560837,0.7290026247
+bet,with cards,neural network,raw,check,0.757197459,0.7508196721
+bet,with cards,neural network,raw,check,0.784442628,0.8031496063
+bet,with cards,neural network,raw,check,0.8085851292,0.8006557377
+bet,with cards,neural network,raw,check,0.8338317877,0.8523622047
+bet,with cards,neural network,raw,check,0.8658884224,0.8603278689
+bet,with cards,neural network,raw,check,0.9022718197,0.8969816273
+bet,with cards,neural network,raw,check,0.9330722965,0.9436065574
+bet,with cards,neural network,raw,check,0.9533140337,0.9586614173
+bet,with cards,neural network,raw,check,0.9660821851,0.9731147541
+bet,with cards,neural network,raw,check,0.9772144093,0.9790163934
+bet,with cards,neural network,isotonic,bet,0.01990791887,0.02377622378
+bet,with cards,neural network,isotonic,bet,0.03304773562,0.02755905512
+bet,with cards,neural network,isotonic,bet,0.05386262072,0.0545239036
+bet,with cards,neural network,isotonic,bet,0.1252536849,0.1111111111
+bet,with cards,neural network,isotonic,bet,0.1444408269,0.1460446247
+bet,with cards,neural network,isotonic,bet,0.1607512278,0.147266881
+bet,with cards,neural network,isotonic,bet,0.1969655358,0.1903743316
+bet,with cards,neural network,isotonic,bet,0.2285581779,0.2206119163
+bet,with cards,neural network,isotonic,bet,0.2636353325,0.2551574376
+bet,with cards,neural network,isotonic,bet,0.2993311037,0.2869692533
+bet,with cards,neural network,isotonic,bet,0.3214713486,0.3752711497
+bet,with cards,neural network,isotonic,bet,0.4652109826,0.4865962632
+bet,with cards,neural network,isotonic,bet,0.6943648045,0.6997722096
+bet,with cards,neural network,isotonic,bet,0.8510095148,0.8381430364
+bet,with cards,neural network,isotonic,check,0.1959116225,0.2023735166
+bet,with cards,neural network,isotonic,check,0.3500276641,0.3346693387
+bet,with cards,neural network,isotonic,check,0.5736518785,0.5425888665
+bet,with cards,neural network,isotonic,check,0.6972180671,0.6998080614
+bet,with cards,neural network,isotonic,check,0.7363315697,0.7451086957
+bet,with cards,neural network,isotonic,check,0.7714211476,0.7787610619
+bet,with cards,neural network,isotonic,check,0.7901519701,0.7996941896
+bet,with cards,neural network,isotonic,check,0.8111231684,0.8203017833
+bet,with cards,neural network,isotonic,check,0.8434748935,0.853640416
+bet,with cards,neural network,isotonic,check,0.8566642436,0.8595317726
+bet,with cards,neural network,isotonic,check,0.9202299946,0.9284712482
+bet,with cards,neural network,isotonic,check,0.9625848949,0.9645753308
+bet,with cards,neural network,isotonic,check,0.9799518845,0.9765258216
+bet,with cards,neural network,isotonic,check,1,0.9333333333
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.08422973706,0.02491803279
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.1163940261,0.03081967213
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.1467607336,0.03149606299
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.1843645816,0.06163934426
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.2356789934,0.1299212598
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.2969059222,0.1645901639
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.3603493572,0.1968503937
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.4129248371,0.2032786885
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.4635616825,0.2020997375
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.5173435311,0.2013114754
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.5768881637,0.2447506562
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.6411048245,0.3409836066
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.7151040057,0.4704724409
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.8005211495,0.6268852459
+bet,with cards,"logistic, class-weighted (control)",raw,bet,0.9083149627,0.7829508197
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.0916850373,0.2170491803
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.1994788505,0.3731147541
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.2848959943,0.5295275591
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.3588951755,0.6590163934
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.4231118363,0.7552493438
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.4826564689,0.7986885246
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.5364383175,0.7979002625
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.5870751629,0.7967213115
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.6396506428,0.8031496063
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.7030940778,0.8354098361
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.7643210066,0.8700787402
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.8156354184,0.9383606557
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.8532392664,0.968503937
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.8836059739,0.9691803279
+bet,with cards,"logistic, class-weighted (control)",raw,check,0.9157702629,0.9750819672
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.02714840605,0.02666666667
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.02954545455,0.02976190476
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.04784572052,0.0425906371
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.08497199196,0.1222030981
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.1298200693,0.1342426418
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.1670119066,0.1784172662
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.2144183569,0.198817292
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.2225950783,0.2156721783
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.2637147379,0.2607934656
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.352572936,0.3721898418
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.4741743512,0.4852724595
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.6188266105,0.6323529412
+bet,with cards,"logistic, class-weighted (control)",isotonic,bet,0.7769626598,0.7925764192
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.2470049786,0.2400644468
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.4186264679,0.3886925795
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.5527162027,0.5493372607
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.6745093899,0.6642091153
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.7684963674,0.7715296893
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.785326087,0.8
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.823404887,0.8151927438
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.8523216253,0.8470149254
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.8976235581,0.8783673469
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.9445916326,0.9482182628
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.9674913104,0.9718981972
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.9726247987,0.9730579255
+bet,with cards,"logistic, class-weighted (control)",isotonic,check,0.9948112893,1

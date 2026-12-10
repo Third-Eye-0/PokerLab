@@ -1,0 +1,135 @@
+{
+  "experiment": "E4.3",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "paths": 10000,
+    "levels": [
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06,
+      1e-07,
+      1e-08
+    ],
+    "multiples": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ],
+    "growth_paths": 200,
+    "drawdown_paths": 1000,
+    "players": 20000,
+    "samples": [
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "population": [
+      0.02,
+      0.04
+    ],
+    "sigma": 10.0,
+    "periods": 100,
+    "points": [
+      200,
+      400,
+      800
+    ],
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:31:50+00:00",
+  "runtime_seconds": 28.01,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "by_multiple": [
+      {
+        "multiple": 0.25,
+        "growth_over_kelly": 0.43749999999999994,
+        "simulated_growth": 0.43004618672695866,
+        "growth_half_width": 0.007517023717264169,
+        "halving_probability": 0.0078125,
+        "simulated_halving": 0.007200000000686462,
+        "halving_half_width": 0.0010981109399465533
+      },
+      {
+        "multiple": 0.5,
+        "growth_over_kelly": 0.75,
+        "simulated_growth": 0.7559205234203291,
+        "growth_half_width": 0.015839607329262435,
+        "halving_probability": 0.125,
+        "simulated_halving": 0.12730536205412069,
+        "halving_half_width": 0.004089434929272915
+      },
+      {
+        "multiple": 0.75,
+        "growth_over_kelly": 0.9375,
+        "simulated_growth": 0.9477219956532664,
+        "growth_half_width": 0.02537569021021515,
+        "halving_probability": 0.3149802624737183,
+        "simulated_halving": 0.3119101356013298,
+        "halving_half_width": 0.004570059137204784
+      },
+      {
+        "multiple": 1.0,
+        "growth_over_kelly": 1.0,
+        "simulated_growth": 1.0013154214497144,
+        "growth_half_width": 0.036333275304541335,
+        "halving_probability": 0.5,
+        "simulated_halving": 0.5019260779841808,
+        "halving_half_width": 0.0060963189473896345
+      },
+      {
+        "multiple": 1.25,
+        "growth_over_kelly": 0.9375,
+        "simulated_growth": 0.9055058847913763,
+        "growth_half_width": 0.04069427141466768,
+        "halving_probability": 0.6597539553864471,
+        "simulated_halving": 0.6601406803411394,
+        "halving_half_width": 0.003770000101076207
+      },
+      {
+        "multiple": 1.5,
+        "growth_over_kelly": 0.75,
+        "simulated_growth": 0.7107402500119068,
+        "growth_half_width": 0.06001115111450961,
+        "halving_probability": 0.7937005259840998,
+        "simulated_halving": 0.7893887815010979,
+        "halving_half_width": 0.004091338699273347
+      },
+      {
+        "multiple": 1.75,
+        "growth_over_kelly": 0.43749999999999994,
+        "simulated_growth": 0.4105585808344838,
+        "growth_half_width": 0.06258096909092004,
+        "halving_probability": 0.9057236642639067,
+        "simulated_halving": 0.9053697197244869,
+        "halving_half_width": 0.00207341974690171
+      },
+      {
+        "multiple": 2.0,
+        "growth_over_kelly": 0.0,
+        "simulated_growth": -0.024690534402724316,
+        "growth_half_width": 0.0643200984777405,
+        "halving_probability": 1.0,
+        "simulated_halving": NaN,
+        "halving_half_width": NaN
+      }
+    ]
+  },
+  "files": [
+    "figures/E4.3_growth_drawdown.pdf",
+    "figures/E4.3_growth_drawdown.svg",
+    "results/E4.3_summary.csv"
+  ]
+}

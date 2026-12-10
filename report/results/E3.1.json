@@ -1,0 +1,93 @@
+{
+  "experiment": "E3.1",
+  "seed": 20261205,
+  "parameters": {
+    "players": 30,
+    "spots": 20,
+    "histories": [
+      100,
+      300,
+      1000,
+      3000
+    ],
+    "population_players": 40,
+    "population_hands": 500,
+    "pool": 300,
+    "seed": 20261205,
+    "pot": 10.0,
+    "stack": 95.0,
+    "abstraction": {
+      "bet_sizes": [
+        0.6666666666666666
+      ],
+      "raise_sizes": [
+        1.0
+      ],
+      "all_in": false,
+      "max_raises": 1,
+      "buckets": null,
+      "max_nodes": 2000000
+    }
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:30:24+00:00",
+  "runtime_seconds": 184.67,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "aggregate": [
+      {
+        "model": "population",
+        "regret_pct_pot": 3.1169750634980358,
+        "regret_half_width": 1.0091833104191574,
+        "value_over_population_pct_pot": 0.0,
+        "value_half_width": 0.0,
+        "first_action_matches_oracle": 0.8483333333333334,
+        "unplanned_decisions": 0
+      },
+      {
+        "model": "specific, 100 hands",
+        "regret_pct_pot": 1.3616168735344734,
+        "regret_half_width": 0.38703457813337894,
+        "value_over_population_pct_pot": 1.7553581899635622,
+        "value_half_width": 1.005943049446853,
+        "first_action_matches_oracle": 0.9316666666666666,
+        "unplanned_decisions": 0
+      },
+      {
+        "model": "specific, 300 hands",
+        "regret_pct_pot": 0.704307918054652,
+        "regret_half_width": 0.2704206225994162,
+        "value_over_population_pct_pot": 2.4126671454433835,
+        "value_half_width": 1.0175004660153628,
+        "first_action_matches_oracle": 0.96,
+        "unplanned_decisions": 0
+      },
+      {
+        "model": "specific, 1000 hands",
+        "regret_pct_pot": 0.23954492712729797,
+        "regret_half_width": 0.1456389996446692,
+        "value_over_population_pct_pot": 2.8774301363707377,
+        "value_half_width": 1.020733701279823,
+        "first_action_matches_oracle": 0.97,
+        "unplanned_decisions": 0
+      },
+      {
+        "model": "specific, 3000 hands",
+        "regret_pct_pot": 0.07720350855818721,
+        "regret_half_width": 0.03584333938133179,
+        "value_over_population_pct_pot": 3.039771554939848,
+        "value_half_width": 1.0075534415358827,
+        "first_action_matches_oracle": 0.9816666666666667,
+        "unplanned_decisions": 0
+      }
+    ]
+  },
+  "files": [
+    "figures/E3.1_value_of_information.pdf",
+    "figures/E3.1_value_of_information.svg",
+    "results/E3.1_by_spot.csv",
+    "results/E3.1_summary.csv"
+  ]
+}

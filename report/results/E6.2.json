@@ -1,0 +1,265 @@
+{
+  "experiment": "E6.2",
+  "seed": 20261205,
+  "parameters": {
+    "naive_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exact_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "large_players": [
+      50,
+      100,
+      500
+    ],
+    "samples": [
+      10000,
+      100000
+    ],
+    "replicates": 30,
+    "tournaments": 100000,
+    "hero_stacks": [
+      500,
+      750,
+      1000,
+      1250,
+      1500,
+      1750,
+      2000,
+      2250,
+      2500,
+      2750,
+      3000,
+      3250,
+      3500,
+      3750,
+      4000,
+      4250,
+      4500,
+      4750,
+      5000,
+      5250,
+      5500,
+      5750,
+      6000
+    ],
+    "three_handed": true,
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:35:32+00:00",
+  "runtime_seconds": 1.87,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "equity": [
+      {
+        "stacks": "50/30/20",
+        "player": 0,
+        "chips": 50,
+        "simulated": 38.29571333333333,
+        "half_width": 0.010317142719790371,
+        "harville_minus_simulated": 0.09714380952381418,
+        "weitzman_minus_simulated": 0.42548482334868964
+      },
+      {
+        "stacks": "50/30/20",
+        "player": 1,
+        "chips": 30,
+        "simulated": 32.560183333333335,
+        "half_width": 0.014455988900427211,
+        "harville_minus_simulated": 0.1898166666666654,
+        "weitzman_minus_simulated": 0.16562311827956933
+      },
+      {
+        "stacks": "50/30/20",
+        "player": 2,
+        "chips": 20,
+        "simulated": 29.144103333333337,
+        "half_width": 0.015922634245563415,
+        "harville_minus_simulated": -0.28696047619048315,
+        "weitzman_minus_simulated": -0.5911079416282696
+      },
+      {
+        "stacks": "90/5/5",
+        "player": 0,
+        "chips": 90,
+        "simulated": 47.96708,
+        "half_width": 0.005402244325135464,
+        "harville_minus_simulated": -0.019711578947365638,
+        "weitzman_minus_simulated": 0.19792711237553817
+      },
+      {
+        "stacks": "90/5/5",
+        "player": 1,
+        "chips": 5,
+        "simulated": 26.020210000000002,
+        "half_width": 0.0075922552196526225,
+        "harville_minus_simulated": 0.006105789473682677,
+        "weitzman_minus_simulated": -0.10271355618776568
+      },
+      {
+        "stacks": "90/5/5",
+        "player": 2,
+        "chips": 5,
+        "simulated": 26.012709999999995,
+        "half_width": 0.007777273671159636,
+        "harville_minus_simulated": 0.013605789473690066,
+        "weitzman_minus_simulated": -0.09521355618775829
+      },
+      {
+        "stacks": "40/30/20/10",
+        "player": 0,
+        "chips": 40,
+        "simulated": 32.98541000000001,
+        "half_width": 0.012488528642522086,
+        "harville_minus_simulated": 0.6177646031745923,
+        "weitzman_minus_simulated": 0.6917058665895439
+      },
+      {
+        "stacks": "40/30/20/10",
+        "player": 1,
+        "chips": 30,
+        "simulated": 27.92384666666667,
+        "half_width": 0.017134087302811577,
+        "harville_minus_simulated": 1.5642485714285677,
+        "weitzman_minus_simulated": 1.4479499577615371
+      },
+      {
+        "stacks": "40/30/20/10",
+        "player": 2,
+        "chips": 20,
+        "simulated": 22.637386666666664,
+        "half_width": 0.020606118081264575,
+        "harville_minus_simulated": 0.9499149206349209,
+        "weitzman_minus_simulated": 0.7624135331335324
+      },
+      {
+        "stacks": "40/30/20/10",
+        "player": 3,
+        "chips": 10,
+        "simulated": 16.453356666666668,
+        "half_width": 0.01859081503360665,
+        "harville_minus_simulated": -3.131928095238095,
+        "weitzman_minus_simulated": -2.9020693574846224
+      },
+      {
+        "stacks": "60/25/10/5",
+        "player": 0,
+        "chips": 60,
+        "simulated": 40.191226666666665,
+        "half_width": 0.01737050985828937,
+        "harville_minus_simulated": 0.5483598562015928,
+        "weitzman_minus_simulated": 0.8357327833584804
+      },
+      {
+        "stacks": "60/25/10/5",
+        "player": 1,
+        "chips": 25,
+        "simulated": 27.097623333333335,
+        "half_width": 0.02115699414285605,
+        "harville_minus_simulated": 3.077753835077889,
+        "weitzman_minus_simulated": 2.7822235420570216
+      },
+      {
+        "stacks": "60/25/10/5",
+        "player": 2,
+        "chips": 10,
+        "simulated": 18.544353333333333,
+        "half_width": 0.01759497600886613,
+        "harville_minus_simulated": 0.474443659147866,
+        "weitzman_minus_simulated": 0.23498186674914479
+      },
+      {
+        "stacks": "60/25/10/5",
+        "player": 3,
+        "chips": 5,
+        "simulated": 14.166796666666668,
+        "half_width": 0.0179525614881628,
+        "harville_minus_simulated": -4.100557350427353,
+        "weitzman_minus_simulated": -3.8529381921646966
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 0,
+        "chips": 30,
+        "simulated": 25.655986666666664,
+        "half_width": 0.02440588974146212,
+        "harville_minus_simulated": 1.1966202943938988,
+        "weitzman_minus_simulated": 2.633873255151915
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 1,
+        "chips": 25,
+        "simulated": 22.488356666666668,
+        "half_width": 0.018569026242201723,
+        "harville_minus_simulated": 1.4428923494816246,
+        "weitzman_minus_simulated": 2.6697055196298187
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 2,
+        "chips": 20,
+        "simulated": 19.18601333333333,
+        "half_width": 0.027023829528163148,
+        "harville_minus_simulated": 1.276940922298909,
+        "weitzman_minus_simulated": 2.1838727135301106
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 3,
+        "chips": 12,
+        "simulated": 13.793076666666668,
+        "half_width": 0.02018979495081511,
+        "harville_minus_simulated": -0.33917370720261886,
+        "weitzman_minus_simulated": -0.5398923582199977
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 4,
+        "chips": 8,
+        "simulated": 10.702113333333335,
+        "half_width": 0.01905889244451879,
+        "harville_minus_simulated": -1.381525447782062,
+        "weitzman_minus_simulated": -2.657160506792895
+      },
+      {
+        "stacks": "30/25/20/12/8/5",
+        "player": 5,
+        "chips": 5,
+        "simulated": 8.174453333333334,
+        "half_width": 0.017304477033334015,
+        "harville_minus_simulated": -2.1957544111897516,
+        "weitzman_minus_simulated": -4.290398623299105
+      }
+    ]
+  },
+  "files": [
+    "figures/E6.2_bias.pdf",
+    "figures/E6.2_bias.svg",
+    "results/E6.2_equity.csv",
+    "results/E6.2_places.csv"
+  ]
+}

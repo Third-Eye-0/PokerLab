@@ -1,0 +1,223 @@
+{
+  "experiment": "E4.2",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "paths": 10000,
+    "levels": [
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06,
+      1e-07,
+      1e-08
+    ],
+    "multiples": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ],
+    "growth_paths": 200,
+    "drawdown_paths": 1000,
+    "players": 20000,
+    "samples": [
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "population": [
+      0.02,
+      0.04
+    ],
+    "sigma": 10.0,
+    "periods": 100,
+    "points": [
+      200,
+      400,
+      800
+    ],
+    "seed": 20261205,
+    "step": {
+      "up": 1.0,
+      "p_up": 0.6,
+      "rate": 1.0
+    }
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:31:20+00:00",
+  "runtime_seconds": 18.32,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "aggregate": [
+      {
+        "level": 0.01,
+        "method": "plain Monte Carlo",
+        "exact": 0.010000000000000002,
+        "relative_rmse": 0.0916333272705225,
+        "relative_rmse_low": 0.06511392896344657,
+        "relative_rmse_high": 0.11204244547615246,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 0.09949874371066199,
+        "mean_cpu_seconds": 0.05930329999999913
+      },
+      {
+        "level": 0.01,
+        "method": "Siegmund importance sampling",
+        "exact": 0.010000000000000002,
+        "relative_rmse": 0.0025826562165364017,
+        "relative_rmse_low": 0.0018400103878885119,
+        "relative_rmse_high": 0.0031550892282296247,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 0.09949874371066199,
+        "mean_cpu_seconds": 0.01214873333332586
+      },
+      {
+        "level": 0.001,
+        "method": "plain Monte Carlo",
+        "exact": 0.0009999999999999998,
+        "relative_rmse": 0.2949576240750526,
+        "relative_rmse_low": 0.19157175479281255,
+        "relative_rmse_high": 0.3705405008438384,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 0.3160696125855822,
+        "mean_cpu_seconds": 0.0595440999999975
+      },
+      {
+        "level": 0.001,
+        "method": "Siegmund importance sampling",
+        "exact": 0.0009999999999999998,
+        "relative_rmse": 0.0029082704289545777,
+        "relative_rmse_low": 0.0020115097135302985,
+        "relative_rmse_high": 0.00358746462675753,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 0.3160696125855822,
+        "mean_cpu_seconds": 0.017280000000008993
+      },
+      {
+        "level": 0.0001,
+        "method": "plain Monte Carlo",
+        "exact": 9.999999999999998e-05,
+        "relative_rmse": 1.1832159566199234,
+        "relative_rmse_low": 0.8340235066093,
+        "relative_rmse_high": 1.450656675586311,
+        "share_without_hits": 0.36666666666666664,
+        "binomial_relative_se": 0.9999499987499376,
+        "mean_cpu_seconds": 0.05931336666666311
+      },
+      {
+        "level": 0.0001,
+        "method": "Siegmund importance sampling",
+        "exact": 9.999999999999998e-05,
+        "relative_rmse": 0.0023809874540263324,
+        "relative_rmse_low": 0.0014493339320420225,
+        "relative_rmse_high": 0.0030393475724064863,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 0.9999499987499376,
+        "mean_cpu_seconds": 0.022468366666661646
+      },
+      {
+        "level": 1e-05,
+        "method": "plain Monte Carlo",
+        "exact": 1.0000000000000004e-05,
+        "relative_rmse": 2.5166114784235827,
+        "relative_rmse_low": 0.0,
+        "relative_rmse_high": 3.7299098111326856,
+        "share_without_hits": 0.9333333333333333,
+        "binomial_relative_se": 3.162261848740549,
+        "mean_cpu_seconds": 0.05947673333333038
+      },
+      {
+        "level": 1e-05,
+        "method": "Siegmund importance sampling",
+        "exact": 1.0000000000000004e-05,
+        "relative_rmse": 0.0030164375598625255,
+        "relative_rmse_low": 0.0020127071729758713,
+        "relative_rmse_high": 0.003761223330374075,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 3.162261848740549,
+        "mean_cpu_seconds": 0.027665833333325434
+      },
+      {
+        "level": 1e-06,
+        "method": "plain Monte Carlo",
+        "exact": 9.999999999999993e-07,
+        "relative_rmse": 1.0,
+        "relative_rmse_low": 1.0,
+        "relative_rmse_high": 1.0,
+        "share_without_hits": 1.0,
+        "binomial_relative_se": 9.999994999998753,
+        "mean_cpu_seconds": 0.05910696666666505
+      },
+      {
+        "level": 1e-06,
+        "method": "Siegmund importance sampling",
+        "exact": 9.999999999999993e-07,
+        "relative_rmse": 0.002947509755922401,
+        "relative_rmse_low": 0.002085959631357002,
+        "relative_rmse_high": 0.003608933351956562,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 9.999994999998753,
+        "mean_cpu_seconds": 0.03291670000000598
+      },
+      {
+        "level": 1e-07,
+        "method": "plain Monte Carlo",
+        "exact": 1e-07,
+        "relative_rmse": 1.0,
+        "relative_rmse_low": 1.0,
+        "relative_rmse_high": 1.0,
+        "share_without_hits": 1.0,
+        "binomial_relative_se": 31.622775020544925,
+        "mean_cpu_seconds": 0.0591959666666753
+      },
+      {
+        "level": 1e-07,
+        "method": "Siegmund importance sampling",
+        "exact": 1e-07,
+        "relative_rmse": 0.002494308263318607,
+        "relative_rmse_low": 0.0016842425047767337,
+        "relative_rmse_high": 0.003099431336555525,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 31.622775020544925,
+        "mean_cpu_seconds": 0.038212733333330105
+      },
+      {
+        "level": 1e-08,
+        "method": "plain Monte Carlo",
+        "exact": 1.0000000000000007e-08,
+        "relative_rmse": 1.0,
+        "relative_rmse_low": 1.0,
+        "relative_rmse_high": 1.0,
+        "share_without_hits": 1.0,
+        "binomial_relative_se": 99.99999949999996,
+        "mean_cpu_seconds": 0.05925923333333761
+      },
+      {
+        "level": 1e-08,
+        "method": "Siegmund importance sampling",
+        "exact": 1.0000000000000007e-08,
+        "relative_rmse": 0.002337471720265746,
+        "relative_rmse_low": 0.0012885731956539831,
+        "relative_rmse_high": 0.0030441956582201307,
+        "share_without_hits": 0.0,
+        "binomial_relative_se": 99.99999949999996,
+        "mean_cpu_seconds": 0.043515533333326556
+      }
+    ]
+  },
+  "files": [
+    "figures/E4.2_rare_events.pdf",
+    "figures/E4.2_rare_events.svg",
+    "results/E4.2_by_replicate.csv",
+    "results/E4.2_summary.csv"
+  ]
+}

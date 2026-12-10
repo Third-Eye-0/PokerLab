@@ -1,0 +1,4 @@
+variant,mean_reduction,half_width,cells,met
+isotonic,0.002525133909,0.0007406724189,12,True
+"isotonic, default input",0.001796001502,0.0007463361102,12,True
+sigmoid,0.002751322313,0.0004805424083,12,True

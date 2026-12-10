@@ -1,0 +1,193 @@
+{
+  "experiment": "E4.4",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "paths": 10000,
+    "levels": [
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06,
+      1e-07,
+      1e-08
+    ],
+    "multiples": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ],
+    "growth_paths": 200,
+    "drawdown_paths": 1000,
+    "players": 20000,
+    "samples": [
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "population": [
+      0.02,
+      0.04
+    ],
+    "sigma": 10.0,
+    "periods": 100,
+    "points": [
+      200,
+      400,
+      800
+    ],
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:31:51+00:00",
+  "runtime_seconds": 0.06,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "aggregate": [
+      {
+        "hands": 1000,
+        "sizing": "point estimate",
+        "share_of_oracle_growth": -29.262527239956537,
+        "half_width": 0.23334564392158202,
+        "share_betting_over_twice_kelly": 0.45448666666666665,
+        "over_half_width": 0.0012707726048175084
+      },
+      {
+        "hands": 1000,
+        "sizing": "flat-prior posterior",
+        "share_of_oracle_growth": -29.262527239956537,
+        "half_width": 0.23334564392158202,
+        "share_betting_over_twice_kelly": 0.45448666666666665,
+        "over_half_width": 0.0012707726048175084
+      },
+      {
+        "hands": 1000,
+        "sizing": "population posterior",
+        "share_of_oracle_growth": 0.256714939146577,
+        "half_width": 0.0020318093527544887,
+        "share_betting_over_twice_kelly": 0.3999833333333334,
+        "over_half_width": 0.0015752979393872414
+      },
+      {
+        "hands": 1000,
+        "sizing": "half point",
+        "share_of_oracle_growth": -6.237099740081335,
+        "half_width": 0.055149151909850924,
+        "share_betting_over_twice_kelly": 0.3900366666666667,
+        "over_half_width": 0.0011172630295818832
+      },
+      {
+        "hands": 10000,
+        "sizing": "point estimate",
+        "share_of_oracle_growth": -2.2570160089568154,
+        "half_width": 0.02725057249756264,
+        "share_betting_over_twice_kelly": 0.36684166666666673,
+        "over_half_width": 0.0016880361741003842
+      },
+      {
+        "hands": 10000,
+        "sizing": "flat-prior posterior",
+        "share_of_oracle_growth": -2.2570160089568154,
+        "half_width": 0.02725057249756264,
+        "share_betting_over_twice_kelly": 0.36684166666666673,
+        "over_half_width": 0.0016880361741003842
+      },
+      {
+        "hands": 10000,
+        "sizing": "population posterior",
+        "share_of_oracle_growth": 0.3692768350964039,
+        "half_width": 0.0022153479339104437,
+        "share_betting_over_twice_kelly": 0.3475016666666667,
+        "over_half_width": 0.00124318975384037
+      },
+      {
+        "hands": 10000,
+        "sizing": "half point",
+        "share_of_oracle_growth": 0.035246633660138714,
+        "half_width": 0.006910452244258958,
+        "share_betting_over_twice_kelly": 0.2465466666666667,
+        "over_half_width": 0.001318914167407544
+      },
+      {
+        "hands": 100000,
+        "sizing": "point estimate",
+        "share_of_oracle_growth": 0.6192570053694813,
+        "half_width": 0.002205509490246162,
+        "share_betting_over_twice_kelly": 0.19394499999999998,
+        "over_half_width": 0.0010905468689867998
+      },
+      {
+        "hands": 100000,
+        "sizing": "flat-prior posterior",
+        "share_of_oracle_growth": 0.6192570053694813,
+        "half_width": 0.002205509490246162,
+        "share_betting_over_twice_kelly": 0.19394499999999998,
+        "over_half_width": 0.0010905468689867998
+      },
+      {
+        "hands": 100000,
+        "sizing": "population posterior",
+        "share_of_oracle_growth": 0.7371807631602803,
+        "half_width": 0.0013605747274374328,
+        "share_betting_over_twice_kelly": 0.19817999999999997,
+        "over_half_width": 0.0009751870175048493
+      },
+      {
+        "hands": 100000,
+        "sizing": "half point",
+        "share_of_oracle_growth": 0.6599831008536449,
+        "half_width": 0.0010534761275305048,
+        "share_betting_over_twice_kelly": 0.11694166666666665,
+        "over_half_width": 0.0009969396884618555
+      },
+      {
+        "hands": 1000000,
+        "sizing": "point estimate",
+        "share_of_oracle_growth": 0.9586788560214078,
+        "half_width": 0.00024813960227414254,
+        "share_betting_over_twice_kelly": 0.069405,
+        "over_half_width": 0.0005724491156509096
+      },
+      {
+        "hands": 1000000,
+        "sizing": "flat-prior posterior",
+        "share_of_oracle_growth": 0.9586788560214078,
+        "half_width": 0.00024813960227414254,
+        "share_betting_over_twice_kelly": 0.069405,
+        "over_half_width": 0.0005724491156509096
+      },
+      {
+        "hands": 1000000,
+        "sizing": "population posterior",
+        "share_of_oracle_growth": 0.9605416869522874,
+        "half_width": 0.00022441327154940486,
+        "share_betting_over_twice_kelly": 0.07590499999999999,
+        "over_half_width": 0.0005869428994712265
+      },
+      {
+        "hands": 1000000,
+        "sizing": "half point",
+        "share_of_oracle_growth": 0.7398693707518352,
+        "half_width": 0.0003772858248449142,
+        "share_betting_over_twice_kelly": 0.044023333333333324,
+        "over_half_width": 0.0005501431628832992
+      }
+    ]
+  },
+  "files": [
+    "figures/E4.4_uncertainty.pdf",
+    "figures/E4.4_uncertainty.svg",
+    "results/E4.4_asymmetry.csv",
+    "results/E4.4_by_replicate.csv",
+    "results/E4.4_summary.csv"
+  ]
+}

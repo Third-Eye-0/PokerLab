@@ -1,0 +1,407 @@
+{
+  "experiment": "E6.3",
+  "seed": 20261205,
+  "parameters": {
+    "naive_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exact_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "large_players": [
+      50,
+      100,
+      500
+    ],
+    "samples": [
+      10000,
+      100000
+    ],
+    "replicates": 30,
+    "tournaments": 100000,
+    "hero_stacks": [
+      500,
+      750,
+      1000,
+      1250,
+      1500,
+      1750,
+      2000,
+      2250,
+      2500,
+      2750,
+      3000,
+      3250,
+      3500,
+      3750,
+      4000,
+      4250,
+      4500,
+      4750,
+      5000,
+      5250,
+      5500,
+      5750,
+      6000
+    ],
+    "three_handed": true,
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:35:45+00:00",
+  "runtime_seconds": 9.56,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "push_fold": [
+      {
+        "field": "four equal stacks",
+        "format": "small blind v big blind",
+        "payoff": "chips",
+        "decision": "small blind push",
+        "share": 0.5866213682763615,
+        "largest_gain_over_total": 9.050382427425798e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "small blind v big blind",
+        "payoff": "chips",
+        "decision": "big blind call",
+        "share": 0.3656506293571343,
+        "largest_gain_over_total": 9.050382427425798e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "small blind v big blind",
+        "payoff": "ICM",
+        "decision": "small blind push",
+        "share": 0.9983073985868217,
+        "largest_gain_over_total": 6.224671444969168e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "small blind v big blind",
+        "payoff": "ICM",
+        "decision": "big blind call",
+        "share": 0.1259217732455103,
+        "largest_gain_over_total": 6.224671444969168e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "button push",
+        "share": 0.3306973418070337,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "small blind call",
+        "share": 0.18192900667868983,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "small blind push",
+        "share": 0.5777468187727504,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind call v button",
+        "share": 0.2382181666654892,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind overcall",
+        "share": 0.1355822832301377,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind call v small",
+        "share": 0.36732083158855633,
+        "largest_gain_over_total": 8.59952438457196e-06,
+        "iterations": 50,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "button push",
+        "share": 0.393528207128187,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "small blind call",
+        "share": 0.037806784009727805,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "small blind push",
+        "share": 0.9993697124774565,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind call v button",
+        "share": 0.057116808780655656,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind overcall",
+        "share": 0.004576847417311494,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "four equal stacks",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind call v small",
+        "share": 0.12486507674717687,
+        "largest_gain_over_total": 7.685826116064974e-06,
+        "iterations": 125,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "small blind v big blind",
+        "payoff": "chips",
+        "decision": "small blind push",
+        "share": 0.5864890813329715,
+        "largest_gain_over_total": 5.918594578734308e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "small blind v big blind",
+        "payoff": "chips",
+        "decision": "big blind call",
+        "share": 0.3662426072913452,
+        "largest_gain_over_total": 5.918594578734308e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "small blind v big blind",
+        "payoff": "ICM",
+        "decision": "small blind push",
+        "share": 0.9993815146231857,
+        "largest_gain_over_total": 7.781257601745979e-06,
+        "iterations": 100,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "small blind v big blind",
+        "payoff": "ICM",
+        "decision": "big blind call",
+        "share": 0.03159637962714318,
+        "largest_gain_over_total": 7.781257601745979e-06,
+        "iterations": 100,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "button push",
+        "share": 0.33038459268030135,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "small blind call",
+        "share": 0.18141310765561303,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "small blind push",
+        "share": 0.5758533326097668,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind call v button",
+        "share": 0.24076990380594876,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind overcall",
+        "share": 0.13349881775727926,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "chips",
+        "decision": "big blind call v small",
+        "share": 0.36758532023125945,
+        "largest_gain_over_total": 5.162376850196338e-06,
+        "iterations": 75,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "button push",
+        "share": 0.9971442775389912,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "small blind call",
+        "share": 0.02711758014799556,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "small blind push",
+        "share": 0.9746143806145171,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind call v button",
+        "share": 0.031561623149278586,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind overcall",
+        "share": 0.004524486621291115,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      },
+      {
+        "field": "short stack waiting",
+        "format": "three-handed",
+        "payoff": "ICM",
+        "decision": "big blind call v small",
+        "share": 0.027137368938079817,
+        "largest_gain_over_total": 7.63250017729158e-06,
+        "iterations": 150,
+        "converged": true
+      }
+    ]
+  },
+  "files": [
+    "figures/E6.3_push_fold.pdf",
+    "figures/E6.3_push_fold.svg",
+    "figures/E6.3_risk_premium.pdf",
+    "figures/E6.3_risk_premium.svg",
+    "results/E6.3_push_fold.csv",
+    "results/E6.3_risk_premium.csv"
+  ]
+}

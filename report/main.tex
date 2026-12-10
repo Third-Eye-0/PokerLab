@@ -1,0 +1,627 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage[section]{placeins}
+\usepackage{siunitx}
+\usepackage[numbers]{natbib}
+\usepackage{hyperref}
+\usepackage{cleveref}
+
+\input{results.tex}
+
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{5}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\fig}[2][\linewidth]{\includegraphics[width=#1]{figures/#2.pdf}}
+\newcommand{\wide}[1]{\resizebox{\linewidth}{!}{#1}}
+
+\title{Variance reduction, Bayesian filtering, first-passage problems and equilibrium
+computation, measured against exact answers in Texas hold'em}
+\author{Varun A L}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Monte Carlo, Bayesian, diffusion, regret-minimisation and statistical-learning methods are
+each tested on a problem whose answer can be computed independently. Randomised quasi-Monte
+Carlo lowers the error of equity estimates beyond what plain sampling achieves although the
+integrand is discontinuous. An empirical-Bayes prior dominates raw frequencies at small
+samples. Backward induction shows that discarding bet sizes costs more accuracy than
+bucketing cards. A diffusion approximation misstates ruin probabilities by more than an
+order of magnitude under skewed results, while Siegmund importance sampling remains
+accurate down to probabilities of $10^{-8}$. Counterfactual regret minimisation agrees with
+a sequence-form linear programme. Harville's probabilities for the lower finishing places are biased
+against a simulated tournament. Flexible classifiers recover the action probabilities of
+simulated opponents within \mlBetError{} to \mlResponseError{} when hole cards are known.
+Apart from one comparison on \realHands{} published six-player hands of the Pluribus
+experiment, all data on opponents are simulated.
+\end{abstract}
+
+\section{Introduction}
+Decisions in Texas hold'em combine sampling over a finite but large deck, inference about a
+hidden state from actions, sequential optimisation, a bankroll that is a controlled random
+walk, and strategic interaction. The finite deck supplies exact ground truth: equities can
+be enumerated, small games solved by linear programming and hitting probabilities of
+lattice walks obtained from linear systems. Each approximation below is therefore measured
+rather than asserted.
+
+The contributions, by section, are: an enumeration engine used as the reference
+(\cref{sec:engine}); a comparison of variance-reduction methods (\cref{sec:mc}); sequential
+range filtering with shrinkage and changepoint detection (\cref{sec:opponent}); tree-based
+decisions with risk and utility (\cref{sec:decision}); ruin, growth and stake control
+(\cref{sec:bankroll}); equilibrium computation with two independent checks
+(\cref{sec:games}); prize-money valuation (\cref{sec:icm}); and calibrated action
+prediction (\cref{sec:ml}). The code, the stored result files from which every measured
+number here is generated, and longer derivations (\texttt{docs/derivations}) form the
+accompanying repository. The software is an offline analysis and educational tool.
+
+\section{Exact engine and validation}\label{sec:engine}
+A card is an integer $c\in\{0,\dots,51\}$ with rank $\lfloor c/4\rfloor$ and suit
+$c \bmod 4$; a set of cards is a 52-bit mask. The evaluator maps five to seven cards to an
+integer that orders hands, using a rank histogram and suit masks. With $k$ players tied for
+best each receives $1/k$ of the pot, and
+\begin{equation}
+\text{equity}=P(\text{win})+\sum_{k\ge2}\tfrac1k\,P(\text{tie among }k).
+\end{equation}
+Equity against ranges averages over conflict-free joint deals weighted by the product of
+combo weights. Deals equivalent under a permutation of suits that fixes the known cards are
+evaluated once, which changes nothing but the cost.
+
+The category counts over all $2{,}598{,}960$ five-card and $133{,}784{,}560$ seven-card
+hands equal the combinatorial totals, and the evaluator orders every five-card hand as a
+separately written reference does. \Cref{tab:checks} lists the validation checks and their
+outcomes, including the two that were not met as first specified.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{p{0.23\linewidth}p{0.45\linewidth}p{0.22\linewidth}}
+\toprule
+Component & Reference and criterion & Outcome\\
+\midrule
+Evaluator & exact category counts; hand-written comparisons & met\\
+Enumeration & 19 published preflop matchups from a secondary web source, within 0.01 points & met\\
+Monte Carlo & within 3 true standard errors in $\ge99\%$ of runs, $N\ge1000$ & met,
+\mcGateRate\% of \mcGateRuns{} runs\\
+Wilson coverage & $93.5$--$96.5\%$ on every spot, $N=1000$ & \textbf{not met}:
+\mcWilsonInBand{} of \mcSpots{} spots\\
+Bayes update & normalisation, card removal, order invariance (property tests) & met\\
+Hierarchical prior & recovery of $\alpha,\beta$ within 2 SE at a seed fixed in advance &
+\textbf{not met} at that seed; calibrated over replicates\\
+Expected value and trees & hand calculations; enumeration of all strategies & met\\
+Ruin and Kelly & simulation intervals contain closed forms & met\\
+CFR and LP & Kuhn value $-1/18$; agreement within exploitability & met\\
+ICM & enumeration of orders; hand-computed case & met\\
+Action models & recovery of known probabilities within 0.05; lower calibration error after
+recalibration & met on simulated data; real hands in \cref{tab:real}\\
+\bottomrule
+\end{tabular}
+\caption{Validation checks and outcomes.}\label{tab:checks}
+\end{table}
+
+The originally specified Monte Carlo check used each run's \emph{estimated} standard error.
+It was replaced by the true standard error $\sqrt{p(1-p)/N}$ after the first measurement,
+because near-certain spots often produce samples without
+the rare outcome and hence an estimated error of zero. This is a change of criterion made
+after seeing a result and is reported as such.
+
+\section{Monte Carlo estimation}\label{sec:mc}
+For deals with pot shares $X_i$, $\hat p_N=N^{-1}\sum X_i$ with standard error
+$\hat\sigma/\sqrt N$. The Wilson score interval
+\begin{equation}
+\frac{\hat p+\frac{z^2}{2N}\pm z\sqrt{\frac{\hat p(1-\hat p)}{N}+\frac{z^2}{4N^2}}}
+{1+\frac{z^2}{N}}
+\end{equation}
+inverts the score test and, unlike $\hat p\pm z\hat\sigma/\sqrt N$, does not collapse when
+$\hat p\in\{0,1\}$ \citep{wilson1927}. The methods compared are \citep{glasserman2004}:
+\begin{description}
+\item[Conditional.] $\E[X\mid\text{turn}]$ is computed exactly;
+$\Var(\E[X\mid T])\le\Var(X)$ by the law of total variance.
+\item[Stratified.] On the next board card, $\hat p=\sum_cP(c)\bar X_c$, with proportional
+or pilot-based Neyman allocation; both are unbiased for fixed allocation. The Neyman rule
+is mixed half and half with proportional allocation, since the pure rule starved strata
+whose pilot showed no variation and then reported standard errors far too small.
+\item[Control variate.] $\hat p-\hat c\,(\bar Y-\E Y)$,
+$c^*=\mathrm{Cov}(X,Y)/\Var(Y)$, with $Y$ the event of a flush, whose mean is
+hypergeometric; estimating $c$ adds a bias of order $1/N$.
+\item[Importance sampling.] $N^{-1}\sum X_i\pi(h_i)/q(h_i)$ with $q$ built from a pilot and
+mixed half and half with $\pi$, which bounds the weights by 2; also self-normalised.
+\item[Randomised quasi-Monte Carlo.] Scrambled Sobol points are mapped to cards by
+sequential selection; each point set is unbiased and independent scramblings give the
+standard error.
+\end{description}
+Efficiency is $1/(\text{mean squared error}\times\text{CPU time})$.
+
+\begin{table}[htbp]
+\centering\small
+\wide{\tabEstimators}
+\caption{Slope of $\log$ RMSE against $\log N$ ($\pm$ 95\% half-width over the number of
+spots shown); RMSE pooled over the \mcPooledSpots{} spots where all estimators apply,
+$N=\mcRmseN$, \mcReplicates{} replicates; variance-reduction factor and efficiency relative
+to plain sampling, geometric means over spots, $N=\mcEfficiencyN$,
+\mcEfficiencyReplicates{} replicates. Brackets are 95\% intervals. Seed 20261205.}
+\label{tab:estimators}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E1.1_convergence}\caption{RMSE against $N$.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E1.2_coverage_by_n}\caption{Interval coverage.}\end{subfigure}
+\caption{Convergence and coverage over \mcSpots{} benchmark spots.}\label{fig:mc}
+\end{figure}
+
+The independent-sampling estimators have slopes consistent with $-1/2$ except
+Neyman allocation, whose pilot is poor at small $N$. Randomised quasi-Monte Carlo converges
+faster and is the most efficient method (\cref{tab:estimators}, \cref{fig:mc}), a real gain
+despite the discontinuity of the integrand. Conditional sampling reduces variance by the
+largest factor among the other methods but each sample costs many hand evaluations, and its
+efficiency is not distinguishable from plain sampling. Importance sampling does not help in
+these spots: its variance-reduction factor is below one.
+
+\begin{table}[htbp]
+\centering\small
+\tabCoverage
+\caption{Coverage (\%) of nominal 95\% intervals for the win probability, mean over spots
+with the worst spot in brackets, \mcCoverageReplicates{} replicates per spot.
+``Near-certain'' spots have $\min(p,1-p)<0.01$.}\label{tab:coverage}
+\end{table}
+
+The Wald interval fails on near-certain spots even at large $N$ (\cref{tab:coverage}). The
+Wilson interval is close to nominal on average but not on every spot: at $N=1000$ the worst
+covers \mcWilsonWorst\%, and an exact binomial calculation puts only
+\mcWilsonExactInBand{} of \mcSpots{} spots inside $93.5$--$96.5\%$. The shortfall is a property
+of the interval at probabilities near $0.001$, not of the sampler.
+
+\section{Opponent modelling}\label{sec:opponent}
+The posterior over the opponent's 1{,}326 holdings after action $a_t$ in state $s_t$ is
+\begin{equation}
+\pi_{t+1}(h)\propto P(a_t\mid h,s_t)\,\pi_t(h),
+\end{equation}
+which is Bayes' rule given the state; card removal is conditioning on the known cards. The
+probability of betting mixes a value and a bluff region,
+$P(\text{bet}\mid h)=\rho_v\,\sigma(\kappa(e(h)-\theta_v))
++\rho_b\,[1-\sigma(\kappa(e(h)-\theta_b))]$ with $e(h)$ the equity against a random hand and
+$\theta_b\le\theta_v$, which keeps the sum in $[0,1]$ \citep[cf.][]{southey2005}.
+
+A behavioural frequency with $k$ occurrences in $n$ opportunities has posterior
+$\mathrm{Beta}(\alpha+k,\beta+n-k)$. Fitting $(\alpha,\beta)$ to the population by maximum
+marginal likelihood gives the shrinkage estimate
+$wk/n+(1-w)\alpha/(\alpha+\beta)$, $w=n/(n+\alpha+\beta)$, in the spirit of
+\citet{efron1975}. Non-stationarity is handled by exponential forgetting,
+$\alpha\leftarrow\lambda\alpha+k$, $\beta\leftarrow\lambda\beta+(n-k)$ with
+$\lambda\in(0,1]$, which discounts old evidence geometrically, and by Bayesian
+online changepoint detection \citep{adams2007}, which carries the exact posterior over the
+time since the last change under a constant hazard.
+
+\begin{table}[htbp]
+\centering\small
+\tabShrinkage
+\caption{Log loss per opportunity on \omTestHands{} later hands, \omReplicates{} replicates
+of \omPlayers{} simulated players ($\pm$ 95\% half-width); the last two columns are the
+excess over the hierarchical prior.}\label{tab:shrinkage}
+\end{table}
+
+Raw frequencies are far worse after ten hands and the three estimators coincide after a few
+hundred (\cref{tab:shrinkage}). The raw estimator's loss depends on clipping probabilities
+of 0 or 1. At the single seed fixed in advance the estimate of $\alpha$ fell outside two standard
+errors of the truth ($z=-2.19$) and that of $\beta$ just inside ($z=-1.94$); over \omCalibrationReplicates{} replicates the two-standard-error intervals covered
+\omAlphaCoverage\% ($\alpha=6$, mean estimate \omAlphaMean) and \omBetaCoverage\%
+($\beta=14$, mean \omBetaMean). The preset seed is reported as a failure of the literal
+check.
+
+Cards are seen only at showdown, which is a selected sample. \Cref{tab:rangecal} separates
+the effects. In theory the posterior under the true likelihood is calibrated on shown hands,
+because selection depends on hidden cards only through actions already conditioned on; it
+has the lowest log loss measured (its calibration error has no separately estimated noise
+floor). Likelihood parameters \emph{fitted} to shown hands only are biased and lose
+accuracy. No selection correction was modelled.
+
+\begin{table}[htbp]
+\centering\small
+\tabRangeCalibration
+\caption{Posterior over the true combo at showdown, \omReplicates{} replicates ($\pm$ 95\%
+half-width). A uniform posterior has log loss \omUniformLoss.}\label{tab:rangecal}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\tabChangepoint
+\caption{Detection of a switch from a tight to a loose style from the sequence of voluntary
+entries, \omChangePlayers{} switching and \omChangePlayers{} stationary players; 95\%
+intervals; delays in hands.}\label{tab:change}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E2.1_shrinkage}\caption{Log loss against hands.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E2.3_changepoint}\caption{Changepoint trade-off.}\end{subfigure}
+\caption{Shrinkage and changepoint detection.}\label{fig:opponent}
+\end{figure}
+
+Detection from one binary statistic is weak (\cref{tab:change}, \cref{fig:opponent}): no
+threshold combines a high detection rate with few false alarms. This is a negative result;
+each observation carries little information about the switch.
+
+\section{Decision analysis}\label{sec:decision}
+With pot $P$ (including the bet) and call $C$, $\mathrm{EV}(\text{call})=e(P+C)-C$, zero at
+$e=C/(P+C)$. A raise investing $R$ with fold probability $f$, final pot $T$ and equity $e_c$
+against the calling range has $\mathrm{EV}=fP+(1-f)(e_cT-R)$. Multi-street spots are solved
+by backward induction,
+\begin{equation}
+V(n)=\begin{cases}\max_aV(n_a)&\text{own decision},\\
+\sum_aP(a\mid n)V(n_a)&\text{opponent or chance},\\
+\text{payoff}&\text{terminal},\end{cases}
+\end{equation}
+a finite-horizon Bellman recursion whose maximiser is a best response to the assumed
+opponent. Risk is summarised by the standard deviation and the expected shortfall of the
+payoff distribution. Under constant relative risk aversion,
+$u_\gamma(W)=(W^{1-\gamma}-1)/(1-\gamma)$ and the certainty equivalent is
+$u_\gamma^{-1}(\E u_\gamma(W))$.
+
+\emph{Sensitivities.} A pure bluff-catcher facing $B$ into $P$ is indifferent at bluff
+frequency $B/(P+2B)$; defending with frequency $P/(P+B)$ makes a pure bluff worthless; and
+$\partial\,\mathrm{EV}(\text{call})/\partial e=P+C$.
+
+\begin{table}[htbp]
+\centering\small
+\begin{subtable}{0.52\linewidth}\centering\wide{\tabInformation}
+\caption{Value of opponent-specific models.}\end{subtable}\hfill
+\begin{subtable}{0.47\linewidth}\centering\wide{\tabAbstraction}
+\caption{Tree abstraction.}\end{subtable}
+\caption{(a) Expected value lost against decisions made with the true model,
+\vOpponents{} simulated opponents, \vSpots{} spots each. (b) Error of the root value against
+a reference tree with four bet sizes, all-in and every river card, \absSpots{} random turn
+spots; times depend on the machine. All $\pm$ 95\% half-widths.}\label{tab:decision}
+\end{table}
+
+Opponent-specific models recover most of the loss of a population model after a few hundred
+hands (\cref{tab:decision}a). Removing bet sizes costs more accuracy than grouping river
+cards at similar run time (\cref{tab:decision}b); errors are relative to the reference
+abstraction, not to unrestricted play. For a call of 40 into 140 the risk-neutral threshold
+is \uNeutralEquity\%; log utility requires \uLogEquityQuarter\% when the call is a quarter
+of wealth and \uLogEquityNinety\% at nine tenths. Between calling and raising, expected
+value switches at a fold probability of \uNeutralFold{} whatever the stake, log utility at
+\uLogFoldHalf{} when the raise is half of wealth; the two rules disagree on
+\uReversedShare\% of the grid examined (\cref{fig:decision}). These are deterministic
+calculations.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E3.2_abstraction}\caption{Abstraction.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E3.3_reversal_map}\caption{Utility reversals.}\end{subfigure}
+\caption{Decision analysis.}\label{fig:decision}
+\end{figure}
+
+\section{Bankroll dynamics}\label{sec:bankroll}
+Per-hand results with mean $\mu$ and variance $\sigma^2$ give, by Donsker's theorem,
+$dB_t=\mu\,dt+\sigma\,dW_t$. The probability of ruin before reaching $K$ solves
+$\tfrac12\sigma^2u''+\mu u'=0$, $u(0)=1$, $u(K)=0$:
+\begin{equation}
+u(b)=\frac{e^{-2\mu b/\sigma^2}-e^{-2\mu K/\sigma^2}}{1-e^{-2\mu K/\sigma^2}},
+\qquad u(b)\xrightarrow[K\to\infty]{}e^{-2\mu b/\sigma^2}\quad(\mu>0),
+\end{equation}
+and optional stopping applied to $B_\tau-\mu\tau$ gives
+$\E\tau=(Kp_K-b)/\mu$ with $p_K=1-u(b)$ \citep{asmussen2010}. For the discrete walk, if
+$R>0$ solves $\E e^{-RX}=1$ then $\psi(b)\le e^{-Rb}$, since $e^{-RB_n}$ is a martingale.
+Simulated diffusion paths are exact at grid points \citep{kloeden1992}; a Brownian-bridge
+crossing probability removes the error of monitoring only there, so differences from the
+walk measure the diffusion approximation alone.
+
+All 25 pre-registered comparisons of simulation with closed forms (ruin, exit time,
+required bankroll, Kelly growth, drawdown, predictive ruin and discrete ruin) held at a
+family-wise level of 99\%.
+
+\begin{table}[htbp]
+\centering\small
+\begin{subtable}{0.45\linewidth}\centering\wide{\tabRuin}\caption{Ruin from bankroll 180.}\end{subtable}
+\hfill
+\begin{subtable}{0.52\linewidth}\centering\wide{\tabRare}\caption{Rare events.}\end{subtable}
+\caption{(a) Three-point walks with mean 0.6 and variance 36; exact values by linear system.
+(b) Relative RMSE with 95\% intervals, \bkPaths{} paths, \bkReplicates{} replicates, walk
+with exponential down-steps and a known exact probability.}\label{tab:ruin}
+\end{table}
+
+The diffusion value is the same for all rows of \cref{tab:ruin}a, while the exact value
+varies by about two orders of magnitude with skewness. The Lundberg bound is never violated.
+Siegmund's method \citep{siegmund1976} simulates under the measure tilted by $e^{-Rx}$,
+under which ruin is certain, and weights each path by $e^{R(B_\tau-b)}$; its relative error
+is nearly constant as the probability falls (\cref{tab:ruin}b), where plain sampling finds
+nothing. For a diffusion the weight is constant, an identity not counted as evidence.
+
+\emph{Growth.} Risking a fraction $f$ gives long-run growth $g(f)=f\mu-\tfrac12f^2\sigma^2$,
+maximised at $f^*=\mu/\sigma^2$ \citep{kelly1956,thorp2006}, Merton's fraction for log
+utility and a zero rate \citep{merton1969}. At $cf^*$ the growth is $(2c-c^2)g^*$ and the
+probability of ever falling to a fraction $x$ is $x^{2/c-1}$.
+
+\begin{table}[htbp]
+\centering\small
+\tabKelly
+\caption{Growth relative to the maximum and probability of ever halving at multiples of the
+Kelly fraction; simulated values $\pm$ 95\% half-width, \bkReplicates{} replicates.}
+\label{tab:kelly}
+\end{table}
+
+\emph{Parameter uncertainty.} With $\mu$ unknown, ruin averages $u(b;\mu)$ over the
+posterior. Realised growth is symmetric in a small error of the fraction, but a fraction
+cannot be negative: under-estimating $\mu$ costs at most $g^*$ and over-estimating it has no
+bound. With a flat prior the expected growth is linear in $\mu$, so posterior and point
+sizing coincide; gains come from an informative population prior (\cref{tab:uncertainty}).
+
+\begin{table}[htbp]
+\centering\small
+\tabUncertainty
+\caption{Realised growth as a share of that with the true win rate, \bkPlayers{} players
+drawn from the population prior, $\pm$ 95\% half-width, by hands observed.}
+\label{tab:uncertainty}
+\end{table}
+
+\emph{Stake control.} A dynamic programme chooses a stake each period to maximise expected
+log of terminal wealth, with transitions from Brownian motion absorbed at ruin. At the
+start of 100 periods it moves up at bankrolls \bkSwitchLow{} and \bkSwitchHigh; near the
+horizon at \bkEndLow{} and \bkEndHigh, close to the one-period Kelly points. In certainty
+equivalent the one-period Kelly rule loses at most \bkKellyShortfall{} and the fixed
+buy-in conventions up to \bkRuleShortfall. The ladder of stakes is illustrative.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E4.1_ruin_accuracy}\caption{Ruin accuracy.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E4.3_growth_drawdown}\caption{Growth and drawdown.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E4.4_uncertainty}\caption{Cost of uncertainty.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E4.5_stake_switching}\caption{Stake switching.}\end{subfigure}
+\caption{Bankroll dynamics.}\label{fig:bankroll}
+\end{figure}
+
+\section{Equilibrium computation}\label{sec:games}
+Counterfactual regret at information set $I$ is
+$R^T(I,a)=\sum_{t\le T}\pi^{\sigma^t}_{-i}(I)\,[v^{\sigma^t}(I,a)-v^{\sigma^t}(I)]$, and
+regret matching plays $\sigma^{T+1}(I,a)\propto R^T(I,a)^+$. Overall regret is bounded by the
+sum of local regrets and grows as $O(\sqrt T)$, so the reach-weighted average strategy has
+exploitability $O(1/\sqrt T)$ in two-player zero-sum games \citep{zinkevich2007}. Compared
+are simultaneous CFR, CFR+ \citep{tammelin2014}, linear and discounted CFR
+\citep{brown2019}, external- and outcome-sampling Monte Carlo CFR \citep{lanctot2009} and
+fictitious play. Exploitability is
+$\varepsilon(\sigma)=\tfrac12[\max_{\sigma_0'}u_0(\sigma_0',\sigma_1)
++\max_{\sigma_1'}u_1(\sigma_0,\sigma_1')]$, computed by full best responses. The
+independent check is the sequence-form programme \citep{koller1994}
+\begin{equation}
+\max_{x,v}f^\top v\quad\text{s.t.}\quad F^\top v\le A^\top x,\quad Ex=e,\quad x\ge0 .
+\end{equation}
+Games are Kuhn poker \citep{kuhn1950}, Leduc poker \citep{southey2005}, preflop
+push-or-fold with exact equities, and an abstracted flop subgame. In the tables player 0
+acts first and values are in chips to player 0.
+
+\begin{table}[htbp]
+\centering\small
+\tabSolvers
+\caption{Final exploitability in milli-big-blinds after \gtKuhnIterations{} (Kuhn) and
+\gtLeducIterations{} (Leduc) iterations, sampled variants after \gtKuhnIterations{} (mean
+over \gtSeeds{} seeds, $\pm$ 95\% half-width; deterministic variants have no sampling
+error). Slopes are least-squares fits over the last two decades and are rough for sampled
+and oscillating curves.}\label{tab:solvers}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\tabAgreement
+\caption{Linear programme against CFR. ``Inside bracket'': the programme's value and both
+cross-play values lie between the best-response values of the CFR average strategy.}
+\label{tab:agreement}
+\end{table}
+
+CFR+ and discounted variants beat the $-1/2$ bound clearly (\cref{tab:solvers},
+\cref{fig:games}). All CFR variants agree with the programme within their exploitability
+(\cref{tab:agreement}); their Kuhn strategies lie in the known equilibrium family, though
+the first player's differ from the programme's solution, another member of it.
+
+\begin{table}[htbp]
+\centering\small
+\begin{subtable}{0.52\linewidth}\centering\wide{\tabSamplingVariance}
+\caption{Regret estimator variance.}\end{subtable}\hfill
+\begin{subtable}{0.47\linewidth}\centering\wide{\tabWallClock}
+\caption{Leduc, wall clock.}\end{subtable}
+\caption{(a) At the uniform strategy, 200{,}000 samples per scheme and player. (b)
+Exploitability at the listed time, $\pm$ 95\% half-width over seeds; times depend on the
+machine.}\label{tab:sampling}
+\end{table}
+
+Outcome sampling has several times the variance of external sampling, and on a game as
+small as Leduc neither sampling scheme competes with a full traversal
+(\cref{tab:sampling}).
+
+\begin{table}[htbp]
+\centering\small
+\begin{subtable}{0.46\linewidth}\centering\wide{\tabPushFold}
+\caption{Push or fold.}\end{subtable}\hfill
+\begin{subtable}{0.52\linewidth}\centering\wide{\tabFrontier}
+\caption{Restricted Nash response, Leduc.}\end{subtable}
+\caption{(a) Equilibrium by effective stack, solved exactly. (b) Gain over the game value
+and own exploitability when the opponent model is trusted with probability $p$; estimated
+models: mean $\pm$ 95\% half-width over \gtSeeds{} seeds.}\label{tab:push}
+\end{table}
+
+A restricted Nash response \citep{johanson2007} plays the best response to an opponent who
+follows the model with probability $p$ and is free otherwise. Trusting the true model with
+$p=0.9$ keeps most of the gain at a fraction of the exploitability; with a model estimated
+from 200 observed hands, moving from $p=0.9$ to $p=1$ \emph{lowers} the gain (paired
+difference over seeds \gtTrustChange{} mbb) while exploitability rises
+severalfold (\cref{tab:push}b). The setting is favourable to estimation: the opponent is a
+parametric deviation from equilibrium and its card is seen in every observed hand.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E5.1_convergence}\caption{Exploitability.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E5.5_frontier}\caption{Exploitation frontier.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E5.4_ranges}\caption{Push and call shares.}\end{subfigure}
+\caption{Equilibrium computation.}\label{fig:games}
+\end{figure}
+
+\section{Tournaments}\label{sec:icm}
+The Malmuth--Harville model draws finishing places in turn with probability proportional to
+remaining chips \citep{harville1973}; equity is $\sum_kP(i\text{ finishes }k)\,
+\mathrm{prize}_k$. Because the probability of the next place depends only on the \emph{set}
+already placed, a dynamic programme over subsets costs $O(2^nn)$ instead of $O(n!)$. For an
+all-in the required equity is
+$(\$_{\text{fold}}-\$_{\text{lose}})/(\$_{\text{win}}-\$_{\text{lose}})$, and the risk
+premium is its excess over the chip requirement. The bubble factor
+$(\$_{\text{fold}}-\$_{\text{lose}})/(\$_{\text{win}}-\$_{\text{fold}})$ is the prize money
+risked per unit gained.
+
+\begin{table}[htbp]
+\centering\small
+\tabIcmMethods
+\caption{Computation time (machine dependent) and sampling error, \icmReplicates{}
+replicates. Enumeration and the subset programme agree to $10^{-12}$ for up to nine players.}
+\label{tab:icm}
+\end{table}
+
+Against \icmReplicates{} runs of \icmTournaments{} simulated tournaments of random all-ins
+between equal players, chip-proportional probabilities of winning hold, but the
+Harville equities err by up to \icmBias{} $\pm$ \icmBiasHalf{} points of the prize pool
+(field \icmBiasField). This is bias relative to that particular chip process, not to real
+play. The Malmuth--Weitzman alternative was not better overall; future-game models were not
+compared. The largest risk premium found was \icmPremiumMax{} points.
+
+\begin{table}[htbp]
+\centering\small
+\tabBubble
+\caption{Blind against blind with four stacks of 10 big blinds and a paid top three: push and
+call shares for chip and prize-money payoffs.}\label{tab:bubble}
+\end{table}
+
+Prize-money games are not zero-sum, so regret matching carries no convergence guarantee;
+every reported solution has a largest best-response gain of at most \icmGain{} of the pool,
+which certifies an approximate equilibrium but not uniqueness. Three-way showdown
+probabilities are sampled.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E6.1_methods}\caption{Methods.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E6.3_risk_premium}\caption{Risk premium.}\end{subfigure}
+\caption{Tournament valuation.}\label{fig:icm}
+\end{figure}
+
+\section{Action prediction}\label{sec:ml}
+\emph{Data.} \mlReplicates{} data sets of \mlHands{} heads-up hands among \mlPlayers{}
+simulated players, with the true probability of every decision recorded. Features are
+position, street, pot and bet sizes, earlier actions, board texture and statistics of the
+actor computed from \emph{earlier} hands only; the ``with cards'' set adds the hand's equity
+and its square. Models are scikit-learn logistic regression, gradient boosting and a neural
+network; the population model omits player statistics. Splits are chronological (60\%
+training, 15\% calibration, 25\% test) with time-series cross-validation inside the training
+block; rewriting later hands leaves earlier features and fitted coefficients unchanged.
+\emph{Scores.} Log loss, the Brier score with its decomposition into reliability, resolution
+and uncertainty \citep{murphy1973}, and class-wise expected calibration error (ECE) with
+15 equal-mass bins.
+
+\begin{table}[htbp]
+\centering\small
+\wide{\tabModels}
+\caption{Test scores with cards before recalibration, mean over \mlReplicates{} data sets
+$\pm$ 95\% half-width. The error is the mean absolute difference from the true
+probabilities.}\label{tab:models}
+\end{table}
+
+The best models recover the true probabilities within \mlResponseError{} (fold, call or
+raise) and \mlBetError{} (check or bet), inside the tolerance of 0.05 fixed in advance;
+logistic regression does not, because the bluff-and-value mixture is not linear in the
+features (\cref{tab:models}). Without cards all models are much less accurate, since the
+truth depends on what is hidden. Isotonic recalibration lowers ECE on average by
+\mlIsotonic{} over the 12 model, task and feature combinations fixed in advance, but raises
+test log loss in all of them; sigmoid recalibration on log-odds lowers ECE by
+\mlSigmoid{} without that cost. The sigmoid result comes from a corrected rerun: the first
+run applied Platt scaling to probabilities, a family that cannot express the identity.
+
+\begin{table}[htbp]
+\centering\small
+\tabLearning
+\caption{Mean absolute error for fold, call or raise with cards against training hands per
+player, \mlReplicates{} data sets; 95\% half-widths are at most \mlCurveHalf.}
+\label{tab:learning}
+\end{table}
+
+\begin{table}[htbp]
+\centering\small
+\tabRangeGain
+\caption{Information about the true hole cards, as gain in mean log probability over a
+uniform range, $\pm$ 95\% half-width over \mlReplicates{} data sets.}\label{tab:rangegain}
+\end{table}
+
+Logistic regression is best with little data and stops improving; the flexible models
+overtake it with more (\cref{tab:learning}). Used as a likelihood in the range filter, a
+learned model is slightly worse than the fitted parametric one (paired difference
+\mlLikelihoodGap{} nats on hands not folded), as expected when the latter
+contains the truth. Training on shown-down hands only, which is all that recorded play
+offers, loses a large part of the information (\cref{tab:rangegain}).
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}{0.49\linewidth}\fig{E7.1_reliability}\caption{Reliability.}\end{subfigure}
+\begin{subfigure}{0.49\linewidth}\fig{E7.2_mean_abs_error}\caption{Learning curves.}\end{subfigure}
+\caption{Action prediction.}\label{fig:ml}
+\end{figure}
+
+\emph{Real data.} The same pipelines were run on the \realHands{} six-player hands that
+Pluribus played against professional players \citep{brown2019pluribus}, as published in the
+PHH dataset under the MIT licence \citep{phhdataset}; \realUnreadable{} hands failed the
+parser's checks. Hands are converted to the PokerStars format and pass the same pot and
+net-result checks, and every hand's net results agree with its recorded finishing stacks.
+The files carry no times, so hands are ordered by session and hand number. Hole cards are
+seen only at showdown, so only public features are used, there is no true probability, and
+one chronological split gives one score per model, with intervals from resampling test
+hands (\cref{tab:real}; \realRowsFold{}, \realRowsResponse{} and \realRowsBet{} test
+decisions).
+
+\begin{table}[htbp]
+\centering\wide{\tabReal}
+\caption{Test scores on the Pluribus hands, public features. Log loss with a 95\% interval
+from 1{,}000 bootstrap resamples of test hands; the intervals are for each model separately,
+not for differences. ECE before and after isotonic recalibration, and the change in log loss
+that recalibration causes.}\label{tab:real}
+\end{table}
+
+Gradient boosting has the lowest log loss in \realBestBoosting{} of the 3 tasks, and its lead
+over the population model is \realGapLow{} to \realGapHigh{} nats; the two intervals are
+disjoint in \realSeparated{} of the 3 tasks, clearly only for the bet decision. Isotonic recalibration lowered ECE in \realEceLower{} of the \realCells{} cases
+and raised log loss in \realLossHigher{}, as on simulated data. The players are five
+professionals and one program in one experiment, every one of them in every hand; the
+result says how predictable these players were, not how predictable human play is in
+general.
+
+\section{Limitations and conclusion}\label{sec:conclusion}
+\begin{enumerate}
+\item An opponent's cards are unknown; ranges are estimates and expected values are only as
+good as the range model.
+\item Showdown data are a biased sample (\cref{sec:opponent}).
+\item The diffusion ignores skewness and heavy tails; the Lundberg analysis quantifies but
+does not remove the gap.
+\item Equilibria are exact only for small games; subgame exploitability is measured within
+the abstraction.
+\item Harville valuation ignores skill and position.
+\item Except for the Pluribus hands of \cref{tab:real}, every opponent studied here is
+simulated, mostly from the same model family that is fitted. The results measure estimation,
+not adequacy for human play.
+\item An equilibrium is a benchmark under a stated model, not a prediction of behaviour.
+\end{enumerate}
+The tool must not be used for assistance during live online play.
+
+Measured against exact references, the gains that survived accounting for computing time
+were large for quasi-Monte Carlo, importance sampling in the far tail of ruin and
+full-traversal CFR+, and modest for proportional stratification and the control variate. Several sophisticated choices did not
+pay: conditional and importance sampling for equity, sampled CFR on small games, and full
+trust in an estimated opponent. The natural next step is real data with a verified licence,
+which would test model adequacy, the one question simulation cannot answer.
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}

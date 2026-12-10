@@ -1,0 +1,33 @@
+field,format,payoff,decision,share,largest_gain_over_total,iterations,converged
+four equal stacks,small blind v big blind,chips,small blind push,0.5866213683,9.050382427e-06,50,True
+four equal stacks,small blind v big blind,chips,big blind call,0.3656506294,9.050382427e-06,50,True
+four equal stacks,small blind v big blind,ICM,small blind push,0.9983073986,6.224671445e-06,50,True
+four equal stacks,small blind v big blind,ICM,big blind call,0.1259217732,6.224671445e-06,50,True
+four equal stacks,three-handed,chips,button push,0.3306973418,8.599524385e-06,50,True
+four equal stacks,three-handed,chips,small blind call,0.1819290067,8.599524385e-06,50,True
+four equal stacks,three-handed,chips,small blind push,0.5777468188,8.599524385e-06,50,True
+four equal stacks,three-handed,chips,big blind call v button,0.2382181667,8.599524385e-06,50,True
+four equal stacks,three-handed,chips,big blind overcall,0.1355822832,8.599524385e-06,50,True
+four equal stacks,three-handed,chips,big blind call v small,0.3673208316,8.599524385e-06,50,True
+four equal stacks,three-handed,ICM,button push,0.3935282071,7.685826116e-06,125,True
+four equal stacks,three-handed,ICM,small blind call,0.03780678401,7.685826116e-06,125,True
+four equal stacks,three-handed,ICM,small blind push,0.9993697125,7.685826116e-06,125,True
+four equal stacks,three-handed,ICM,big blind call v button,0.05711680878,7.685826116e-06,125,True
+four equal stacks,three-handed,ICM,big blind overcall,0.004576847417,7.685826116e-06,125,True
+four equal stacks,three-handed,ICM,big blind call v small,0.1248650767,7.685826116e-06,125,True
+short stack waiting,small blind v big blind,chips,small blind push,0.5864890813,5.918594579e-06,75,True
+short stack waiting,small blind v big blind,chips,big blind call,0.3662426073,5.918594579e-06,75,True
+short stack waiting,small blind v big blind,ICM,small blind push,0.9993815146,7.781257602e-06,100,True
+short stack waiting,small blind v big blind,ICM,big blind call,0.03159637963,7.781257602e-06,100,True
+short stack waiting,three-handed,chips,button push,0.3303845927,5.16237685e-06,75,True
+short stack waiting,three-handed,chips,small blind call,0.1814131077,5.16237685e-06,75,True
+short stack waiting,three-handed,chips,small blind push,0.5758533326,5.16237685e-06,75,True
+short stack waiting,three-handed,chips,big blind call v button,0.2407699038,5.16237685e-06,75,True
+short stack waiting,three-handed,chips,big blind overcall,0.1334988178,5.16237685e-06,75,True
+short stack waiting,three-handed,chips,big blind call v small,0.3675853202,5.16237685e-06,75,True
+short stack waiting,three-handed,ICM,button push,0.9971442775,7.632500177e-06,150,True
+short stack waiting,three-handed,ICM,small blind call,0.02711758015,7.632500177e-06,150,True
+short stack waiting,three-handed,ICM,small blind push,0.9746143806,7.632500177e-06,150,True
+short stack waiting,three-handed,ICM,big blind call v button,0.03156162315,7.632500177e-06,150,True
+short stack waiting,three-handed,ICM,big blind overcall,0.004524486621,7.632500177e-06,150,True
+short stack waiting,three-handed,ICM,big blind call v small,0.02713736894,7.632500177e-06,150,True

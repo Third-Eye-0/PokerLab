@@ -1,0 +1,41 @@
+method,n,spots,rate,spots_below_99,worst_spot_rate,worst_spot,worst_spot_median_se_over_sd
+plain,256,50,0.9498,3,0.13,"7s7h v AA, KK:0.5 | 7d7c2s",0
+plain,1024,50,0.9744,5,0.52,"8s8h v AK:0.3, JJ, TT | 8d8c3s",1.320792714
+plain,4096,50,0.9922,5,0.91,2c2d v AA | Ah7s9d,1.017041497
+plain,16384,50,0.9948,7,0.96,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0.8813869
+plain,65536,50,0.9976,1,0.98,"8c7c v AK, AQ:0.7 | 9c6d2c",0.9059916291
+conditional,256,50,0.9964,3,0.98,"9s9h v AA-TT, A9s:0.5 | 9d5c2h",1.014317792
+conditional,1024,50,0.9966,1,0.98,"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",0.8601942958
+conditional,4096,50,0.996,2,0.96,"7h6h v AA, AKs, KK:0.6 | 5h4s2h",0.7737228645
+conditional,16384,50,0.9972,2,0.98,"AdKd v 22-55, T9s:0.3 | Tc9s4h",0.8663602432
+conditional,65536,50,0.998,2,0.98,"AhKh v QQ v JTs, T9s:0.5 | preflop",0.9276779357
+stratified_proportional,256,50,0.9452,7,0.09,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+stratified_proportional,1024,50,0.9746,8,0.55,"8s8h v AK:0.3, JJ, TT | 8d8c3s",1.327712511
+stratified_proportional,4096,50,0.9942,5,0.91,2c2d v AA | Ah7s9d,1.099962714
+stratified_proportional,16384,50,0.9962,3,0.98,"AhQh v AA:0.5, QJ, QTs | Qs7d4c",0.9601253503
+stratified_proportional,65536,50,0.9964,3,0.98,"KsKh v AA:0.2, QQ, AQ | 8d5s2c",0.8985622952
+stratified_neyman,256,50,0.94,13,0.09,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+stratified_neyman,1024,50,0.9684,8,0.46,"7s7h v AA, KK:0.5 | 7d7c2s",0.0755722975
+stratified_neyman,4096,50,0.9836,5,0.72,2c2d v AA | Ah7s9d,0.8360358468
+stratified_neyman,16384,50,0.9922,6,0.88,"8s8h v AK:0.3, JJ, TT | 8d8c3s",1.026947651
+stratified_neyman,65536,50,0.998,0,0.99,"AsAh v KK-99, AKo | 7c4d2s",0.9634233609
+importance,256,44,0.9422727273,7,0.22,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+importance,1024,44,0.9670454545,3,0.49,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0.2424399093
+importance,4096,44,0.9911363636,4,0.89,2c2d v AA | Ah7s9d,1.183470241
+importance,16384,44,0.9952272727,3,0.96,2c2d v AA | Ah7s9d,0.9315050979
+importance,65536,44,0.9977272727,0,0.99,"7s7h v AA, KK:0.5 | 7d7c2s",1.001925155
+importance_self_normalised,256,44,0.9370454545,6,0.09,"7s7h v AA, KK:0.5 | 7d7c2s",0
+importance_self_normalised,1024,44,0.9627272727,5,0.37,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+importance_self_normalised,4096,44,0.9927272727,7,0.93,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0.9240269582
+importance_self_normalised,16384,44,0.9963636364,1,0.95,2c2d v AA | Ah7s9d,0.8056850683
+importance_self_normalised,65536,44,0.9988636364,0,0.99,"7s7h v AA, KK:0.5 | 7d7c2s",1.015296489
+qmc,256,50,0.9468,8,0.13,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+qmc,1024,50,0.971,8,0.49,"8s8h v AK:0.3, JJ, TT | 8d8c3s",0
+qmc,4096,50,0.9924,8,0.93,2c2d v AA | Ah7s9d,0.9442499063
+qmc,16384,50,0.995,5,0.98,"8s8h v AK:0.3, JJ, TT | 8d8c3s",1.026181682
+qmc,65536,50,0.9948,3,0.98,"KsQs v AK, 77:0.5, A7s | As7s3h",0.9467580013
+control_variate,256,27,0.9966666667,2,0.98,"KsQs v AK, 77:0.5, A7s | As7s3h",0.9711299413
+control_variate,1024,27,0.9985185185,0,0.99,AsKs v QhQd | JsTs2h,0.9543236437
+control_variate,4096,27,0.997037037,0,0.99,6d5d v AA-QQ | Ad7d2c,0.8403096975
+control_variate,16384,27,0.9977777778,1,0.98,AhKd v QcQs | preflop,0.9676451963
+control_variate,65536,27,0.9955555556,1,0.98,"AsKs v JJ, TT:0.5 | preflop",0.9369181707

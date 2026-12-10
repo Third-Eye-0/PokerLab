@@ -1,0 +1,38 @@
+# Continuous integration on every push and pull request: lint, types and the test suite with
+# Python 3.12 on Linux and macOS, and the test suite with Python 3.11 on Linux.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        python-version: ["3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: uv sync --frozen
+      - run: uv run plotly_get_chrome -y  # figure export (kaleido) needs Chrome
+      - run: uv run ruff check .
+      - run: uv run ruff format --check .
+      - run: uv run mypy
+      - run: uv run pytest
+
+  python-311:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+        with:
+          python-version: "3.11"
+      - run: uv sync --frozen --python 3.11
+      - run: uv run --python 3.11 plotly_get_chrome -y
+      - run: uv run --python 3.11 pytest

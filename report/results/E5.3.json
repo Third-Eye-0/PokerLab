@@ -1,0 +1,166 @@
+{
+  "experiment": "E5.3",
+  "seed": 20261205,
+  "parameters": {
+    "kuhn_iterations": 100000,
+    "leduc_iterations": 10000,
+    "sampled_iterations": 100000,
+    "seeds": 30,
+    "checkpoints": 30,
+    "variance_samples": 200000,
+    "wall_plus": 2000,
+    "wall_external": 300000,
+    "wall_outcome": 1000000,
+    "stacks": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "shown_stacks": [
+      5,
+      10,
+      15,
+      25
+    ],
+    "cross_check_stacks": [
+      5,
+      10,
+      15,
+      20,
+      25
+    ],
+    "cross_check_iterations": 2000,
+    "hands": [
+      200,
+      2000
+    ],
+    "steps": 20,
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:33:35+00:00",
+  "runtime_seconds": 61.36,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "variance": [
+      {
+        "game": "kuhn",
+        "scheme": "external",
+        "player": 0,
+        "samples": 200000,
+        "total_variance": 1.9414762725282377,
+        "largest_abs_z": 2.202299773526084,
+        "slots_tested": 12
+      },
+      {
+        "game": "kuhn",
+        "scheme": "external",
+        "player": 1,
+        "samples": 200000,
+        "total_variance": 1.4635509768298842,
+        "largest_abs_z": 1.1098328026053048,
+        "slots_tested": 12
+      },
+      {
+        "game": "kuhn",
+        "scheme": "outcome",
+        "player": 0,
+        "samples": 200000,
+        "total_variance": 9.005695244676224,
+        "largest_abs_z": 0.9658386969633744,
+        "slots_tested": 12
+      },
+      {
+        "game": "kuhn",
+        "scheme": "outcome",
+        "player": 1,
+        "samples": 200000,
+        "total_variance": 4.07619756193781,
+        "largest_abs_z": 1.6751232340289453,
+        "slots_tested": 12
+      },
+      {
+        "game": "leduc",
+        "scheme": "external",
+        "player": 0,
+        "samples": 200000,
+        "total_variance": 159.04591095174547,
+        "largest_abs_z": 2.5909825188684548,
+        "slots_tested": 336
+      },
+      {
+        "game": "leduc",
+        "scheme": "external",
+        "player": 1,
+        "samples": 200000,
+        "total_variance": 98.24235149551363,
+        "largest_abs_z": 2.477322458471935,
+        "slots_tested": 336
+      },
+      {
+        "game": "leduc",
+        "scheme": "outcome",
+        "player": 0,
+        "samples": 200000,
+        "total_variance": 3750.3293175192375,
+        "largest_abs_z": 2.8102081964107404,
+        "slots_tested": 336
+      },
+      {
+        "game": "leduc",
+        "scheme": "outcome",
+        "player": 1,
+        "samples": 200000,
+        "total_variance": 1006.9568579600899,
+        "largest_abs_z": 2.6431345716935213,
+        "slots_tested": 336
+      }
+    ],
+    "final": [
+      {
+        "solver": "CFR+",
+        "iteration": 2000.0,
+        "seconds": 0.03197804099909263,
+        "exploitability_mbb": 0.08137344781754263
+      },
+      {
+        "solver": "MCCFR external",
+        "iteration": 300000.0,
+        "seconds": 0.9102575931985484,
+        "exploitability_mbb": 23.81428458596015
+      },
+      {
+        "solver": "MCCFR outcome",
+        "iteration": 1000000.0,
+        "seconds": 1.0780435766664596,
+        "exploitability_mbb": 64.08197973568132
+      }
+    ]
+  },
+  "files": [
+    "figures/E5.3_wall_clock.pdf",
+    "figures/E5.3_wall_clock.svg",
+    "results/E5.3_variance.csv",
+    "results/E5.3_wall_clock.csv"
+  ]
+}

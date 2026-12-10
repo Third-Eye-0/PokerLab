@@ -1,0 +1,13 @@
+task,features,model,reduction,reduction_half,replicates
+fold,public,gradient boosting,0.003200683229,0.002001247797,30
+fold,public,neural network,0.0009693207346,0.001935133985,30
+fold,with cards,gradient boosting,0.00149249788,0.001504771183,30
+fold,with cards,neural network,0.001217577377,0.002401483515,30
+response,public,gradient boosting,0.005344430279,0.003210981078,30
+response,public,neural network,0.002318524589,0.001760658192,30
+response,with cards,gradient boosting,0.002263094511,0.001226186341,30
+response,with cards,neural network,0.002975156473,0.001638446649,30
+bet,public,gradient boosting,0.003459594307,0.00271235348,30
+bet,public,neural network,0.002894601011,0.001627859087,30
+bet,with cards,gradient boosting,0.0001478094085,0.001226209817,30
+bet,with cards,neural network,0.004018317104,0.001850629556,30

@@ -1,0 +1,97 @@
+{
+  "experiment": "E2.2",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "players": 40,
+    "train_sizes": [
+      10,
+      25,
+      50,
+      100,
+      200,
+      400
+    ],
+    "test_hands": 200,
+    "calibration_replicates": 3000,
+    "reliability_train": 2000,
+    "reliability_test": 500,
+    "change_players": 100,
+    "change_segment": 300,
+    "hazard": 0.005,
+    "window": 20,
+    "burn_in": 40,
+    "thresholds": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9
+    ],
+    "pool": 300,
+    "seed": 20261205,
+    "bin_edges": [
+      0.0,
+      3e-05,
+      0.0001,
+      0.0002,
+      0.0004,
+      0.0006,
+      0.0008,
+      0.001,
+      0.0015,
+      0.002,
+      0.004,
+      0.008,
+      0.016,
+      1.0
+    ]
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:27:03+00:00",
+  "runtime_seconds": 201.65,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "aggregate": [
+      {
+        "source": "true model",
+        "log_loss": 6.378823247089187,
+        "log_loss_half_width": 0.01735141108430503,
+        "calibration_error": 0.05313540738981899,
+        "calibration_error_half_width": 0.005034521239866213,
+        "uniform_log_loss": 6.897704943128693,
+        "uniform_log_loss_half_width": 1.0100870633974547e-15
+      },
+      {
+        "source": "fitted on all hands",
+        "log_loss": 6.383729215807685,
+        "log_loss_half_width": 0.017245687023486802,
+        "calibration_error": 0.05002998010190208,
+        "calibration_error_half_width": 0.005846660299731684,
+        "uniform_log_loss": 6.897704943128693,
+        "uniform_log_loss_half_width": 1.0100870633974547e-15
+      },
+      {
+        "source": "fitted on shown hands only",
+        "log_loss": 6.570906903659593,
+        "log_loss_half_width": 0.017955176316967105,
+        "calibration_error": 0.07815739285808218,
+        "calibration_error_half_width": 0.00812193683487006,
+        "uniform_log_loss": 6.897704943128693,
+        "uniform_log_loss_half_width": 1.0100870633974547e-15
+      }
+    ]
+  },
+  "files": [
+    "figures/E2.2_reliability.pdf",
+    "figures/E2.2_reliability.svg",
+    "results/E2.2_bins.csv",
+    "results/E2.2_curves.csv",
+    "results/E2.2_scores.csv",
+    "results/E2.2_summary.csv"
+  ]
+}

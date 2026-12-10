@@ -1,0 +1,1621 @@
+replicate,statistic,train_hands,method,log_loss,test_opportunities,raw_contradiction_share
+0,vpip,10,raw frequency,0.943339898,6666,0.02145214521
+0,vpip,10,"uniform prior Beta(1,1)",0.6802262221,6666,0.02145214521
+0,vpip,10,hierarchical prior,0.661506242,6666,0.02145214521
+0,pfr,10,raw frequency,0.8567323319,6666,0.02865286529
+0,pfr,10,"uniform prior Beta(1,1)",0.543615102,6666,0.02865286529
+0,pfr,10,hierarchical prior,0.5202534737,6666,0.02865286529
+0,aggression,10,raw frequency,1.892728637,4729,0.1000211461
+0,aggression,10,"uniform prior Beta(1,1)",0.6902519215,4729,0.1000211461
+0,aggression,10,hierarchical prior,0.6618882525,4729,0.1000211461
+0,vpip,25,raw frequency,0.6581115935,6666,0
+0,vpip,25,"uniform prior Beta(1,1)",0.6535851553,6666,0
+0,vpip,25,hierarchical prior,0.6493917744,6666,0
+0,pfr,25,raw frequency,0.6049702834,6666,0.007500750075
+0,pfr,25,"uniform prior Beta(1,1)",0.5203823941,6666,0.007500750075
+0,pfr,25,hierarchical prior,0.5148958797,6666,0.007500750075
+0,aggression,25,raw frequency,0.6814266866,4729,0
+0,aggression,25,"uniform prior Beta(1,1)",0.6579466196,4729,0
+0,aggression,25,hierarchical prior,0.6426346231,4729,0
+0,vpip,50,raw frequency,0.6410721595,6666,0
+0,vpip,50,"uniform prior Beta(1,1)",0.6402550908,6666,0
+0,vpip,50,hierarchical prior,0.639591036,6666,0
+0,pfr,50,raw frequency,0.5332285603,6666,0.002400240024
+0,pfr,50,"uniform prior Beta(1,1)",0.507426918,6666,0.002400240024
+0,pfr,50,hierarchical prior,0.5047673593,6666,0.002400240024
+0,aggression,50,raw frequency,0.6478569084,4729,0
+0,aggression,50,"uniform prior Beta(1,1)",0.6414114059,4729,0
+0,aggression,50,hierarchical prior,0.6371391262,4729,0
+0,vpip,100,raw frequency,0.6341260103,6666,0
+0,vpip,100,"uniform prior Beta(1,1)",0.6342552934,6666,0
+0,vpip,100,hierarchical prior,0.6350475378,6666,0
+0,pfr,100,raw frequency,0.5007666225,6666,0
+0,pfr,100,"uniform prior Beta(1,1)",0.4992993255,6666,0
+0,pfr,100,hierarchical prior,0.4985281115,6666,0
+0,aggression,100,raw frequency,0.6343770746,4729,0
+0,aggression,100,"uniform prior Beta(1,1)",0.6329349999,4729,0
+0,aggression,100,hierarchical prior,0.6314060898,4729,0
+0,vpip,200,raw frequency,0.6290254833,6666,0
+0,vpip,200,"uniform prior Beta(1,1)",0.6291210507,6666,0
+0,vpip,200,hierarchical prior,0.62954675,6666,0
+0,pfr,200,raw frequency,0.4951884829,6666,0
+0,pfr,200,"uniform prior Beta(1,1)",0.4949765339,6666,0
+0,pfr,200,hierarchical prior,0.4947538295,6666,0
+0,aggression,200,raw frequency,0.6265157381,4729,0
+0,aggression,200,"uniform prior Beta(1,1)",0.6262923094,4729,0
+0,aggression,200,hierarchical prior,0.6259940399,4729,0
+0,vpip,400,raw frequency,0.6265632456,6666,0
+0,vpip,400,"uniform prior Beta(1,1)",0.6266146978,6666,0
+0,vpip,400,hierarchical prior,0.6267712686,6666,0
+0,pfr,400,raw frequency,0.4948620829,6666,0
+0,pfr,400,"uniform prior Beta(1,1)",0.4946973202,6666,0
+0,pfr,400,hierarchical prior,0.4946158649,6666,0
+0,aggression,400,raw frequency,0.6239450114,4729,0
+0,aggression,400,"uniform prior Beta(1,1)",0.623831177,4729,0
+0,aggression,400,hierarchical prior,0.6236308457,4729,0
+1,vpip,10,raw frequency,0.9748015907,6666,0.02640264026
+1,vpip,10,"uniform prior Beta(1,1)",0.6671930348,6666,0.02640264026
+1,vpip,10,hierarchical prior,0.6534814036,6666,0.02640264026
+1,pfr,10,raw frequency,0.8576812029,6666,0.02880288029
+1,pfr,10,"uniform prior Beta(1,1)",0.5339978338,6666,0.02880288029
+1,pfr,10,hierarchical prior,0.5234907159,6666,0.02880288029
+1,aggression,10,raw frequency,1.043478941,4567,0.0280271513
+1,aggression,10,"uniform prior Beta(1,1)",0.6866432388,4567,0.0280271513
+1,aggression,10,hierarchical prior,0.6619116465,4567,0.0280271513
+1,vpip,25,raw frequency,0.6630733127,6666,0
+1,vpip,25,"uniform prior Beta(1,1)",0.6550423023,6666,0
+1,vpip,25,hierarchical prior,0.6482355188,6666,0
+1,pfr,25,raw frequency,0.6485886229,6666,0.01335133513
+1,pfr,25,"uniform prior Beta(1,1)",0.5118649486,6666,0.01335133513
+1,pfr,25,hierarchical prior,0.5081205561,6666,0.01335133513
+1,aggression,25,raw frequency,0.7238881517,4567,0.002846507554
+1,aggression,25,"uniform prior Beta(1,1)",0.6723394594,4567,0.002846507554
+1,aggression,25,hierarchical prior,0.6605458983,4567,0.002846507554
+1,vpip,50,raw frequency,0.6454411304,6666,0
+1,vpip,50,"uniform prior Beta(1,1)",0.6434675172,6666,0
+1,vpip,50,hierarchical prior,0.640785374,6666,0
+1,pfr,50,raw frequency,0.523012498,6666,0.001050105011
+1,pfr,50,"uniform prior Beta(1,1)",0.5069205825,6666,0.001050105011
+1,pfr,50,hierarchical prior,0.5057578774,6666,0.001050105011
+1,aggression,50,raw frequency,0.6599752794,4567,0
+1,aggression,50,"uniform prior Beta(1,1)",0.6540963006,4567,0
+1,aggression,50,hierarchical prior,0.6481448288,4567,0
+1,vpip,100,raw frequency,0.6359755527,6666,0
+1,vpip,100,"uniform prior Beta(1,1)",0.6355005747,6666,0
+1,vpip,100,hierarchical prior,0.6346355402,6666,0
+1,pfr,100,raw frequency,0.5034266402,6666,0
+1,pfr,100,"uniform prior Beta(1,1)",0.5021616541,6666,0
+1,pfr,100,hierarchical prior,0.5015787061,6666,0
+1,aggression,100,raw frequency,0.6438466301,4567,0
+1,aggression,100,"uniform prior Beta(1,1)",0.6426643871,4567,0
+1,aggression,100,hierarchical prior,0.6413287344,4567,0
+1,vpip,200,raw frequency,0.6316026828,6666,0
+1,vpip,200,"uniform prior Beta(1,1)",0.6315191703,6666,0
+1,vpip,200,hierarchical prior,0.631403979,6666,0
+1,pfr,200,raw frequency,0.5007800906,6666,0
+1,pfr,200,"uniform prior Beta(1,1)",0.5003878554,6666,0
+1,pfr,200,hierarchical prior,0.5001227047,6666,0
+1,aggression,200,raw frequency,0.6403688556,4567,0
+1,aggression,200,"uniform prior Beta(1,1)",0.6401666548,4567,0
+1,aggression,200,hierarchical prior,0.6402793645,4567,0
+1,vpip,400,raw frequency,0.630155179,6666,0
+1,vpip,400,"uniform prior Beta(1,1)",0.6301335014,6666,0
+1,vpip,400,hierarchical prior,0.6300835726,6666,0
+1,pfr,400,raw frequency,0.499479831,6666,0
+1,pfr,400,"uniform prior Beta(1,1)",0.4993838864,6666,0
+1,pfr,400,hierarchical prior,0.4992843893,6666,0
+1,aggression,400,raw frequency,0.6387284604,4567,0
+1,aggression,400,"uniform prior Beta(1,1)",0.6386226337,4567,0
+1,aggression,400,hierarchical prior,0.6385100655,4567,0
+2,vpip,10,raw frequency,1.110221646,6704,0.03579952267
+2,vpip,10,"uniform prior Beta(1,1)",0.693690329,6704,0.03579952267
+2,vpip,10,hierarchical prior,0.6684491335,6704,0.03579952267
+2,pfr,10,raw frequency,0.8071246316,6704,0.02729713604
+2,pfr,10,"uniform prior Beta(1,1)",0.514857742,6704,0.02729713604
+2,pfr,10,hierarchical prior,0.5062199825,6704,0.02729713604
+2,aggression,10,raw frequency,1.315753322,4501,0.05487669407
+2,aggression,10,"uniform prior Beta(1,1)",0.6496706589,4501,0.05487669407
+2,aggression,10,hierarchical prior,0.6466971659,4501,0.05487669407
+2,vpip,25,raw frequency,0.6841518202,6704,0
+2,vpip,25,"uniform prior Beta(1,1)",0.6729070193,6704,0
+2,vpip,25,hierarchical prior,0.6623051906,6704,0
+2,pfr,25,raw frequency,0.6183673762,6704,0.01118735084
+2,pfr,25,"uniform prior Beta(1,1)",0.5018844687,6704,0.01118735084
+2,pfr,25,hierarchical prior,0.49839021,6704,0.01118735084
+2,aggression,25,raw frequency,0.6474313102,4501,0
+2,aggression,25,"uniform prior Beta(1,1)",0.6355852816,4501,0
+2,aggression,25,hierarchical prior,0.6303779963,4501,0
+2,vpip,50,raw frequency,0.6579557539,6704,0
+2,vpip,50,"uniform prior Beta(1,1)",0.6561371737,6704,0
+2,vpip,50,hierarchical prior,0.6535708769,6704,0
+2,pfr,50,raw frequency,0.5210091483,6704,0.002386634845
+2,pfr,50,"uniform prior Beta(1,1)",0.4950171246,6704,0.002386634845
+2,pfr,50,hierarchical prior,0.4934034912,6704,0.002386634845
+2,aggression,50,raw frequency,0.6267557616,4501,0
+2,aggression,50,"uniform prior Beta(1,1)",0.6242833504,4501,0
+2,aggression,50,hierarchical prior,0.6221029844,4501,0
+2,vpip,100,raw frequency,0.6523657893,6704,0
+2,vpip,100,"uniform prior Beta(1,1)",0.6517220434,6704,0
+2,vpip,100,hierarchical prior,0.6504578762,6704,0
+2,pfr,100,raw frequency,0.4925292129,6704,0
+2,pfr,100,"uniform prior Beta(1,1)",0.491381247,6704,0
+2,pfr,100,hierarchical prior,0.4904654668,6704,0
+2,aggression,100,raw frequency,0.6238193155,4501,0
+2,aggression,100,"uniform prior Beta(1,1)",0.6230609288,4501,0
+2,aggression,100,hierarchical prior,0.621481997,4501,0
+2,vpip,200,raw frequency,0.6450372457,6704,0
+2,vpip,200,"uniform prior Beta(1,1)",0.6448550871,6704,0
+2,vpip,200,hierarchical prior,0.6445276052,6704,0
+2,pfr,200,raw frequency,0.4896073232,6704,0
+2,pfr,200,"uniform prior Beta(1,1)",0.4893591417,6704,0
+2,pfr,200,hierarchical prior,0.4888566707,6704,0
+2,aggression,200,raw frequency,0.6160966527,4501,0
+2,aggression,200,"uniform prior Beta(1,1)",0.6162884339,4501,0
+2,aggression,200,hierarchical prior,0.6167250216,4501,0
+2,vpip,400,raw frequency,0.6420522559,6704,0
+2,vpip,400,"uniform prior Beta(1,1)",0.642030447,6704,0
+2,vpip,400,hierarchical prior,0.6420253529,6704,0
+2,pfr,400,raw frequency,0.4881076407,6704,0
+2,pfr,400,"uniform prior Beta(1,1)",0.4880441071,6704,0
+2,pfr,400,hierarchical prior,0.4878499699,6704,0
+2,aggression,400,raw frequency,0.6150699113,4501,0
+2,aggression,400,"uniform prior Beta(1,1)",0.6151335197,4501,0
+2,aggression,400,hierarchical prior,0.6152505181,4501,0
+3,vpip,10,raw frequency,0.8303616706,6638,0.01159987948
+3,vpip,10,"uniform prior Beta(1,1)",0.6756969904,6638,0.01159987948
+3,vpip,10,hierarchical prior,0.6604650526,6638,0.01159987948
+3,pfr,10,raw frequency,1.036676037,6638,0.04594757457
+3,pfr,10,"uniform prior Beta(1,1)",0.537454662,6638,0.04594757457
+3,pfr,10,hierarchical prior,0.5274231102,6638,0.04594757457
+3,aggression,10,raw frequency,1.644015103,4396,0.07984531392
+3,aggression,10,"uniform prior Beta(1,1)",0.6731039719,4396,0.07984531392
+3,aggression,10,hierarchical prior,0.6595615219,4396,0.07984531392
+3,vpip,25,raw frequency,0.6654798578,6638,0
+3,vpip,25,"uniform prior Beta(1,1)",0.6595257057,6638,0
+3,vpip,25,hierarchical prior,0.6531538769,6638,0
+3,pfr,25,raw frequency,0.5903532126,6638,0.007231093703
+3,pfr,25,"uniform prior Beta(1,1)",0.5129755334,6638,0.007231093703
+3,pfr,25,hierarchical prior,0.5142443106,6638,0.007231093703
+3,aggression,25,raw frequency,0.8245880098,4396,0.01160145587
+3,aggression,25,"uniform prior Beta(1,1)",0.6635295518,4396,0.01160145587
+3,aggression,25,hierarchical prior,0.6498345616,4396,0.01160145587
+3,vpip,50,raw frequency,0.6491500364,6638,0
+3,vpip,50,"uniform prior Beta(1,1)",0.6480141727,6638,0
+3,vpip,50,hierarchical prior,0.6468570657,6638,0
+3,pfr,50,raw frequency,0.5116446478,6638,0
+3,pfr,50,"uniform prior Beta(1,1)",0.5088990656,6638,0
+3,pfr,50,hierarchical prior,0.5097416828,6638,0
+3,aggression,50,raw frequency,0.6403423211,4396,0
+3,aggression,50,"uniform prior Beta(1,1)",0.6388152214,4396,0
+3,aggression,50,hierarchical prior,0.6404173354,4396,0
+3,vpip,100,raw frequency,0.6430800187,6638,0
+3,vpip,100,"uniform prior Beta(1,1)",0.6429648712,6638,0
+3,vpip,100,hierarchical prior,0.6430760947,6638,0
+3,pfr,100,raw frequency,0.5053398593,6638,0
+3,pfr,100,"uniform prior Beta(1,1)",0.5042951126,6638,0
+3,pfr,100,hierarchical prior,0.5037316422,6638,0
+3,aggression,100,raw frequency,0.6346918743,4396,0
+3,aggression,100,"uniform prior Beta(1,1)",0.6338365803,4396,0
+3,aggression,100,hierarchical prior,0.6338764894,4396,0
+3,vpip,200,raw frequency,0.6382498603,6638,0
+3,vpip,200,"uniform prior Beta(1,1)",0.6382732571,6638,0
+3,vpip,200,hierarchical prior,0.6384690264,6638,0
+3,pfr,200,raw frequency,0.502939626,6638,0
+3,pfr,200,"uniform prior Beta(1,1)",0.5023669686,6638,0
+3,pfr,200,hierarchical prior,0.502012089,6638,0
+3,aggression,200,raw frequency,0.6281216143,4396,0
+3,aggression,200,"uniform prior Beta(1,1)",0.6279005033,4396,0
+3,aggression,200,hierarchical prior,0.6282051224,4396,0
+3,vpip,400,raw frequency,0.6376769308,6638,0
+3,vpip,400,"uniform prior Beta(1,1)",0.6376997739,6638,0
+3,vpip,400,hierarchical prior,0.6378082628,6638,0
+3,pfr,400,raw frequency,0.5007956407,6638,0
+3,pfr,400,"uniform prior Beta(1,1)",0.5007118353,6638,0
+3,pfr,400,hierarchical prior,0.5006267047,6638,0
+3,aggression,400,raw frequency,0.6266652575,4396,0
+3,aggression,400,"uniform prior Beta(1,1)",0.6265552667,4396,0
+3,aggression,400,hierarchical prior,0.626718049,4396,0
+4,vpip,10,raw frequency,0.7723795948,6802,0.007056748015
+4,vpip,10,"uniform prior Beta(1,1)",0.6730776866,6802,0.007056748015
+4,vpip,10,hierarchical prior,0.6602790017,6802,0.007056748015
+4,pfr,10,raw frequency,0.796331149,6802,0.02234636872
+4,pfr,10,"uniform prior Beta(1,1)",0.545490735,6802,0.02234636872
+4,pfr,10,hierarchical prior,0.5232748983,6802,0.02234636872
+4,aggression,10,raw frequency,1.990141039,4724,0.1098645216
+4,aggression,10,"uniform prior Beta(1,1)",0.6777178015,4724,0.1098645216
+4,aggression,10,hierarchical prior,0.6536759457,4724,0.1098645216
+4,vpip,25,raw frequency,0.6637771406,6802,0
+4,vpip,25,"uniform prior Beta(1,1)",0.6567293896,6802,0
+4,vpip,25,hierarchical prior,0.6497671733,6802,0
+4,pfr,25,raw frequency,0.5427531703,6802,0.00161717142
+4,pfr,25,"uniform prior Beta(1,1)",0.5236485571,6802,0.00161717142
+4,pfr,25,hierarchical prior,0.5140632082,6802,0.00161717142
+4,aggression,25,raw frequency,0.9730257091,4724,0.02476714649
+4,aggression,25,"uniform prior Beta(1,1)",0.6626091685,4724,0.02476714649
+4,aggression,25,hierarchical prior,0.6438003359,4724,0.02476714649
+4,vpip,50,raw frequency,0.6517122871,6802,0
+4,vpip,50,"uniform prior Beta(1,1)",0.6499855157,6802,0
+4,vpip,50,hierarchical prior,0.6471685452,6802,0
+4,pfr,50,raw frequency,0.5133529961,6802,0
+4,pfr,50,"uniform prior Beta(1,1)",0.511135037,6802,0
+4,pfr,50,hierarchical prior,0.508003132,6802,0
+4,aggression,50,raw frequency,0.6447660593,4724,0
+4,aggression,50,"uniform prior Beta(1,1)",0.6379334135,4724,0
+4,aggression,50,hierarchical prior,0.6307151945,4724,0
+4,vpip,100,raw frequency,0.6454592984,6802,0
+4,vpip,100,"uniform prior Beta(1,1)",0.6452689138,6802,0
+4,vpip,100,hierarchical prior,0.6449363492,6802,0
+4,pfr,100,raw frequency,0.5070769108,6802,0
+4,pfr,100,"uniform prior Beta(1,1)",0.5059069465,6802,0
+4,pfr,100,hierarchical prior,0.5048341157,6802,0
+4,aggression,100,raw frequency,0.6260030323,4724,0
+4,aggression,100,"uniform prior Beta(1,1)",0.6250622066,4724,0
+4,aggression,100,hierarchical prior,0.6235514586,4724,0
+4,vpip,200,raw frequency,0.6445948843,6802,0
+4,vpip,200,"uniform prior Beta(1,1)",0.6445347484,6802,0
+4,vpip,200,hierarchical prior,0.6443857668,6802,0
+4,pfr,200,raw frequency,0.503298953,6802,0
+4,pfr,200,"uniform prior Beta(1,1)",0.5031111908,6802,0
+4,pfr,200,hierarchical prior,0.5030420638,6802,0
+4,aggression,200,raw frequency,0.6207663437,4724,0
+4,aggression,200,"uniform prior Beta(1,1)",0.6204789004,4724,0
+4,aggression,200,hierarchical prior,0.6197047424,4724,0
+4,vpip,400,raw frequency,0.6433501423,6802,0
+4,vpip,400,"uniform prior Beta(1,1)",0.6433196302,6802,0
+4,vpip,400,hierarchical prior,0.6432683502,6802,0
+4,pfr,400,raw frequency,0.50177154,6802,0
+4,pfr,400,"uniform prior Beta(1,1)",0.5016701934,6802,0
+4,pfr,400,hierarchical prior,0.5015665906,6802,0
+4,aggression,400,raw frequency,0.6202250736,4724,0
+4,aggression,400,"uniform prior Beta(1,1)",0.6201228282,4724,0
+4,aggression,400,hierarchical prior,0.6198476869,4724,0
+5,vpip,10,raw frequency,0.8008443328,6661,0.00975829455
+5,vpip,10,"uniform prior Beta(1,1)",0.6743446471,6661,0.00975829455
+5,vpip,10,hierarchical prior,0.6674369461,6661,0.00975829455
+5,pfr,10,raw frequency,0.924524975,6661,0.0354301156
+5,pfr,10,"uniform prior Beta(1,1)",0.537856372,6661,0.0354301156
+5,pfr,10,hierarchical prior,0.5259316755,6661,0.0354301156
+5,aggression,10,raw frequency,1.472483888,4488,0.06706773619
+5,aggression,10,"uniform prior Beta(1,1)",0.6660596117,4488,0.06706773619
+5,aggression,10,hierarchical prior,0.6593299304,4488,0.06706773619
+5,vpip,25,raw frequency,0.6674212174,6661,0
+5,vpip,25,"uniform prior Beta(1,1)",0.6602208092,6661,0
+5,vpip,25,hierarchical prior,0.6541400995,6661,0
+5,pfr,25,raw frequency,0.6166274998,6661,0.009157784116
+5,pfr,25,"uniform prior Beta(1,1)",0.5165233694,6661,0.009157784116
+5,pfr,25,hierarchical prior,0.5130342243,6661,0.009157784116
+5,aggression,25,raw frequency,0.6598978207,4488,0
+5,aggression,25,"uniform prior Beta(1,1)",0.6493493945,4488,0
+5,aggression,25,hierarchical prior,0.649374645,4488,0
+5,vpip,50,raw frequency,0.6578185083,6661,0
+5,vpip,50,"uniform prior Beta(1,1)",0.6553232048,6661,0
+5,vpip,50,hierarchical prior,0.6515438278,6661,0
+5,pfr,50,raw frequency,0.5090949805,6661,0
+5,pfr,50,"uniform prior Beta(1,1)",0.5049192063,6661,0
+5,pfr,50,hierarchical prior,0.5041913061,6661,0
+5,aggression,50,raw frequency,0.6448635576,4488,0
+5,aggression,50,"uniform prior Beta(1,1)",0.6406515762,4488,0
+5,aggression,50,hierarchical prior,0.6384632223,4488,0
+5,vpip,100,raw frequency,0.6500981197,6661,0
+5,vpip,100,"uniform prior Beta(1,1)",0.6494522067,6661,0
+5,vpip,100,hierarchical prior,0.648240205,6661,0
+5,pfr,100,raw frequency,0.4996905187,6661,0
+5,pfr,100,"uniform prior Beta(1,1)",0.4991276445,6661,0
+5,pfr,100,hierarchical prior,0.4989013195,6661,0
+5,aggression,100,raw frequency,0.6281283211,4488,0
+5,aggression,100,"uniform prior Beta(1,1)",0.627291317,4488,0
+5,aggression,100,hierarchical prior,0.6281149991,4488,0
+5,vpip,200,raw frequency,0.6468463374,6661,0
+5,vpip,200,"uniform prior Beta(1,1)",0.6466982001,6661,0
+5,vpip,200,hierarchical prior,0.6463078959,6661,0
+5,pfr,200,raw frequency,0.4971021638,6661,0
+5,pfr,200,"uniform prior Beta(1,1)",0.496936339,6661,0
+5,pfr,200,hierarchical prior,0.4970276811,6661,0
+5,aggression,200,raw frequency,0.622199677,4488,0
+5,aggression,200,"uniform prior Beta(1,1)",0.6219621668,4488,0
+5,aggression,200,hierarchical prior,0.6219419396,4488,0
+5,vpip,400,raw frequency,0.6455764115,6661,0
+5,vpip,400,"uniform prior Beta(1,1)",0.6455324977,6661,0
+5,vpip,400,hierarchical prior,0.6454008631,6661,0
+5,pfr,400,raw frequency,0.4971835658,6661,0
+5,pfr,400,"uniform prior Beta(1,1)",0.4970637126,6661,0
+5,pfr,400,hierarchical prior,0.4970422905,6661,0
+5,aggression,400,raw frequency,0.6207672822,4488,0
+5,aggression,400,"uniform prior Beta(1,1)",0.6206220464,4488,0
+5,aggression,400,hierarchical prior,0.6205346761,4488,0
+6,vpip,10,raw frequency,0.8351134807,6686,0.01226443314
+6,vpip,10,"uniform prior Beta(1,1)",0.6742895024,6686,0.01226443314
+6,vpip,10,hierarchical prior,0.6643626223,6686,0.01226443314
+6,pfr,10,raw frequency,0.7538931785,6686,0.0209392761
+6,pfr,10,"uniform prior Beta(1,1)",0.5337649568,6686,0.0209392761
+6,pfr,10,hierarchical prior,0.5292048212,6686,0.0209392761
+6,aggression,10,raw frequency,1.551589244,4480,0.07276785714
+6,aggression,10,"uniform prior Beta(1,1)",0.6623795075,4480,0.07276785714
+6,aggression,10,hierarchical prior,0.6417315306,4480,0.07276785714
+6,vpip,25,raw frequency,0.6716817902,6686,0
+6,vpip,25,"uniform prior Beta(1,1)",0.663759943,6686,0
+6,vpip,25,hierarchical prior,0.6588655197,6686,0
+6,pfr,25,raw frequency,0.5608029389,6686,0.004486987736
+6,pfr,25,"uniform prior Beta(1,1)",0.51413572,6686,0.004486987736
+6,pfr,25,hierarchical prior,0.5106280405,6686,0.004486987736
+6,aggression,25,raw frequency,0.8892566455,4480,0.02075892857
+6,aggression,25,"uniform prior Beta(1,1)",0.6431425446,4480,0.02075892857
+6,aggression,25,hierarchical prior,0.6343052753,4480,0.02075892857
+6,vpip,50,raw frequency,0.6532696591,6686,0
+6,vpip,50,"uniform prior Beta(1,1)",0.6516656125,6686,0
+6,vpip,50,hierarchical prior,0.6500111175,6686,0
+6,pfr,50,raw frequency,0.506425986,6686,0
+6,pfr,50,"uniform prior Beta(1,1)",0.5042772344,6686,0
+6,pfr,50,hierarchical prior,0.5039120605,6686,0
+6,aggression,50,raw frequency,0.6282568522,4480,0
+6,aggression,50,"uniform prior Beta(1,1)",0.6256107493,4480,0
+6,aggression,50,hierarchical prior,0.6272420642,4480,0
+6,vpip,100,raw frequency,0.6481158325,6686,0
+6,vpip,100,"uniform prior Beta(1,1)",0.6477598456,6686,0
+6,vpip,100,hierarchical prior,0.6472212902,6686,0
+6,pfr,100,raw frequency,0.5009260611,6686,0
+6,pfr,100,"uniform prior Beta(1,1)",0.5002485328,6686,0
+6,pfr,100,hierarchical prior,0.5003521003,6686,0
+6,aggression,100,raw frequency,0.6180245445,4480,0
+6,aggression,100,"uniform prior Beta(1,1)",0.6176837865,4480,0
+6,aggression,100,hierarchical prior,0.6189286194,4480,0
+6,vpip,200,raw frequency,0.6462431257,6686,0
+6,vpip,200,"uniform prior Beta(1,1)",0.6460925481,6686,0
+6,vpip,200,hierarchical prior,0.645770609,6686,0
+6,pfr,200,raw frequency,0.5006866308,6686,0
+6,pfr,200,"uniform prior Beta(1,1)",0.5003457549,6686,0
+6,pfr,200,hierarchical prior,0.5003407862,6686,0
+6,aggression,200,raw frequency,0.6149672729,4480,0
+6,aggression,200,"uniform prior Beta(1,1)",0.6148882166,4480,0
+6,aggression,200,hierarchical prior,0.6148158982,4480,0
+6,vpip,400,raw frequency,0.643696108,6686,0
+6,vpip,400,"uniform prior Beta(1,1)",0.6436659894,6686,0
+6,vpip,400,hierarchical prior,0.6435916696,6686,0
+6,pfr,400,raw frequency,0.498640352,6686,0
+6,pfr,400,"uniform prior Beta(1,1)",0.4985398177,6686,0
+6,pfr,400,hierarchical prior,0.4985827558,6686,0
+6,aggression,400,raw frequency,0.6116471563,4480,0
+6,aggression,400,"uniform prior Beta(1,1)",0.6116908647,4480,0
+6,aggression,400,hierarchical prior,0.6118917443,4480,0
+7,vpip,10,raw frequency,0.7722643471,6705,0.005369127517
+7,vpip,10,"uniform prior Beta(1,1)",0.6852709554,6705,0.005369127517
+7,vpip,10,hierarchical prior,0.6662853793,6705,0.005369127517
+7,pfr,10,raw frequency,0.9747981607,6705,0.04011931394
+7,pfr,10,"uniform prior Beta(1,1)",0.534717111,6705,0.04011931394
+7,pfr,10,hierarchical prior,0.526501395,6705,0.04011931394
+7,aggression,10,raw frequency,1.429390432,4565,0.06396495071
+7,aggression,10,"uniform prior Beta(1,1)",0.659677387,4565,0.06396495071
+7,aggression,10,hierarchical prior,0.6463418593,4565,0.06396495071
+7,vpip,25,raw frequency,0.6667747325,6705,0
+7,vpip,25,"uniform prior Beta(1,1)",0.6619547485,6705,0
+7,vpip,25,hierarchical prior,0.6577294239,6705,0
+7,pfr,25,raw frequency,0.5606846442,6705,0.004474272931
+7,pfr,25,"uniform prior Beta(1,1)",0.5127216439,6705,0.004474272931
+7,pfr,25,hierarchical prior,0.5078020751,6705,0.004474272931
+7,aggression,25,raw frequency,1.049643386,4565,0.03285870756
+7,aggression,25,"uniform prior Beta(1,1)",0.6535060849,4565,0.03285870756
+7,aggression,25,hierarchical prior,0.6411277014,4565,0.03285870756
+7,vpip,50,raw frequency,0.65006369,6705,0
+7,vpip,50,"uniform prior Beta(1,1)",0.6492631052,6705,0
+7,vpip,50,hierarchical prior,0.6488196633,6705,0
+7,pfr,50,raw frequency,0.5085917893,6705,0
+7,pfr,50,"uniform prior Beta(1,1)",0.5051599158,6705,0
+7,pfr,50,hierarchical prior,0.5025349864,6705,0
+7,aggression,50,raw frequency,0.6314496271,4565,0
+7,aggression,50,"uniform prior Beta(1,1)",0.6259869183,4565,0
+7,aggression,50,hierarchical prior,0.6237220008,4565,0
+7,vpip,100,raw frequency,0.6457223885,6705,0
+7,vpip,100,"uniform prior Beta(1,1)",0.6456542613,6705,0
+7,vpip,100,hierarchical prior,0.6457576201,6705,0
+7,pfr,100,raw frequency,0.5030827413,6705,0
+7,pfr,100,"uniform prior Beta(1,1)",0.5024593336,6705,0
+7,pfr,100,hierarchical prior,0.5013007282,6705,0
+7,aggression,100,raw frequency,0.6194142521,4565,0
+7,aggression,100,"uniform prior Beta(1,1)",0.6178666013,4565,0
+7,aggression,100,hierarchical prior,0.6165199727,4565,0
+7,vpip,200,raw frequency,0.6438319237,6705,0
+7,vpip,200,"uniform prior Beta(1,1)",0.6438320974,6705,0
+7,vpip,200,hierarchical prior,0.6439004995,6705,0
+7,pfr,200,raw frequency,0.4999410426,6705,0
+7,pfr,200,"uniform prior Beta(1,1)",0.4996755537,6705,0
+7,pfr,200,hierarchical prior,0.4992336949,6705,0
+7,aggression,200,raw frequency,0.6114840848,4565,0
+7,aggression,200,"uniform prior Beta(1,1)",0.6111408299,4565,0
+7,aggression,200,hierarchical prior,0.6110052805,4565,0
+7,vpip,400,raw frequency,0.6426665027,6705,0
+7,vpip,400,"uniform prior Beta(1,1)",0.6426556968,6705,0
+7,vpip,400,hierarchical prior,0.6426295155,6705,0
+7,pfr,400,raw frequency,0.4977595395,6705,0
+7,pfr,400,"uniform prior Beta(1,1)",0.4976219481,6705,0
+7,pfr,400,hierarchical prior,0.4974831502,6705,0
+7,aggression,400,raw frequency,0.6108271317,4565,0
+7,aggression,400,"uniform prior Beta(1,1)",0.6107664648,4565,0
+7,aggression,400,hierarchical prior,0.6108530148,4565,0
+8,vpip,10,raw frequency,0.6844879908,6670,0
+8,vpip,10,"uniform prior Beta(1,1)",0.6663247813,6670,0
+8,vpip,10,hierarchical prior,0.6728707091,6670,0
+8,pfr,10,raw frequency,0.8805523213,6670,0.0311844078
+8,pfr,10,"uniform prior Beta(1,1)",0.5418860502,6670,0.0311844078
+8,pfr,10,hierarchical prior,0.5331491727,6670,0.0311844078
+8,aggression,10,raw frequency,1.808514169,4587,0.09526923915
+8,aggression,10,"uniform prior Beta(1,1)",0.6742924877,4587,0.09526923915
+8,aggression,10,hierarchical prior,0.6489766757,4587,0.09526923915
+8,vpip,25,raw frequency,0.6703623565,6670,0
+8,vpip,25,"uniform prior Beta(1,1)",0.6625913019,6670,0
+8,vpip,25,hierarchical prior,0.6637438457,6670,0
+8,pfr,25,raw frequency,0.5158753798,6670,0
+8,pfr,25,"uniform prior Beta(1,1)",0.5174376643,6670,0
+8,pfr,25,hierarchical prior,0.5178841312,6670,0
+8,aggression,25,raw frequency,0.7342583993,4587,0.006104207543
+8,aggression,25,"uniform prior Beta(1,1)",0.654902754,4587,0.006104207543
+8,aggression,25,hierarchical prior,0.6420087041,4587,0.006104207543
+8,vpip,50,raw frequency,0.6522290702,6670,0
+8,vpip,50,"uniform prior Beta(1,1)",0.6500347976,6670,0
+8,vpip,50,hierarchical prior,0.6510747767,6670,0
+8,pfr,50,raw frequency,0.5053549101,6670,0
+8,pfr,50,"uniform prior Beta(1,1)",0.5068217442,6670,0
+8,pfr,50,hierarchical prior,0.5064401232,6670,0
+8,aggression,50,raw frequency,0.6764986776,4587,0.003488118596
+8,aggression,50,"uniform prior Beta(1,1)",0.6380550225,4587,0.003488118596
+8,aggression,50,hierarchical prior,0.6344402633,4587,0.003488118596
+8,vpip,100,raw frequency,0.6392787101,6670,0
+8,vpip,100,"uniform prior Beta(1,1)",0.638736062,6670,0
+8,vpip,100,hierarchical prior,0.6389394136,6670,0
+8,pfr,100,raw frequency,0.5018983585,6670,0
+8,pfr,100,"uniform prior Beta(1,1)",0.5028503667,6670,0
+8,pfr,100,hierarchical prior,0.5037021429,6670,0
+8,aggression,100,raw frequency,0.6317654868,4587,0
+8,aggression,100,"uniform prior Beta(1,1)",0.629845464,4587,0
+8,aggression,100,hierarchical prior,0.6287595406,4587,0
+8,vpip,200,raw frequency,0.6348204372,6670,0
+8,vpip,200,"uniform prior Beta(1,1)",0.6347764596,6670,0
+8,vpip,200,hierarchical prior,0.6349787524,6670,0
+8,pfr,200,raw frequency,0.497936188,6670,0
+8,pfr,200,"uniform prior Beta(1,1)",0.4982906128,6670,0
+8,pfr,200,hierarchical prior,0.4987331292,6670,0
+8,aggression,200,raw frequency,0.6198710708,4587,0
+8,aggression,200,"uniform prior Beta(1,1)",0.6200021722,4587,0
+8,aggression,200,hierarchical prior,0.6210807731,4587,0
+8,vpip,400,raw frequency,0.6327899383,6670,0
+8,vpip,400,"uniform prior Beta(1,1)",0.6327565367,6670,0
+8,vpip,400,hierarchical prior,0.6327816457,6670,0
+8,pfr,400,raw frequency,0.4955932103,6670,0
+8,pfr,400,"uniform prior Beta(1,1)",0.4957531755,6670,0
+8,pfr,400,hierarchical prior,0.4958486962,6670,0
+8,aggression,400,raw frequency,0.6200444927,4587,0
+8,aggression,400,"uniform prior Beta(1,1)",0.6200711712,4587,0
+8,aggression,400,hierarchical prior,0.6203031535,4587,0
+9,vpip,10,raw frequency,0.7831166156,6618,0.007857358719
+9,vpip,10,"uniform prior Beta(1,1)",0.6827732435,6618,0.007857358719
+9,vpip,10,hierarchical prior,0.6796456184,6618,0.007857358719
+9,pfr,10,raw frequency,0.8306676529,6618,0.02598972499
+9,pfr,10,"uniform prior Beta(1,1)",0.5450452792,6618,0.02598972499
+9,pfr,10,hierarchical prior,0.5307186423,6618,0.02598972499
+9,aggression,10,raw frequency,1.280368724,4513,0.04941280745
+9,aggression,10,"uniform prior Beta(1,1)",0.6756421345,4513,0.04941280745
+9,aggression,10,hierarchical prior,0.6609269624,4513,0.04941280745
+9,vpip,25,raw frequency,0.6621361367,6618,0
+9,vpip,25,"uniform prior Beta(1,1)",0.6586263739,6618,0
+9,vpip,25,hierarchical prior,0.6571709893,6618,0
+9,pfr,25,raw frequency,0.5397138285,6618,0.00196433968
+9,pfr,25,"uniform prior Beta(1,1)",0.5172067673,6618,0.00196433968
+9,pfr,25,hierarchical prior,0.5173735375,6618,0.00196433968
+9,aggression,25,raw frequency,0.6911838315,4513,0
+9,aggression,25,"uniform prior Beta(1,1)",0.6668700349,4513,0
+9,aggression,25,hierarchical prior,0.6535166707,4513,0
+9,vpip,50,raw frequency,0.6509532396,6618,0
+9,vpip,50,"uniform prior Beta(1,1)",0.65017645,6618,0
+9,vpip,50,hierarchical prior,0.649392952,6618,0
+9,pfr,50,raw frequency,0.5125545646,6618,0
+9,pfr,50,"uniform prior Beta(1,1)",0.509996842,6618,0
+9,pfr,50,hierarchical prior,0.5107939436,6618,0
+9,aggression,50,raw frequency,0.6530272598,4513,0
+9,aggression,50,"uniform prior Beta(1,1)",0.6469577864,4513,0
+9,aggression,50,hierarchical prior,0.6407252175,4513,0
+9,vpip,100,raw frequency,0.6459674398,6618,0
+9,vpip,100,"uniform prior Beta(1,1)",0.6456967467,6618,0
+9,vpip,100,hierarchical prior,0.6451048602,6618,0
+9,pfr,100,raw frequency,0.5045295832,6618,0
+9,pfr,100,"uniform prior Beta(1,1)",0.5040684212,6618,0
+9,pfr,100,hierarchical prior,0.5048053696,6618,0
+9,aggression,100,raw frequency,0.6346031977,4513,0
+9,aggression,100,"uniform prior Beta(1,1)",0.6337418316,4513,0
+9,aggression,100,hierarchical prior,0.6326198615,4513,0
+9,vpip,200,raw frequency,0.6424868014,6618,0
+9,vpip,200,"uniform prior Beta(1,1)",0.642434327,6618,0
+9,vpip,200,hierarchical prior,0.6422629465,6618,0
+9,pfr,200,raw frequency,0.5024431726,6618,0
+9,pfr,200,"uniform prior Beta(1,1)",0.5023597332,6618,0
+9,pfr,200,hierarchical prior,0.5026410363,6618,0
+9,aggression,200,raw frequency,0.6306924084,4513,0
+9,aggression,200,"uniform prior Beta(1,1)",0.6304672208,4513,0
+9,aggression,200,hierarchical prior,0.6303030247,4513,0
+9,vpip,400,raw frequency,0.6414270672,6618,0
+9,vpip,400,"uniform prior Beta(1,1)",0.6413959842,6618,0
+9,vpip,400,hierarchical prior,0.6412452867,6618,0
+9,pfr,400,raw frequency,0.5018637894,6618,0
+9,pfr,400,"uniform prior Beta(1,1)",0.5018548698,6618,0
+9,pfr,400,hierarchical prior,0.5019883787,6618,0
+9,aggression,400,raw frequency,0.6284257414,4513,0
+9,aggression,400,"uniform prior Beta(1,1)",0.6283123776,4513,0
+9,aggression,400,hierarchical prior,0.6281586163,4513,0
+10,vpip,10,raw frequency,0.9879224828,6645,0.02573363431
+10,vpip,10,"uniform prior Beta(1,1)",0.6776578497,6645,0.02573363431
+10,vpip,10,hierarchical prior,0.6586680351,6645,0.02573363431
+10,pfr,10,raw frequency,0.8823789332,6645,0.0316027088
+10,pfr,10,"uniform prior Beta(1,1)",0.5380546851,6645,0.0316027088
+10,pfr,10,hierarchical prior,0.5219710578,6645,0.0316027088
+10,aggression,10,raw frequency,1.326910576,4431,0.05664635522
+10,aggression,10,"uniform prior Beta(1,1)",0.6475561775,4431,0.05664635522
+10,aggression,10,hierarchical prior,0.6361481291,4431,0.05664635522
+10,vpip,25,raw frequency,0.6626164341,6645,0
+10,vpip,25,"uniform prior Beta(1,1)",0.6532731701,6645,0
+10,vpip,25,hierarchical prior,0.6464999331,6645,0
+10,pfr,25,raw frequency,0.5563086446,6645,0.003611738149
+10,pfr,25,"uniform prior Beta(1,1)",0.5153789216,6645,0.003611738149
+10,pfr,25,hierarchical prior,0.5101576148,6645,0.003611738149
+10,aggression,25,raw frequency,0.8339942472,4431,0.01534642293
+10,aggression,25,"uniform prior Beta(1,1)",0.6457619774,4431,0.01534642293
+10,aggression,25,hierarchical prior,0.6338077305,4431,0.01534642293
+10,vpip,50,raw frequency,0.6405767571,6645,0
+10,vpip,50,"uniform prior Beta(1,1)",0.6391087926,6645,0
+10,vpip,50,hierarchical prior,0.6378049401,6645,0
+10,pfr,50,raw frequency,0.5069118347,6645,0
+10,pfr,50,"uniform prior Beta(1,1)",0.5062640149,6645,0
+10,pfr,50,hierarchical prior,0.505442856,6645,0
+10,aggression,50,raw frequency,0.632961257,4431,0
+10,aggression,50,"uniform prior Beta(1,1)",0.6289834475,4431,0
+10,aggression,50,hierarchical prior,0.6253788202,4431,0
+10,vpip,100,raw frequency,0.6372401724,6645,0
+10,vpip,100,"uniform prior Beta(1,1)",0.6367461247,6645,0
+10,vpip,100,hierarchical prior,0.635982426,6645,0
+10,pfr,100,raw frequency,0.5034503579,6645,0
+10,pfr,100,"uniform prior Beta(1,1)",0.5033471343,6645,0
+10,pfr,100,hierarchical prior,0.5029025539,6645,0
+10,aggression,100,raw frequency,0.6228468262,4431,0
+10,aggression,100,"uniform prior Beta(1,1)",0.622018397,4431,0
+10,aggression,100,hierarchical prior,0.6205490157,4431,0
+10,vpip,200,raw frequency,0.6335346045,6645,0
+10,vpip,200,"uniform prior Beta(1,1)",0.6334051575,6645,0
+10,vpip,200,hierarchical prior,0.633179072,6645,0
+10,pfr,200,raw frequency,0.5002718185,6645,0
+10,pfr,200,"uniform prior Beta(1,1)",0.5004145777,6645,0
+10,pfr,200,hierarchical prior,0.5006175988,6645,0
+10,aggression,200,raw frequency,0.6146590933,4431,0
+10,aggression,200,"uniform prior Beta(1,1)",0.6144207862,4431,0
+10,aggression,200,hierarchical prior,0.6138971019,4431,0
+10,vpip,400,raw frequency,0.6334188313,6645,0
+10,vpip,400,"uniform prior Beta(1,1)",0.633392096,6645,0
+10,vpip,400,hierarchical prior,0.6333470486,6645,0
+10,pfr,400,raw frequency,0.4996259597,6645,0
+10,pfr,400,"uniform prior Beta(1,1)",0.4996159967,6645,0
+10,pfr,400,hierarchical prior,0.4997327254,6645,0
+10,aggression,400,raw frequency,0.6132900085,4431,0
+10,aggression,400,"uniform prior Beta(1,1)",0.6133013905,4431,0
+10,aggression,400,hierarchical prior,0.6133789866,4431,0
+11,vpip,10,raw frequency,0.8461161769,6704,0.01387231504
+11,vpip,10,"uniform prior Beta(1,1)",0.6734242684,6704,0.01387231504
+11,vpip,10,hierarchical prior,0.6639610078,6704,0.01387231504
+11,pfr,10,raw frequency,0.6981752812,6704,0.01566229117
+11,pfr,10,"uniform prior Beta(1,1)",0.5316923492,6704,0.01566229117
+11,pfr,10,hierarchical prior,0.5218547326,6704,0.01566229117
+11,aggression,10,raw frequency,1.53853513,4581,0.07138179437
+11,aggression,10,"uniform prior Beta(1,1)",0.6728938695,4581,0.07138179437
+11,aggression,10,hierarchical prior,0.6568457159,4581,0.07138179437
+11,vpip,25,raw frequency,0.6642663219,6704,0
+11,vpip,25,"uniform prior Beta(1,1)",0.6596664268,6704,0
+11,vpip,25,hierarchical prior,0.6549456331,6704,0
+11,pfr,25,raw frequency,0.5883875938,6704,0.006414081146
+11,pfr,25,"uniform prior Beta(1,1)",0.5155390348,6704,0.006414081146
+11,pfr,25,hierarchical prior,0.511781488,6704,0.006414081146
+11,aggression,25,raw frequency,0.9134779383,4581,0.02204758786
+11,aggression,25,"uniform prior Beta(1,1)",0.6591511037,4581,0.02204758786
+11,aggression,25,hierarchical prior,0.646584652,4581,0.02204758786
+11,vpip,50,raw frequency,0.6555165537,6704,0
+11,vpip,50,"uniform prior Beta(1,1)",0.6539387343,6704,0
+11,vpip,50,hierarchical prior,0.6517053893,6704,0
+11,pfr,50,raw frequency,0.5111485979,6704,0
+11,pfr,50,"uniform prior Beta(1,1)",0.5079920151,6704,0
+11,pfr,50,hierarchical prior,0.5054366991,6704,0
+11,aggression,50,raw frequency,0.6539163825,4581,0
+11,aggression,50,"uniform prior Beta(1,1)",0.6463858238,4581,0
+11,aggression,50,hierarchical prior,0.64026013,4581,0
+11,vpip,100,raw frequency,0.6505756011,6704,0
+11,vpip,100,"uniform prior Beta(1,1)",0.6502441917,6704,0
+11,vpip,100,hierarchical prior,0.6498237027,6704,0
+11,pfr,100,raw frequency,0.5057301801,6704,0
+11,pfr,100,"uniform prior Beta(1,1)",0.5045662796,6704,0
+11,pfr,100,hierarchical prior,0.5039332633,6704,0
+11,aggression,100,raw frequency,0.6338880591,4581,0
+11,aggression,100,"uniform prior Beta(1,1)",0.6321490368,4581,0
+11,aggression,100,hierarchical prior,0.629846564,4581,0
+11,vpip,200,raw frequency,0.6475381015,6704,0
+11,vpip,200,"uniform prior Beta(1,1)",0.6474600014,6704,0
+11,vpip,200,hierarchical prior,0.6473495528,6704,0
+11,pfr,200,raw frequency,0.500928476,6704,0
+11,pfr,200,"uniform prior Beta(1,1)",0.5007414458,6704,0
+11,pfr,200,hierarchical prior,0.5005622026,6704,0
+11,aggression,200,raw frequency,0.6249083136,4581,0
+11,aggression,200,"uniform prior Beta(1,1)",0.6246054022,4581,0
+11,aggression,200,hierarchical prior,0.6239950686,4581,0
+11,vpip,400,raw frequency,0.6463269142,6704,0
+11,vpip,400,"uniform prior Beta(1,1)",0.6463084672,6704,0
+11,vpip,400,hierarchical prior,0.6463025066,6704,0
+11,pfr,400,raw frequency,0.4997539045,6704,0
+11,pfr,400,"uniform prior Beta(1,1)",0.4996900922,6704,0
+11,pfr,400,hierarchical prior,0.4996434502,6704,0
+11,aggression,400,raw frequency,0.6220694047,4581,0
+11,aggression,400,"uniform prior Beta(1,1)",0.621966577,4581,0
+11,aggression,400,hierarchical prior,0.6217018518,4581,0
+12,vpip,10,raw frequency,0.7110268425,6709,0
+12,vpip,10,"uniform prior Beta(1,1)",0.6821999673,6709,0
+12,vpip,10,hierarchical prior,0.6635987616,6709,0
+12,pfr,10,raw frequency,0.7961800856,6709,0.02176181249
+12,pfr,10,"uniform prior Beta(1,1)",0.553940412,6709,0.02176181249
+12,pfr,10,hierarchical prior,0.5460363466,6709,0.02176181249
+12,aggression,10,raw frequency,1.886195613,4560,0.1006578947
+12,aggression,10,"uniform prior Beta(1,1)",0.6852877912,4560,0.1006578947
+12,aggression,10,hierarchical prior,0.6793453447,4560,0.1006578947
+12,vpip,25,raw frequency,0.6652403224,6709,0
+12,vpip,25,"uniform prior Beta(1,1)",0.6584025413,6709,0
+12,vpip,25,hierarchical prior,0.6500857196,6709,0
+12,pfr,25,raw frequency,0.5550020705,6709,0.002086749143
+12,pfr,25,"uniform prior Beta(1,1)",0.5321781249,6709,0.002086749143
+12,pfr,25,hierarchical prior,0.530713815,6709,0.002086749143
+12,aggression,25,raw frequency,0.9469733373,4560,0.02390350877
+12,aggression,25,"uniform prior Beta(1,1)",0.6578820543,4560,0.02390350877
+12,aggression,25,hierarchical prior,0.6483089845,4560,0.02390350877
+12,vpip,50,raw frequency,0.6503320903,6709,0
+12,vpip,50,"uniform prior Beta(1,1)",0.6490858459,6709,0
+12,vpip,50,hierarchical prior,0.6463272812,6709,0
+12,pfr,50,raw frequency,0.5315036271,6709,0
+12,pfr,50,"uniform prior Beta(1,1)",0.5283359047,6709,0
+12,pfr,50,hierarchical prior,0.5278724231,6709,0
+12,aggression,50,raw frequency,0.6504341203,4560,0
+12,aggression,50,"uniform prior Beta(1,1)",0.6433192588,4560,0
+12,aggression,50,hierarchical prior,0.6398612274,4560,0
+12,vpip,100,raw frequency,0.6490532074,6709,0
+12,vpip,100,"uniform prior Beta(1,1)",0.6483745058,6709,0
+12,vpip,100,hierarchical prior,0.6464114898,6709,0
+12,pfr,100,raw frequency,0.5281026055,6709,0
+12,pfr,100,"uniform prior Beta(1,1)",0.5276693934,6709,0
+12,pfr,100,hierarchical prior,0.5270539567,6709,0
+12,aggression,100,raw frequency,0.6256507519,4560,0
+12,aggression,100,"uniform prior Beta(1,1)",0.6241705836,4560,0
+12,aggression,100,hierarchical prior,0.6233010039,4560,0
+12,vpip,200,raw frequency,0.6438545084,6709,0
+12,vpip,200,"uniform prior Beta(1,1)",0.6437162244,6709,0
+12,vpip,200,hierarchical prior,0.6430393971,6709,0
+12,pfr,200,raw frequency,0.5237864804,6709,0
+12,pfr,200,"uniform prior Beta(1,1)",0.5235269958,6709,0
+12,pfr,200,hierarchical prior,0.5232737601,6709,0
+12,aggression,200,raw frequency,0.6193525205,4560,0
+12,aggression,200,"uniform prior Beta(1,1)",0.6192862286,4560,0
+12,aggression,200,hierarchical prior,0.6197260163,4560,0
+12,vpip,400,raw frequency,0.6434440769,6709,0
+12,vpip,400,"uniform prior Beta(1,1)",0.6433837262,6709,0
+12,vpip,400,hierarchical prior,0.6430472452,6709,0
+12,pfr,400,raw frequency,0.5224844383,6709,0
+12,pfr,400,"uniform prior Beta(1,1)",0.5224100687,6709,0
+12,pfr,400,hierarchical prior,0.5223318054,6709,0
+12,aggression,400,raw frequency,0.6165644485,4560,0
+12,aggression,400,"uniform prior Beta(1,1)",0.6165830251,4560,0
+12,aggression,400,hierarchical prior,0.6168740206,4560,0
+13,vpip,10,raw frequency,0.8176088585,6692,0.01135684399
+13,vpip,10,"uniform prior Beta(1,1)",0.6689413548,6692,0.01135684399
+13,vpip,10,hierarchical prior,0.6797888808,6692,0.01135684399
+13,pfr,10,raw frequency,0.8911502943,6692,0.02928870293
+13,pfr,10,"uniform prior Beta(1,1)",0.5651233545,6692,0.02928870293
+13,pfr,10,hierarchical prior,0.5496962999,6692,0.02928870293
+13,aggression,10,raw frequency,1.4973212,4562,0.06817185445
+13,aggression,10,"uniform prior Beta(1,1)",0.6757893538,4562,0.06817185445
+13,aggression,10,hierarchical prior,0.6504315007,4562,0.06817185445
+13,vpip,25,raw frequency,0.657742684,6692,0
+13,vpip,25,"uniform prior Beta(1,1)",0.6536675619,6692,0
+13,vpip,25,hierarchical prior,0.6538495375,6692,0
+13,pfr,25,raw frequency,0.6040496306,6692,0.004931261207
+13,pfr,25,"uniform prior Beta(1,1)",0.5435528336,6692,0.004931261207
+13,pfr,25,hierarchical prior,0.5405830465,6692,0.004931261207
+13,aggression,25,raw frequency,0.7291612603,4562,0.005480052609
+13,aggression,25,"uniform prior Beta(1,1)",0.6505192409,4562,0.005480052609
+13,aggression,25,hierarchical prior,0.6379481521,4562,0.005480052609
+13,vpip,50,raw frequency,0.6402825928,6692,0
+13,vpip,50,"uniform prior Beta(1,1)",0.6391997109,6692,0
+13,vpip,50,hierarchical prior,0.6393876343,6692,0
+13,pfr,50,raw frequency,0.5631075455,6692,0.002839210998
+13,pfr,50,"uniform prior Beta(1,1)",0.5322308004,6692,0.002839210998
+13,pfr,50,hierarchical prior,0.5297672999,6692,0.002839210998
+13,aggression,50,raw frequency,0.644477865,4562,0
+13,aggression,50,"uniform prior Beta(1,1)",0.6381012572,4562,0
+13,aggression,50,hierarchical prior,0.6329106318,4562,0
+13,vpip,100,raw frequency,0.636780002,6692,0
+13,vpip,100,"uniform prior Beta(1,1)",0.6364205827,6692,0
+13,vpip,100,hierarchical prior,0.6359973674,6692,0
+13,pfr,100,raw frequency,0.5290058334,6692,0
+13,pfr,100,"uniform prior Beta(1,1)",0.5273777677,6692,0
+13,pfr,100,hierarchical prior,0.5265708705,6692,0
+13,aggression,100,raw frequency,0.6274923936,4562,0
+13,aggression,100,"uniform prior Beta(1,1)",0.6268538166,4562,0
+13,aggression,100,hierarchical prior,0.6261601936,4562,0
+13,vpip,200,raw frequency,0.6342751483,6692,0
+13,vpip,200,"uniform prior Beta(1,1)",0.6341518676,6692,0
+13,vpip,200,hierarchical prior,0.6339895451,6692,0
+13,pfr,200,raw frequency,0.5253582492,6692,0
+13,pfr,200,"uniform prior Beta(1,1)",0.5248350344,6692,0
+13,pfr,200,hierarchical prior,0.5245010148,6692,0
+13,aggression,200,raw frequency,0.6225522717,4562,0
+13,aggression,200,"uniform prior Beta(1,1)",0.6223406244,4562,0
+13,aggression,200,hierarchical prior,0.6220247145,4562,0
+13,vpip,400,raw frequency,0.6336760121,6692,0
+13,vpip,400,"uniform prior Beta(1,1)",0.6336395416,6692,0
+13,vpip,400,hierarchical prior,0.633652623,6692,0
+13,pfr,400,raw frequency,0.5236049339,6692,0
+13,pfr,400,"uniform prior Beta(1,1)",0.5234281129,6692,0
+13,pfr,400,hierarchical prior,0.5233130748,6692,0
+13,aggression,400,raw frequency,0.6215253763,4562,0
+13,aggression,400,"uniform prior Beta(1,1)",0.621520784,4562,0
+13,aggression,400,hierarchical prior,0.6215194704,4562,0
+14,vpip,10,raw frequency,0.6589712967,6725,0
+14,vpip,10,"uniform prior Beta(1,1)",0.6485583816,6725,0
+14,vpip,10,hierarchical prior,0.6594687953,6725,0
+14,pfr,10,raw frequency,0.7995519672,6725,0.02349442379
+14,pfr,10,"uniform prior Beta(1,1)",0.5403813722,6725,0.02349442379
+14,pfr,10,hierarchical prior,0.5253934001,6725,0.02349442379
+14,aggression,10,raw frequency,1.638383465,4700,0.08021276596
+14,aggression,10,"uniform prior Beta(1,1)",0.6722634932,4700,0.08021276596
+14,aggression,10,hierarchical prior,0.652168545,4700,0.08021276596
+14,vpip,25,raw frequency,0.6332246731,6725,0
+14,vpip,25,"uniform prior Beta(1,1)",0.6311389289,6725,0
+14,vpip,25,hierarchical prior,0.6318749063,6725,0
+14,pfr,25,raw frequency,0.5778274157,6725,0.004907063197
+14,pfr,25,"uniform prior Beta(1,1)",0.5214012077,6725,0.004907063197
+14,pfr,25,hierarchical prior,0.5173574236,6725,0.004907063197
+14,aggression,25,raw frequency,0.7072860699,4700,0.004893617021
+14,aggression,25,"uniform prior Beta(1,1)",0.6371812401,4700,0.004893617021
+14,aggression,25,hierarchical prior,0.6298629259,4700,0.004893617021
+14,vpip,50,raw frequency,0.625563548,6725,0
+14,vpip,50,"uniform prior Beta(1,1)",0.6246644379,6725,0
+14,vpip,50,hierarchical prior,0.6244439233,6725,0
+14,pfr,50,raw frequency,0.5180623562,6725,0
+14,pfr,50,"uniform prior Beta(1,1)",0.5153656588,6725,0
+14,pfr,50,hierarchical prior,0.5124904561,6725,0
+14,aggression,50,raw frequency,0.6363697515,4700,0
+14,aggression,50,"uniform prior Beta(1,1)",0.6284130935,4700,0
+14,aggression,50,hierarchical prior,0.6227209535,4700,0
+14,vpip,100,raw frequency,0.6268361993,6725,0
+14,vpip,100,"uniform prior Beta(1,1)",0.6264093873,6725,0
+14,vpip,100,hierarchical prior,0.6259282307,6725,0
+14,pfr,100,raw frequency,0.511345867,6725,0
+14,pfr,100,"uniform prior Beta(1,1)",0.5102211763,6725,0
+14,pfr,100,hierarchical prior,0.509240049,6725,0
+14,aggression,100,raw frequency,0.6224720544,4700,0
+14,aggression,100,"uniform prior Beta(1,1)",0.6202865054,4700,0
+14,aggression,100,hierarchical prior,0.6188583191,4700,0
+14,vpip,200,raw frequency,0.623256446,6725,0
+14,vpip,200,"uniform prior Beta(1,1)",0.623160752,6725,0
+14,vpip,200,hierarchical prior,0.6230704305,6725,0
+14,pfr,200,raw frequency,0.504987062,6725,0
+14,pfr,200,"uniform prior Beta(1,1)",0.5048553565,6725,0
+14,pfr,200,hierarchical prior,0.5045095708,6725,0
+14,aggression,200,raw frequency,0.6150379182,4700,0
+14,aggression,200,"uniform prior Beta(1,1)",0.6146600011,4700,0
+14,aggression,200,hierarchical prior,0.6140654331,4700,0
+14,vpip,400,raw frequency,0.6206943261,6725,0
+14,vpip,400,"uniform prior Beta(1,1)",0.6206980024,6725,0
+14,vpip,400,hierarchical prior,0.6207587673,6725,0
+14,pfr,400,raw frequency,0.5015479213,6725,0
+14,pfr,400,"uniform prior Beta(1,1)",0.5015331956,6725,0
+14,pfr,400,hierarchical prior,0.5014434981,6725,0
+14,aggression,400,raw frequency,0.6149734021,4700,0
+14,aggression,400,"uniform prior Beta(1,1)",0.6148093197,4700,0
+14,aggression,400,hierarchical prior,0.614481395,4700,0
+15,vpip,10,raw frequency,0.8814498316,6667,0.01439928004
+15,vpip,10,"uniform prior Beta(1,1)",0.698820362,6667,0.01439928004
+15,vpip,10,hierarchical prior,0.6778383421,6667,0.01439928004
+15,pfr,10,raw frequency,0.6076457485,6667,0.004649767512
+15,pfr,10,"uniform prior Beta(1,1)",0.5574230144,6667,0.004649767512
+15,pfr,10,hierarchical prior,0.550766883,6667,0.004649767512
+15,aggression,10,raw frequency,1.317258046,4625,0.05448648649
+15,aggression,10,"uniform prior Beta(1,1)",0.6693339065,4625,0.05448648649
+15,aggression,10,hierarchical prior,0.6526102767,4625,0.05448648649
+15,vpip,25,raw frequency,0.6627156991,6667,0
+15,vpip,25,"uniform prior Beta(1,1)",0.6596921169,6667,0
+15,vpip,25,hierarchical prior,0.659093125,6667,0
+15,pfr,25,raw frequency,0.5264020648,6667,0
+15,pfr,25,"uniform prior Beta(1,1)",0.525149689,6667,0
+15,pfr,25,hierarchical prior,0.5281513253,6667,0
+15,aggression,25,raw frequency,0.6754091365,4625,0
+15,aggression,25,"uniform prior Beta(1,1)",0.6553054435,4625,0
+15,aggression,25,hierarchical prior,0.6453127911,4625,0
+15,vpip,50,raw frequency,0.6488611414,6667,0
+15,vpip,50,"uniform prior Beta(1,1)",0.6480318339,6667,0
+15,vpip,50,hierarchical prior,0.6474569104,6667,0
+15,pfr,50,raw frequency,0.5210962648,6667,0
+15,pfr,50,"uniform prior Beta(1,1)",0.5188186676,6667,0
+15,pfr,50,hierarchical prior,0.5173208597,6667,0
+15,aggression,50,raw frequency,0.6415528255,4625,0
+15,aggression,50,"uniform prior Beta(1,1)",0.6352261313,4625,0
+15,aggression,50,hierarchical prior,0.6302014993,4625,0
+15,vpip,100,raw frequency,0.6441146265,6667,0
+15,vpip,100,"uniform prior Beta(1,1)",0.6439702185,6667,0
+15,vpip,100,hierarchical prior,0.6442279836,6667,0
+15,pfr,100,raw frequency,0.5129386304,6667,0
+15,pfr,100,"uniform prior Beta(1,1)",0.5126133625,6667,0
+15,pfr,100,hierarchical prior,0.5120288141,6667,0
+15,aggression,100,raw frequency,0.6295924066,4625,0
+15,aggression,100,"uniform prior Beta(1,1)",0.6275246267,4625,0
+15,aggression,100,hierarchical prior,0.62503108,4625,0
+15,vpip,200,raw frequency,0.6413936172,6667,0
+15,vpip,200,"uniform prior Beta(1,1)",0.6414110521,6667,0
+15,vpip,200,hierarchical prior,0.6417916443,6667,0
+15,pfr,200,raw frequency,0.5097587612,6667,0
+15,pfr,200,"uniform prior Beta(1,1)",0.5094277099,6667,0
+15,pfr,200,hierarchical prior,0.5091769078,6667,0
+15,aggression,200,raw frequency,0.6222976338,4625,0
+15,aggression,200,"uniform prior Beta(1,1)",0.6216417883,4625,0
+15,aggression,200,hierarchical prior,0.6206624588,4625,0
+15,vpip,400,raw frequency,0.6404206007,6667,0
+15,vpip,400,"uniform prior Beta(1,1)",0.6404232922,6667,0
+15,vpip,400,hierarchical prior,0.6405285771,6667,0
+15,pfr,400,raw frequency,0.5093868095,6667,0
+15,pfr,400,"uniform prior Beta(1,1)",0.5091990784,6667,0
+15,pfr,400,hierarchical prior,0.5091018389,6667,0
+15,aggression,400,raw frequency,0.617925326,4625,0
+15,aggression,400,"uniform prior Beta(1,1)",0.6178042409,4625,0
+15,aggression,400,hierarchical prior,0.6175637965,4625,0
+16,vpip,10,raw frequency,0.7569716646,6583,0.006076257026
+16,vpip,10,"uniform prior Beta(1,1)",0.6733480745,6583,0.006076257026
+16,vpip,10,hierarchical prior,0.6684531538,6583,0.006076257026
+16,pfr,10,raw frequency,0.7564775177,6583,0.02233024457
+16,pfr,10,"uniform prior Beta(1,1)",0.5213041128,6583,0.02233024457
+16,pfr,10,hierarchical prior,0.5143134356,6583,0.02233024457
+16,aggression,10,raw frequency,1.361688243,4328,0.05545286506
+16,aggression,10,"uniform prior Beta(1,1)",0.6839091613,4328,0.05545286506
+16,aggression,10,hierarchical prior,0.6529244737,4328,0.05545286506
+16,vpip,25,raw frequency,0.6593348975,6583,0
+16,vpip,25,"uniform prior Beta(1,1)",0.6551837306,6583,0
+16,vpip,25,hierarchical prior,0.6532619677,6583,0
+16,pfr,25,raw frequency,0.5499142606,6583,0.003797660641
+16,pfr,25,"uniform prior Beta(1,1)",0.5105137633,6583,0.003797660641
+16,pfr,25,hierarchical prior,0.5073329546,6583,0.003797660641
+16,aggression,25,raw frequency,0.8328342691,4328,0.01363216266
+16,aggression,25,"uniform prior Beta(1,1)",0.6591104873,4328,0.01363216266
+16,aggression,25,hierarchical prior,0.6417817805,4328,0.01363216266
+16,vpip,50,raw frequency,0.6451714945,6583,0
+16,vpip,50,"uniform prior Beta(1,1)",0.6443898202,6583,0
+16,vpip,50,hierarchical prior,0.6444285395,6583,0
+16,pfr,50,raw frequency,0.508851977,6583,0.001063344979
+16,pfr,50,"uniform prior Beta(1,1)",0.4985444288,6583,0.001063344979
+16,pfr,50,hierarchical prior,0.4974473815,6583,0.001063344979
+16,aggression,50,raw frequency,0.6469099055,4328,0
+16,aggression,50,"uniform prior Beta(1,1)",0.6408696224,4328,0
+16,aggression,50,hierarchical prior,0.6329942569,4328,0
+16,vpip,100,raw frequency,0.6402035288,6583,0
+16,vpip,100,"uniform prior Beta(1,1)",0.640126494,6583,0
+16,vpip,100,hierarchical prior,0.6406445084,6583,0
+16,pfr,100,raw frequency,0.494938344,6583,0
+16,pfr,100,"uniform prior Beta(1,1)",0.4948782255,6583,0
+16,pfr,100,hierarchical prior,0.4952185438,6583,0
+16,aggression,100,raw frequency,0.6230071292,4328,0
+16,aggression,100,"uniform prior Beta(1,1)",0.6223641453,4328,0
+16,aggression,100,hierarchical prior,0.6209275616,4328,0
+16,vpip,200,raw frequency,0.6365941148,6583,0
+16,vpip,200,"uniform prior Beta(1,1)",0.636605253,6583,0
+16,vpip,200,hierarchical prior,0.6368584605,6583,0
+16,pfr,200,raw frequency,0.4940127997,6583,0
+16,pfr,200,"uniform prior Beta(1,1)",0.4939238743,6583,0
+16,pfr,200,hierarchical prior,0.4939360749,6583,0
+16,aggression,200,raw frequency,0.61495289,4328,0
+16,aggression,200,"uniform prior Beta(1,1)",0.6149049551,4328,0
+16,aggression,200,hierarchical prior,0.614523177,4328,0
+16,vpip,400,raw frequency,0.6342741326,6583,0
+16,vpip,400,"uniform prior Beta(1,1)",0.6343068936,6583,0
+16,vpip,400,hierarchical prior,0.6345014479,6583,0
+16,pfr,400,raw frequency,0.492740199,6583,0
+16,pfr,400,"uniform prior Beta(1,1)",0.4927684474,6583,0
+16,pfr,400,hierarchical prior,0.4928663728,6583,0
+16,aggression,400,raw frequency,0.6136202189,4328,0
+16,aggression,400,"uniform prior Beta(1,1)",0.6136443233,4328,0
+16,aggression,400,hierarchical prior,0.6135108701,4328,0
+17,vpip,10,raw frequency,0.8717099401,6691,0.01330144971
+17,vpip,10,"uniform prior Beta(1,1)",0.6934680195,6691,0.01330144971
+17,vpip,10,hierarchical prior,0.6705989628,6691,0.01330144971
+17,pfr,10,raw frequency,0.8262440986,6691,0.02286653714
+17,pfr,10,"uniform prior Beta(1,1)",0.5627412613,6691,0.02286653714
+17,pfr,10,hierarchical prior,0.543023613,6691,0.02286653714
+17,aggression,10,raw frequency,1.450909497,4527,0.06582725867
+17,aggression,10,"uniform prior Beta(1,1)",0.6605814155,4527,0.06582725867
+17,aggression,10,hierarchical prior,0.6461346619,4527,0.06582725867
+17,vpip,25,raw frequency,0.6690089852,6691,0
+17,vpip,25,"uniform prior Beta(1,1)",0.664116343,6691,0
+17,vpip,25,hierarchical prior,0.6598648499,6691,0
+17,pfr,25,raw frequency,0.5729597559,6691,0.003138544313
+17,pfr,25,"uniform prior Beta(1,1)",0.5322210698,6691,0.003138544313
+17,pfr,25,hierarchical prior,0.5254656997,6691,0.003138544313
+17,aggression,25,raw frequency,0.9069585665,4527,0.02231058096
+17,aggression,25,"uniform prior Beta(1,1)",0.6403175893,4527,0.02231058096
+17,aggression,25,hierarchical prior,0.6312342793,4527,0.02231058096
+17,vpip,50,raw frequency,0.6580432608,6691,0
+17,vpip,50,"uniform prior Beta(1,1)",0.6567501539,6691,0
+17,vpip,50,hierarchical prior,0.6546146719,6691,0
+17,pfr,50,raw frequency,0.5235009448,6691,0
+17,pfr,50,"uniform prior Beta(1,1)",0.5194681983,6691,0
+17,pfr,50,hierarchical prior,0.516672254,6691,0
+17,aggression,50,raw frequency,0.6338953575,4527,0
+17,aggression,50,"uniform prior Beta(1,1)",0.6301686332,4527,0
+17,aggression,50,hierarchical prior,0.6274926455,4527,0
+17,vpip,100,raw frequency,0.6555359993,6691,0
+17,vpip,100,"uniform prior Beta(1,1)",0.6548938798,6691,0
+17,vpip,100,hierarchical prior,0.6531771065,6691,0
+17,pfr,100,raw frequency,0.5174309152,6691,0
+17,pfr,100,"uniform prior Beta(1,1)",0.5158143806,6691,0
+17,pfr,100,hierarchical prior,0.5145430403,6691,0
+17,aggression,100,raw frequency,0.6258929761,4527,0
+17,aggression,100,"uniform prior Beta(1,1)",0.6248081644,4527,0
+17,aggression,100,hierarchical prior,0.6239177183,4527,0
+17,vpip,200,raw frequency,0.651238303,6691,0
+17,vpip,200,"uniform prior Beta(1,1)",0.6511001518,6691,0
+17,vpip,200,hierarchical prior,0.650662829,6691,0
+17,pfr,200,raw frequency,0.5136929977,6691,0
+17,pfr,200,"uniform prior Beta(1,1)",0.5132112741,6691,0
+17,pfr,200,hierarchical prior,0.5127148646,6691,0
+17,aggression,200,raw frequency,0.6211607671,4527,0
+17,aggression,200,"uniform prior Beta(1,1)",0.6208707128,4527,0
+17,aggression,200,hierarchical prior,0.6208129635,4527,0
+17,vpip,400,raw frequency,0.6493904709,6691,0
+17,vpip,400,"uniform prior Beta(1,1)",0.6493701155,6691,0
+17,vpip,400,hierarchical prior,0.6492976801,6691,0
+17,pfr,400,raw frequency,0.5116830192,6691,0
+17,pfr,400,"uniform prior Beta(1,1)",0.5115846009,6691,0
+17,pfr,400,hierarchical prior,0.5114917095,6691,0
+17,aggression,400,raw frequency,0.6179087028,4527,0
+17,aggression,400,"uniform prior Beta(1,1)",0.6178683818,4527,0
+17,aggression,400,hierarchical prior,0.617942569,4527,0
+18,vpip,10,raw frequency,0.8470485245,6699,0.01418122108
+18,vpip,10,"uniform prior Beta(1,1)",0.6730203328,6699,0.01418122108
+18,vpip,10,hierarchical prior,0.6589585488,6699,0.01418122108
+18,pfr,10,raw frequency,0.8834631323,6699,0.02955665025
+18,pfr,10,"uniform prior Beta(1,1)",0.5527450705,6699,0.02955665025
+18,pfr,10,hierarchical prior,0.5378325565,6699,0.02955665025
+18,aggression,10,raw frequency,2.17481045,4571,0.1238241085
+18,aggression,10,"uniform prior Beta(1,1)",0.6989034177,4571,0.1238241085
+18,aggression,10,hierarchical prior,0.6897287484,4571,0.1238241085
+18,vpip,25,raw frequency,0.6564365419,6699,0
+18,vpip,25,"uniform prior Beta(1,1)",0.6526175492,6699,0
+18,vpip,25,hierarchical prior,0.64880761,6699,0
+18,pfr,25,raw frequency,0.6291783624,6699,0.009404388715
+18,pfr,25,"uniform prior Beta(1,1)",0.528638076,6699,0.009404388715
+18,pfr,25,hierarchical prior,0.5234148417,6699,0.009404388715
+18,aggression,25,raw frequency,0.7943198039,4571,0.01050098447
+18,aggression,25,"uniform prior Beta(1,1)",0.6520553075,4571,0.01050098447
+18,aggression,25,hierarchical prior,0.6394104704,4571,0.01050098447
+18,vpip,50,raw frequency,0.647356673,6699,0
+18,vpip,50,"uniform prior Beta(1,1)",0.6467373166,6699,0
+18,vpip,50,hierarchical prior,0.6469288297,6699,0
+18,pfr,50,raw frequency,0.517660428,6699,0
+18,pfr,50,"uniform prior Beta(1,1)",0.5161986765,6699,0
+18,pfr,50,hierarchical prior,0.5148242347,6699,0
+18,aggression,50,raw frequency,0.6783857764,4571,0.003281557646
+18,aggression,50,"uniform prior Beta(1,1)",0.6386359525,4571,0.003281557646
+18,aggression,50,hierarchical prior,0.6328896337,4571,0.003281557646
+18,vpip,100,raw frequency,0.6416155413,6699,0
+18,vpip,100,"uniform prior Beta(1,1)",0.6416032572,6699,0
+18,vpip,100,hierarchical prior,0.6426019717,6699,0
+18,pfr,100,raw frequency,0.5124488641,6699,0
+18,pfr,100,"uniform prior Beta(1,1)",0.5127584411,6699,0
+18,pfr,100,hierarchical prior,0.512624331,6699,0
+18,aggression,100,raw frequency,0.622041904,4571,0
+18,aggression,100,"uniform prior Beta(1,1)",0.6217927044,4571,0
+18,aggression,100,hierarchical prior,0.62187861,4571,0
+18,vpip,200,raw frequency,0.6395187474,6699,0
+18,vpip,200,"uniform prior Beta(1,1)",0.6395832599,6699,0
+18,vpip,200,hierarchical prior,0.6400426544,6699,0
+18,pfr,200,raw frequency,0.50860218,6699,0
+18,pfr,200,"uniform prior Beta(1,1)",0.5085983781,6699,0
+18,pfr,200,hierarchical prior,0.5087927038,6699,0
+18,aggression,200,raw frequency,0.6159256041,4571,0
+18,aggression,200,"uniform prior Beta(1,1)",0.6158488958,4571,0
+18,aggression,200,hierarchical prior,0.6163372064,4571,0
+18,vpip,400,raw frequency,0.6380890918,6699,0
+18,vpip,400,"uniform prior Beta(1,1)",0.6381420409,6699,0
+18,vpip,400,hierarchical prior,0.6384490747,6699,0
+18,pfr,400,raw frequency,0.5066853501,6699,0
+18,pfr,400,"uniform prior Beta(1,1)",0.5067123437,6699,0
+18,pfr,400,hierarchical prior,0.5068427549,6699,0
+18,aggression,400,raw frequency,0.6129218549,4571,0
+18,aggression,400,"uniform prior Beta(1,1)",0.6129150329,4571,0
+18,aggression,400,hierarchical prior,0.613015749,4571,0
+19,vpip,10,raw frequency,0.844318212,6606,0.01347260067
+19,vpip,10,"uniform prior Beta(1,1)",0.6776317751,6606,0.01347260067
+19,vpip,10,hierarchical prior,0.6683205756,6606,0.01347260067
+19,pfr,10,raw frequency,0.7765229809,6606,0.02240387526
+19,pfr,10,"uniform prior Beta(1,1)",0.5356499717,6606,0.02240387526
+19,pfr,10,hierarchical prior,0.5220820092,6606,0.02240387526
+19,aggression,10,raw frequency,1.722370666,4563,0.08941485865
+19,aggression,10,"uniform prior Beta(1,1)",0.6587463783,4563,0.08941485865
+19,aggression,10,hierarchical prior,0.657352069,4563,0.08941485865
+19,vpip,25,raw frequency,0.6574215549,6606,0
+19,vpip,25,"uniform prior Beta(1,1)",0.6546796375,6606,0
+19,vpip,25,hierarchical prior,0.6551796608,6606,0
+19,pfr,25,raw frequency,0.592872985,6606,0.007568876779
+19,pfr,25,"uniform prior Beta(1,1)",0.51584226,6606,0.007568876779
+19,pfr,25,hierarchical prior,0.5132200537,6606,0.007568876779
+19,aggression,25,raw frequency,0.8307459353,4563,0.0157790927
+19,aggression,25,"uniform prior Beta(1,1)",0.6404911944,4563,0.0157790927
+19,aggression,25,hierarchical prior,0.6351166723,4563,0.0157790927
+19,vpip,50,raw frequency,0.6464496952,6606,0
+19,vpip,50,"uniform prior Beta(1,1)",0.6453598141,6606,0
+19,vpip,50,hierarchical prior,0.6445084392,6606,0
+19,pfr,50,raw frequency,0.527000294,6606,0.002270663034
+19,pfr,50,"uniform prior Beta(1,1)",0.5047237045,6606,0.002270663034
+19,pfr,50,hierarchical prior,0.5032765462,6606,0.002270663034
+19,aggression,50,raw frequency,0.6296586735,4563,0
+19,aggression,50,"uniform prior Beta(1,1)",0.6245684238,4563,0
+19,aggression,50,hierarchical prior,0.6229038588,4563,0
+19,vpip,100,raw frequency,0.6403446921,6606,0
+19,vpip,100,"uniform prior Beta(1,1)",0.6402837825,6606,0
+19,vpip,100,hierarchical prior,0.6408730083,6606,0
+19,pfr,100,raw frequency,0.4967003783,6606,0
+19,pfr,100,"uniform prior Beta(1,1)",0.4965657753,6606,0
+19,pfr,100,hierarchical prior,0.4962000487,6606,0
+19,aggression,100,raw frequency,0.6229163303,4563,0
+19,aggression,100,"uniform prior Beta(1,1)",0.6210543957,4563,0
+19,aggression,100,hierarchical prior,0.6199641658,4563,0
+19,vpip,200,raw frequency,0.6369894296,6606,0
+19,vpip,200,"uniform prior Beta(1,1)",0.6369867207,6606,0
+19,vpip,200,hierarchical prior,0.6371150755,6606,0
+19,pfr,200,raw frequency,0.4945312843,6606,0
+19,pfr,200,"uniform prior Beta(1,1)",0.4945461896,6606,0
+19,pfr,200,hierarchical prior,0.4945513925,6606,0
+19,aggression,200,raw frequency,0.613812539,4563,0
+19,aggression,200,"uniform prior Beta(1,1)",0.6137359238,4563,0
+19,aggression,200,hierarchical prior,0.6142825183,4563,0
+19,vpip,400,raw frequency,0.6350296012,6606,0
+19,vpip,400,"uniform prior Beta(1,1)",0.6350320111,6606,0
+19,vpip,400,hierarchical prior,0.6350879498,6606,0
+19,pfr,400,raw frequency,0.4937736613,6606,0
+19,pfr,400,"uniform prior Beta(1,1)",0.4937869179,6606,0
+19,pfr,400,hierarchical prior,0.4938067866,6606,0
+19,aggression,400,raw frequency,0.6107646066,4563,0
+19,aggression,400,"uniform prior Beta(1,1)",0.6107590843,4563,0
+19,aggression,400,hierarchical prior,0.6110501967,4563,0
+20,vpip,10,raw frequency,0.9050765244,6706,0.01923650462
+20,vpip,10,"uniform prior Beta(1,1)",0.6753397844,6706,0.01923650462
+20,vpip,10,hierarchical prior,0.6624002729,6706,0.01923650462
+20,pfr,10,raw frequency,0.9255034707,6706,0.03399940352
+20,pfr,10,"uniform prior Beta(1,1)",0.5525488475,6706,0.03399940352
+20,pfr,10,hierarchical prior,0.5352055794,6706,0.03399940352
+20,aggression,10,raw frequency,1.603706787,4604,0.07558644657
+20,aggression,10,"uniform prior Beta(1,1)",0.6894600742,4604,0.07558644657
+20,aggression,10,hierarchical prior,0.6608665817,4604,0.07558644657
+20,vpip,25,raw frequency,0.6596099052,6706,0
+20,vpip,25,"uniform prior Beta(1,1)",0.6553876615,6706,0
+20,vpip,25,hierarchical prior,0.6514443473,6706,0
+20,pfr,25,raw frequency,0.5570202853,6706,0.002087682672
+20,pfr,25,"uniform prior Beta(1,1)",0.5299028366,6706,0.002087682672
+20,pfr,25,hierarchical prior,0.5246560919,6706,0.002087682672
+20,aggression,25,raw frequency,0.9454803066,4604,0.0232406603
+20,aggression,25,"uniform prior Beta(1,1)",0.6616173502,4604,0.0232406603
+20,aggression,25,hierarchical prior,0.6484998287,4604,0.0232406603
+20,vpip,50,raw frequency,0.6509490178,6706,0
+20,vpip,50,"uniform prior Beta(1,1)",0.6490999107,6706,0
+20,vpip,50,hierarchical prior,0.6467819615,6706,0
+20,pfr,50,raw frequency,0.5289429599,6706,0
+20,pfr,50,"uniform prior Beta(1,1)",0.5270607382,6706,0
+20,pfr,50,hierarchical prior,0.5229455622,6706,0
+20,aggression,50,raw frequency,0.6505437773,4604,0
+20,aggression,50,"uniform prior Beta(1,1)",0.6456820895,4604,0
+20,aggression,50,hierarchical prior,0.6435156835,4604,0
+20,vpip,100,raw frequency,0.6441385343,6706,0
+20,vpip,100,"uniform prior Beta(1,1)",0.6436605526,6706,0
+20,vpip,100,hierarchical prior,0.643196503,6706,0
+20,pfr,100,raw frequency,0.5131713749,6706,0
+20,pfr,100,"uniform prior Beta(1,1)",0.5134335318,6706,0
+20,pfr,100,hierarchical prior,0.5129837958,6706,0
+20,aggression,100,raw frequency,0.6337755921,4604,0
+20,aggression,100,"uniform prior Beta(1,1)",0.6330063517,4604,0
+20,aggression,100,hierarchical prior,0.6320224489,4604,0
+20,vpip,200,raw frequency,0.6422145666,6706,0
+20,vpip,200,"uniform prior Beta(1,1)",0.6421168446,6706,0
+20,vpip,200,hierarchical prior,0.6420246729,6706,0
+20,pfr,200,raw frequency,0.5107222351,6706,0
+20,pfr,200,"uniform prior Beta(1,1)",0.5108095641,6706,0
+20,pfr,200,hierarchical prior,0.510764547,6706,0
+20,aggression,200,raw frequency,0.6286292322,4604,0
+20,aggression,200,"uniform prior Beta(1,1)",0.6283689662,4604,0
+20,aggression,200,hierarchical prior,0.6279139741,4604,0
+20,vpip,400,raw frequency,0.6408243491,6706,0
+20,vpip,400,"uniform prior Beta(1,1)",0.6408106817,6706,0
+20,vpip,400,hierarchical prior,0.6408255059,6706,0
+20,pfr,400,raw frequency,0.510520599,6706,0
+20,pfr,400,"uniform prior Beta(1,1)",0.5104765119,6706,0
+20,pfr,400,hierarchical prior,0.5104297024,6706,0
+20,aggression,400,raw frequency,0.6269173513,4604,0
+20,aggression,400,"uniform prior Beta(1,1)",0.6268243305,4604,0
+20,aggression,400,hierarchical prior,0.6265008957,4604,0
+21,vpip,10,raw frequency,0.7076367053,6644,0
+21,vpip,10,"uniform prior Beta(1,1)",0.6841131804,6644,0
+21,vpip,10,hierarchical prior,0.6745425626,6644,0
+21,pfr,10,raw frequency,0.9224242464,6644,0.03521974714
+21,pfr,10,"uniform prior Beta(1,1)",0.5413034826,6644,0.03521974714
+21,pfr,10,hierarchical prior,0.532663345,6644,0.03521974714
+21,aggression,10,raw frequency,1.92897192,4288,0.1007462687
+21,aggression,10,"uniform prior Beta(1,1)",0.7124061036,4288,0.1007462687
+21,aggression,10,hierarchical prior,0.6961349844,4288,0.1007462687
+21,vpip,25,raw frequency,0.6708712693,6644,0
+21,vpip,25,"uniform prior Beta(1,1)",0.6670926709,6644,0
+21,vpip,25,hierarchical prior,0.664085478,6644,0
+21,pfr,25,raw frequency,0.5621047556,6644,0.003913305238
+21,pfr,25,"uniform prior Beta(1,1)",0.5177736206,6644,0.003913305238
+21,pfr,25,hierarchical prior,0.5190342183,6644,0.003913305238
+21,aggression,25,raw frequency,0.7683922274,4288,0.006296641791
+21,aggression,25,"uniform prior Beta(1,1)",0.674945393,4288,0.006296641791
+21,aggression,25,hierarchical prior,0.65573653,4288,0.006296641791
+21,vpip,50,raw frequency,0.6578901721,6644,0
+21,vpip,50,"uniform prior Beta(1,1)",0.6571236079,6644,0
+21,vpip,50,hierarchical prior,0.6578347393,6644,0
+21,pfr,50,raw frequency,0.525590084,6644,0.001354605659
+21,pfr,50,"uniform prior Beta(1,1)",0.5113230293,6644,0.001354605659
+21,pfr,50,hierarchical prior,0.5103754269,6644,0.001354605659
+21,aggression,50,raw frequency,0.6451422902,4288,0
+21,aggression,50,"uniform prior Beta(1,1)",0.6417555666,4288,0
+21,aggression,50,hierarchical prior,0.6370720317,4288,0
+21,vpip,100,raw frequency,0.65315239,6644,0
+21,vpip,100,"uniform prior Beta(1,1)",0.6528652661,6644,0
+21,vpip,100,hierarchical prior,0.652738022,6644,0
+21,pfr,100,raw frequency,0.5038057035,6644,0
+21,pfr,100,"uniform prior Beta(1,1)",0.5033101028,6644,0
+21,pfr,100,hierarchical prior,0.5030686377,6644,0
+21,aggression,100,raw frequency,0.6367795422,4288,0
+21,aggression,100,"uniform prior Beta(1,1)",0.6355747588,4288,0
+21,aggression,100,hierarchical prior,0.6333881205,4288,0
+21,vpip,200,raw frequency,0.6509051265,6644,0
+21,vpip,200,"uniform prior Beta(1,1)",0.6508251962,6644,0
+21,vpip,200,hierarchical prior,0.6509648055,6644,0
+21,pfr,200,raw frequency,0.5011956886,6644,0
+21,pfr,200,"uniform prior Beta(1,1)",0.5009922737,6644,0
+21,pfr,200,hierarchical prior,0.5008473112,6644,0
+21,aggression,200,raw frequency,0.6316056755,4288,0
+21,aggression,200,"uniform prior Beta(1,1)",0.6313623811,4288,0
+21,aggression,200,hierarchical prior,0.6305751652,4288,0
+21,vpip,400,raw frequency,0.6499359652,6644,0
+21,vpip,400,"uniform prior Beta(1,1)",0.6499112071,6644,0
+21,vpip,400,hierarchical prior,0.6499818024,6644,0
+21,pfr,400,raw frequency,0.5010943765,6644,0
+21,pfr,400,"uniform prior Beta(1,1)",0.5008874387,6644,0
+21,pfr,400,hierarchical prior,0.5007790282,6644,0
+21,aggression,400,raw frequency,0.6269997865,4288,0
+21,aggression,400,"uniform prior Beta(1,1)",0.6270136516,4288,0
+21,aggression,400,hierarchical prior,0.6268516299,4288,0
+22,vpip,10,raw frequency,0.8241280184,6635,0.01115297664
+22,vpip,10,"uniform prior Beta(1,1)",0.6743902737,6635,0.01115297664
+22,vpip,10,hierarchical prior,0.658127055,6635,0.01115297664
+22,pfr,10,raw frequency,0.7160462051,6635,0.01612660136
+22,pfr,10,"uniform prior Beta(1,1)",0.5411312995,6635,0.01612660136
+22,pfr,10,hierarchical prior,0.5349303306,6635,0.01612660136
+22,aggression,10,raw frequency,1.785174405,4631,0.09544374865
+22,aggression,10,"uniform prior Beta(1,1)",0.6662930293,4631,0.09544374865
+22,aggression,10,hierarchical prior,0.6447266552,4631,0.09544374865
+22,vpip,25,raw frequency,0.7321625572,6635,0.006782215524
+22,vpip,25,"uniform prior Beta(1,1)",0.6538036985,6635,0.006782215524
+22,vpip,25,hierarchical prior,0.6444202487,6635,0.006782215524
+22,pfr,25,raw frequency,0.5442050468,6635,0.001657874906
+22,pfr,25,"uniform prior Beta(1,1)",0.5228505538,6635,0.001657874906
+22,pfr,25,hierarchical prior,0.5190454794,6635,0.001657874906
+22,aggression,25,raw frequency,0.6435914602,4631,0
+22,aggression,25,"uniform prior Beta(1,1)",0.631988407,4631,0
+22,aggression,25,hierarchical prior,0.6244987986,4631,0
+22,vpip,50,raw frequency,0.641424795,6635,0
+22,vpip,50,"uniform prior Beta(1,1)",0.6396495543,6635,0
+22,vpip,50,hierarchical prior,0.6376698923,6635,0
+22,pfr,50,raw frequency,0.5195544992,6635,0
+22,pfr,50,"uniform prior Beta(1,1)",0.5176534175,6635,0
+22,pfr,50,hierarchical prior,0.5162664774,6635,0
+22,aggression,50,raw frequency,0.6228067439,4631,0
+22,aggression,50,"uniform prior Beta(1,1)",0.6192022034,4631,0
+22,aggression,50,hierarchical prior,0.6159395789,4631,0
+22,vpip,100,raw frequency,0.6375029975,6635,0
+22,vpip,100,"uniform prior Beta(1,1)",0.6368605168,6635,0
+22,vpip,100,hierarchical prior,0.6357276717,6635,0
+22,pfr,100,raw frequency,0.5121968069,6635,0
+22,pfr,100,"uniform prior Beta(1,1)",0.5115650814,6635,0
+22,pfr,100,hierarchical prior,0.5108474417,6635,0
+22,aggression,100,raw frequency,0.6159142455,4631,0
+22,aggression,100,"uniform prior Beta(1,1)",0.6148496192,4631,0
+22,aggression,100,hierarchical prior,0.6129921707,4631,0
+22,vpip,200,raw frequency,0.6328669168,6635,0
+22,vpip,200,"uniform prior Beta(1,1)",0.6328009779,6635,0
+22,vpip,200,hierarchical prior,0.6326347521,6635,0
+22,pfr,200,raw frequency,0.5106858666,6635,0
+22,pfr,200,"uniform prior Beta(1,1)",0.5105441001,6635,0
+22,pfr,200,hierarchical prior,0.5105157747,6635,0
+22,aggression,200,raw frequency,0.6107952381,4631,0
+22,aggression,200,"uniform prior Beta(1,1)",0.6103790373,4631,0
+22,aggression,200,hierarchical prior,0.6094329026,4631,0
+22,vpip,400,raw frequency,0.6320101411,6635,0
+22,vpip,400,"uniform prior Beta(1,1)",0.6319890768,6635,0
+22,vpip,400,hierarchical prior,0.6318997081,6635,0
+22,pfr,400,raw frequency,0.5090934443,6635,0
+22,pfr,400,"uniform prior Beta(1,1)",0.5091021185,6635,0
+22,pfr,400,hierarchical prior,0.5092932219,6635,0
+22,aggression,400,raw frequency,0.6079346882,4631,0
+22,aggression,400,"uniform prior Beta(1,1)",0.6078425574,4631,0
+22,aggression,400,hierarchical prior,0.6075279433,4631,0
+23,vpip,10,raw frequency,0.6744424601,6755,0
+23,vpip,10,"uniform prior Beta(1,1)",0.6608189811,6755,0
+23,vpip,10,hierarchical prior,0.664042509,6755,0
+23,pfr,10,raw frequency,0.8244241057,6755,0.02531458179
+23,pfr,10,"uniform prior Beta(1,1)",0.5463798431,6755,0.02531458179
+23,pfr,10,hierarchical prior,0.5308321885,6755,0.02531458179
+23,aggression,10,raw frequency,1.67044786,4481,0.08279401919
+23,aggression,10,"uniform prior Beta(1,1)",0.6792168617,4481,0.08279401919
+23,aggression,10,hierarchical prior,0.6521805613,4481,0.08279401919
+23,vpip,25,raw frequency,0.6610307293,6755,0
+23,vpip,25,"uniform prior Beta(1,1)",0.6554872903,6755,0
+23,vpip,25,hierarchical prior,0.6493428841,6755,0
+23,pfr,25,raw frequency,0.56713545,6755,0.00325684678
+23,pfr,25,"uniform prior Beta(1,1)",0.5281056533,6755,0.00325684678
+23,pfr,25,hierarchical prior,0.5212095024,6755,0.00325684678
+23,aggression,25,raw frequency,0.9013891514,4481,0.0200848025
+23,aggression,25,"uniform prior Beta(1,1)",0.6641818476,4481,0.0200848025
+23,aggression,25,hierarchical prior,0.647164156,4481,0.0200848025
+23,vpip,50,raw frequency,0.6498764644,6755,0
+23,vpip,50,"uniform prior Beta(1,1)",0.6484848317,6755,0
+23,vpip,50,hierarchical prior,0.6458636732,6755,0
+23,pfr,50,raw frequency,0.5157410261,6755,0
+23,pfr,50,"uniform prior Beta(1,1)",0.5141270423,6755,0
+23,pfr,50,hierarchical prior,0.5118590838,6755,0
+23,aggression,50,raw frequency,0.733202675,4481,0.006694934166
+23,aggression,50,"uniform prior Beta(1,1)",0.654236607,4481,0.006694934166
+23,aggression,50,hierarchical prior,0.6451692548,4481,0.006694934166
+23,vpip,100,raw frequency,0.6462285749,6755,0
+23,vpip,100,"uniform prior Beta(1,1)",0.6459959815,6755,0
+23,vpip,100,hierarchical prior,0.6452551743,6755,0
+23,pfr,100,raw frequency,0.5159010882,6755,0
+23,pfr,100,"uniform prior Beta(1,1)",0.5140673189,6755,0
+23,pfr,100,hierarchical prior,0.51305134,6755,0
+23,aggression,100,raw frequency,0.6440264186,4481,0
+23,aggression,100,"uniform prior Beta(1,1)",0.6416647919,4481,0
+23,aggression,100,hierarchical prior,0.6378279184,4481,0
+23,vpip,200,raw frequency,0.6426987627,6755,0
+23,vpip,200,"uniform prior Beta(1,1)",0.6426989514,6755,0
+23,vpip,200,hierarchical prior,0.6427711492,6755,0
+23,pfr,200,raw frequency,0.5100869329,6755,0
+23,pfr,200,"uniform prior Beta(1,1)",0.5097339952,6755,0
+23,pfr,200,hierarchical prior,0.5094291637,6755,0
+23,aggression,200,raw frequency,0.6380451876,4481,0
+23,aggression,200,"uniform prior Beta(1,1)",0.6373451732,4481,0
+23,aggression,200,hierarchical prior,0.6355630824,4481,0
+23,vpip,400,raw frequency,0.6425461244,6755,0
+23,vpip,400,"uniform prior Beta(1,1)",0.6425279935,6755,0
+23,vpip,400,hierarchical prior,0.6424649311,6755,0
+23,pfr,400,raw frequency,0.5099420555,6755,0
+23,pfr,400,"uniform prior Beta(1,1)",0.5097624002,6755,0
+23,pfr,400,hierarchical prior,0.5096295388,6755,0
+23,aggression,400,raw frequency,0.6322202718,4481,0
+23,aggression,400,"uniform prior Beta(1,1)",0.6320740687,4481,0
+23,aggression,400,hierarchical prior,0.6315289106,4481,0
+24,vpip,10,raw frequency,0.8618616261,6597,0.01273306048
+24,vpip,10,"uniform prior Beta(1,1)",0.6939016671,6597,0.01273306048
+24,vpip,10,hierarchical prior,0.6960043489,6597,0.01273306048
+24,pfr,10,raw frequency,0.7758760141,6597,0.02288919206
+24,pfr,10,"uniform prior Beta(1,1)",0.5358672889,6597,0.02288919206
+24,pfr,10,hierarchical prior,0.5185224863,6597,0.02288919206
+24,aggression,10,raw frequency,1.436788527,4192,0.06130725191
+24,aggression,10,"uniform prior Beta(1,1)",0.6886179176,4192,0.06130725191
+24,aggression,10,hierarchical prior,0.6669131163,4192,0.06130725191
+24,vpip,25,raw frequency,0.6832522003,6597,0
+24,vpip,25,"uniform prior Beta(1,1)",0.676556827,6597,0
+24,vpip,25,hierarchical prior,0.6730620586,6597,0
+24,pfr,25,raw frequency,0.5573464157,6597,0.005153857814
+24,pfr,25,"uniform prior Beta(1,1)",0.5045060639,6597,0.005153857814
+24,pfr,25,hierarchical prior,0.5036948269,6597,0.005153857814
+24,aggression,25,raw frequency,0.6660432193,4192,0
+24,aggression,25,"uniform prior Beta(1,1)",0.6582205007,4192,0
+24,aggression,25,hierarchical prior,0.6538855071,4192,0
+24,vpip,50,raw frequency,0.6681127258,6597,0
+24,vpip,50,"uniform prior Beta(1,1)",0.666566178,6597,0
+24,vpip,50,hierarchical prior,0.6646952032,6597,0
+24,pfr,50,raw frequency,0.5267706255,6597,0.0022737608
+24,pfr,50,"uniform prior Beta(1,1)",0.5039793829,6597,0.0022737608
+24,pfr,50,hierarchical prior,0.5026819993,6597,0.0022737608
+24,aggression,50,raw frequency,0.6341120245,4192,0
+24,aggression,50,"uniform prior Beta(1,1)",0.6344089401,4192,0
+24,aggression,50,hierarchical prior,0.6398833991,4192,0
+24,vpip,100,raw frequency,0.6594967283,6597,0
+24,vpip,100,"uniform prior Beta(1,1)",0.6590550227,6597,0
+24,vpip,100,hierarchical prior,0.6585638175,6597,0
+24,pfr,100,raw frequency,0.4946071749,6597,0
+24,pfr,100,"uniform prior Beta(1,1)",0.4946836583,6597,0
+24,pfr,100,hierarchical prior,0.4946954684,6597,0
+24,aggression,100,raw frequency,0.6286885456,4192,0
+24,aggression,100,"uniform prior Beta(1,1)",0.6287351696,4192,0
+24,aggression,100,hierarchical prior,0.6297437559,4192,0
+24,vpip,200,raw frequency,0.6560738679,6597,0
+24,vpip,200,"uniform prior Beta(1,1)",0.6559239874,6597,0
+24,vpip,200,hierarchical prior,0.6557503414,6597,0
+24,pfr,200,raw frequency,0.4920553531,6597,0
+24,pfr,200,"uniform prior Beta(1,1)",0.4921726945,6597,0
+24,pfr,200,hierarchical prior,0.4919596749,6597,0
+24,aggression,200,raw frequency,0.6253042004,4192,0
+24,aggression,200,"uniform prior Beta(1,1)",0.6251947748,4192,0
+24,aggression,200,hierarchical prior,0.6253171158,4192,0
+24,vpip,400,raw frequency,0.6536620947,6597,0
+24,vpip,400,"uniform prior Beta(1,1)",0.6536182691,6597,0
+24,vpip,400,hierarchical prior,0.653617689,6597,0
+24,pfr,400,raw frequency,0.4914995504,6597,0
+24,pfr,400,"uniform prior Beta(1,1)",0.4915671763,6597,0
+24,pfr,400,hierarchical prior,0.4914120474,6597,0
+24,aggression,400,raw frequency,0.6220501862,4192,0
+24,aggression,400,"uniform prior Beta(1,1)",0.6220508362,4192,0
+24,aggression,400,hierarchical prior,0.6221660937,4192,0
+25,vpip,10,raw frequency,0.6753755807,6700,0
+25,vpip,10,"uniform prior Beta(1,1)",0.6634594031,6700,0
+25,vpip,10,hierarchical prior,0.6721845555,6700,0
+25,pfr,10,raw frequency,0.8335292699,6700,0.02880597015
+25,pfr,10,"uniform prior Beta(1,1)",0.5238531601,6700,0.02880597015
+25,pfr,10,hierarchical prior,0.5203143077,6700,0.02880597015
+25,aggression,10,raw frequency,1.467113165,4641,0.06679594915
+25,aggression,10,"uniform prior Beta(1,1)",0.670840759,4641,0.06679594915
+25,aggression,10,hierarchical prior,0.6460364817,4641,0.06679594915
+25,vpip,25,raw frequency,0.6524459743,6700,0
+25,vpip,25,"uniform prior Beta(1,1)",0.6502238645,6700,0
+25,vpip,25,hierarchical prior,0.6506840176,6700,0
+25,pfr,25,raw frequency,0.5821866561,6700,0.006268656716
+25,pfr,25,"uniform prior Beta(1,1)",0.5131568184,6700,0.006268656716
+25,pfr,25,hierarchical prior,0.5138934494,6700,0.006268656716
+25,aggression,25,raw frequency,0.6897482489,4641,0.003447532859
+25,aggression,25,"uniform prior Beta(1,1)",0.643587952,4641,0.003447532859
+25,aggression,25,hierarchical prior,0.6353055165,4641,0.003447532859
+25,vpip,50,raw frequency,0.6454579376,6700,0
+25,vpip,50,"uniform prior Beta(1,1)",0.6450220352,6700,0
+25,vpip,50,hierarchical prior,0.6454634196,6700,0
+25,pfr,50,raw frequency,0.5037815691,6700,0
+25,pfr,50,"uniform prior Beta(1,1)",0.5026958326,6700,0
+25,pfr,50,hierarchical prior,0.5049731839,6700,0
+25,aggression,50,raw frequency,0.6368745585,4641,0
+25,aggression,50,"uniform prior Beta(1,1)",0.632951231,4641,0
+25,aggression,50,hierarchical prior,0.6279157401,4641,0
+25,vpip,100,raw frequency,0.6393237283,6700,0
+25,vpip,100,"uniform prior Beta(1,1)",0.6392116508,6700,0
+25,vpip,100,hierarchical prior,0.639405656,6700,0
+25,pfr,100,raw frequency,0.4996796458,6700,0
+25,pfr,100,"uniform prior Beta(1,1)",0.4993733323,6700,0
+25,pfr,100,hierarchical prior,0.4998229213,6700,0
+25,aggression,100,raw frequency,0.6229464643,4641,0
+25,aggression,100,"uniform prior Beta(1,1)",0.6222305715,4641,0
+25,aggression,100,hierarchical prior,0.6210351632,4641,0
+25,vpip,200,raw frequency,0.6384794975,6700,0
+25,vpip,200,"uniform prior Beta(1,1)",0.6383778777,6700,0
+25,vpip,200,hierarchical prior,0.6381602591,6700,0
+25,pfr,200,raw frequency,0.4976595877,6700,0
+25,pfr,200,"uniform prior Beta(1,1)",0.4975219068,6700,0
+25,pfr,200,hierarchical prior,0.4976382687,6700,0
+25,aggression,200,raw frequency,0.6193449665,4641,0
+25,aggression,200,"uniform prior Beta(1,1)",0.6191353622,4641,0
+25,aggression,200,hierarchical prior,0.6186673336,4641,0
+25,vpip,400,raw frequency,0.6379081321,6700,0
+25,vpip,400,"uniform prior Beta(1,1)",0.6378595887,6700,0
+25,vpip,400,hierarchical prior,0.6377055524,6700,0
+25,pfr,400,raw frequency,0.4978793925,6700,0
+25,pfr,400,"uniform prior Beta(1,1)",0.4977332955,6700,0
+25,pfr,400,hierarchical prior,0.4978082761,6700,0
+25,aggression,400,raw frequency,0.6166259693,4641,0
+25,aggression,400,"uniform prior Beta(1,1)",0.6166297476,4641,0
+25,aggression,400,hierarchical prior,0.6166683473,4641,0
+26,vpip,10,raw frequency,0.8585536291,6612,0.01406533575
+26,vpip,10,"uniform prior Beta(1,1)",0.6805604992,6612,0.01406533575
+26,vpip,10,hierarchical prior,0.6621842633,6612,0.01406533575
+26,pfr,10,raw frequency,1.005037722,6612,0.04038112523
+26,pfr,10,"uniform prior Beta(1,1)",0.5621845413,6612,0.04038112523
+26,pfr,10,hierarchical prior,0.5507165126,6612,0.04038112523
+26,aggression,10,raw frequency,1.595760771,4403,0.07880990234
+26,aggression,10,"uniform prior Beta(1,1)",0.6628843988,4403,0.07880990234
+26,aggression,10,hierarchical prior,0.6511114844,4403,0.07880990234
+26,vpip,25,raw frequency,0.6584869985,6612,0
+26,vpip,25,"uniform prior Beta(1,1)",0.655002224,6612,0
+26,vpip,25,hierarchical prior,0.6533841328,6612,0
+26,pfr,25,raw frequency,0.5621055389,6612,0.001663641863
+26,pfr,25,"uniform prior Beta(1,1)",0.5413722321,6612,0.001663641863
+26,pfr,25,hierarchical prior,0.5370775439,6612,0.001663641863
+26,aggression,25,raw frequency,0.8077119841,4403,0.01226436521
+26,aggression,25,"uniform prior Beta(1,1)",0.6522937933,4403,0.01226436521
+26,aggression,25,hierarchical prior,0.6423010903,4403,0.01226436521
+26,vpip,50,raw frequency,0.6548317157,6612,0
+26,vpip,50,"uniform prior Beta(1,1)",0.6533335586,6612,0
+26,vpip,50,hierarchical prior,0.6507904085,6612,0
+26,pfr,50,raw frequency,0.5516246132,6612,0.001663641863
+26,pfr,50,"uniform prior Beta(1,1)",0.5339271056,6612,0.001663641863
+26,pfr,50,hierarchical prior,0.5325401008,6612,0.001663641863
+26,aggression,50,raw frequency,0.6369575615,4403,0
+26,aggression,50,"uniform prior Beta(1,1)",0.632516627,4403,0
+26,aggression,50,hierarchical prior,0.6285415116,4403,0
+26,vpip,100,raw frequency,0.6518577108,6612,0
+26,vpip,100,"uniform prior Beta(1,1)",0.6513400969,6612,0
+26,vpip,100,hierarchical prior,0.6499974585,6612,0
+26,pfr,100,raw frequency,0.5299082149,6612,0
+26,pfr,100,"uniform prior Beta(1,1)",0.5289103358,6612,0
+26,pfr,100,hierarchical prior,0.5281718229,6612,0
+26,aggression,100,raw frequency,0.6245307212,4403,0
+26,aggression,100,"uniform prior Beta(1,1)",0.6240821982,4403,0
+26,aggression,100,hierarchical prior,0.6233204562,4403,0
+26,vpip,200,raw frequency,0.6475533825,6612,0
+26,vpip,200,"uniform prior Beta(1,1)",0.6474159457,6612,0
+26,vpip,200,hierarchical prior,0.646944194,6612,0
+26,pfr,200,raw frequency,0.5244083477,6612,0
+26,pfr,200,"uniform prior Beta(1,1)",0.5241847598,6612,0
+26,pfr,200,hierarchical prior,0.5239016217,6612,0
+26,aggression,200,raw frequency,0.6207642386,4403,0
+26,aggression,200,"uniform prior Beta(1,1)",0.6206486594,4403,0
+26,aggression,200,hierarchical prior,0.6202865945,4403,0
+26,vpip,400,raw frequency,0.6461041791,6612,0
+26,vpip,400,"uniform prior Beta(1,1)",0.6460624762,6612,0
+26,vpip,400,hierarchical prior,0.6458860568,6612,0
+26,pfr,400,raw frequency,0.5223346415,6612,0
+26,pfr,400,"uniform prior Beta(1,1)",0.5223303009,6612,0
+26,pfr,400,hierarchical prior,0.5222081715,6612,0
+26,aggression,400,raw frequency,0.6173925175,4403,0
+26,aggression,400,"uniform prior Beta(1,1)",0.6173433294,4403,0
+26,aggression,400,hierarchical prior,0.6171939821,4403,0
+27,vpip,10,raw frequency,0.8115072163,6704,0.009695704057
+27,vpip,10,"uniform prior Beta(1,1)",0.6746671045,6704,0.009695704057
+27,vpip,10,hierarchical prior,0.6578313527,6704,0.009695704057
+27,pfr,10,raw frequency,0.9522028123,6704,0.03475536993
+27,pfr,10,"uniform prior Beta(1,1)",0.5652564098,6704,0.03475536993
+27,pfr,10,hierarchical prior,0.5452865921,6704,0.03475536993
+27,aggression,10,raw frequency,1.529510148,4572,0.07261592301
+27,aggression,10,"uniform prior Beta(1,1)",0.6677074002,4572,0.07261592301
+27,aggression,10,hierarchical prior,0.6435463829,4572,0.07261592301
+27,vpip,25,raw frequency,0.6649494078,6704,0
+27,vpip,25,"uniform prior Beta(1,1)",0.6562883079,6704,0
+27,vpip,25,hierarchical prior,0.6496114224,6704,0
+27,pfr,25,raw frequency,0.6318646131,6704,0.009397374702
+27,pfr,25,"uniform prior Beta(1,1)",0.5340217791,6704,0.009397374702
+27,pfr,25,hierarchical prior,0.5268094394,6704,0.009397374702
+27,aggression,25,raw frequency,0.7449892964,4572,0.008092738408
+27,aggression,25,"uniform prior Beta(1,1)",0.6387389956,4572,0.008092738408
+27,aggression,25,hierarchical prior,0.6288459471,4572,0.008092738408
+27,vpip,50,raw frequency,0.6451249537,6704,0
+27,vpip,50,"uniform prior Beta(1,1)",0.643341672,6704,0
+27,vpip,50,hierarchical prior,0.6419571427,6704,0
+27,pfr,50,raw frequency,0.5205661283,6704,0
+27,pfr,50,"uniform prior Beta(1,1)",0.5191002976,6704,0
+27,pfr,50,hierarchical prior,0.5174295563,6704,0
+27,aggression,50,raw frequency,0.6257620748,4572,0
+27,aggression,50,"uniform prior Beta(1,1)",0.6223837894,4572,0
+27,aggression,50,hierarchical prior,0.6189482623,4572,0
+27,vpip,100,raw frequency,0.6370348074,6704,0
+27,vpip,100,"uniform prior Beta(1,1)",0.636582607,6704,0
+27,vpip,100,hierarchical prior,0.6359163955,6704,0
+27,pfr,100,raw frequency,0.513119626,6704,0
+27,pfr,100,"uniform prior Beta(1,1)",0.5126987271,6704,0
+27,pfr,100,hierarchical prior,0.5124667919,6704,0
+27,aggression,100,raw frequency,0.6166022852,4572,0
+27,aggression,100,"uniform prior Beta(1,1)",0.615155208,4572,0
+27,aggression,100,hierarchical prior,0.6134129216,4572,0
+27,vpip,200,raw frequency,0.6367607703,6704,0
+27,vpip,200,"uniform prior Beta(1,1)",0.6365864911,6704,0
+27,vpip,200,hierarchical prior,0.6362376955,6704,0
+27,pfr,200,raw frequency,0.5108032419,6704,0
+27,pfr,200,"uniform prior Beta(1,1)",0.5106145832,6704,0
+27,pfr,200,hierarchical prior,0.5105685186,6704,0
+27,aggression,200,raw frequency,0.6111600864,4572,0
+27,aggression,200,"uniform prior Beta(1,1)",0.611078769,4572,0
+27,aggression,200,hierarchical prior,0.6106249538,4572,0
+27,vpip,400,raw frequency,0.6367927943,6704,0
+27,vpip,400,"uniform prior Beta(1,1)",0.6367420656,6704,0
+27,vpip,400,hierarchical prior,0.6366178747,6704,0
+27,pfr,400,raw frequency,0.5105648283,6704,0
+27,pfr,400,"uniform prior Beta(1,1)",0.5104078347,6704,0
+27,pfr,400,hierarchical prior,0.5103685489,6704,0
+27,aggression,400,raw frequency,0.6092687533,4572,0
+27,aggression,400,"uniform prior Beta(1,1)",0.6093235889,4572,0
+27,aggression,400,hierarchical prior,0.6092502309,4572,0
+28,vpip,10,raw frequency,0.6926488727,6717,0
+28,vpip,10,"uniform prior Beta(1,1)",0.6680304803,6717,0
+28,vpip,10,hierarchical prior,0.6566222087,6717,0
+28,pfr,10,raw frequency,0.8004277674,6717,0.02396903379
+28,pfr,10,"uniform prior Beta(1,1)",0.5366174315,6717,0.02396903379
+28,pfr,10,hierarchical prior,0.5402571601,6717,0.02396903379
+28,aggression,10,raw frequency,1.744669523,4779,0.09123247541
+28,aggression,10,"uniform prior Beta(1,1)",0.6756860598,4779,0.09123247541
+28,aggression,10,hierarchical prior,0.6497105068,4779,0.09123247541
+28,vpip,25,raw frequency,0.6429007805,6717,0
+28,vpip,25,"uniform prior Beta(1,1)",0.6398826283,6717,0
+28,vpip,25,hierarchical prior,0.6392100245,6717,0
+28,pfr,25,raw frequency,0.5615548211,6717,0.002530891767
+28,pfr,25,"uniform prior Beta(1,1)",0.5305244854,6717,0.002530891767
+28,pfr,25,hierarchical prior,0.5256847767,6717,0.002530891767
+28,aggression,25,raw frequency,0.6336111925,4779,0
+28,aggression,25,"uniform prior Beta(1,1)",0.6256661517,4779,0
+28,aggression,25,hierarchical prior,0.6273170705,4779,0
+28,vpip,50,raw frequency,0.6372648167,6717,0
+28,vpip,50,"uniform prior Beta(1,1)",0.6366611158,6717,0
+28,vpip,50,hierarchical prior,0.636737805,6717,0
+28,pfr,50,raw frequency,0.5311852375,6717,0
+28,pfr,50,"uniform prior Beta(1,1)",0.5278262873,6717,0
+28,pfr,50,hierarchical prior,0.5251745572,6717,0
+28,aggression,50,raw frequency,0.6224157532,4779,0
+28,aggression,50,"uniform prior Beta(1,1)",0.6171818271,4779,0
+28,aggression,50,hierarchical prior,0.6164641134,4779,0
+28,vpip,100,raw frequency,0.6348731121,6717,0
+28,vpip,100,"uniform prior Beta(1,1)",0.6346490698,6717,0
+28,vpip,100,hierarchical prior,0.6349040505,6717,0
+28,pfr,100,raw frequency,0.5202660134,6717,0
+28,pfr,100,"uniform prior Beta(1,1)",0.5203109165,6717,0
+28,pfr,100,hierarchical prior,0.5199953858,6717,0
+28,aggression,100,raw frequency,0.6114071524,4779,0
+28,aggression,100,"uniform prior Beta(1,1)",0.6101606829,4779,0
+28,aggression,100,hierarchical prior,0.6096432956,4779,0
+28,vpip,200,raw frequency,0.6321834646,6717,0
+28,vpip,200,"uniform prior Beta(1,1)",0.6321167604,6717,0
+28,vpip,200,hierarchical prior,0.632128562,6717,0
+28,pfr,200,raw frequency,0.5172542315,6717,0
+28,pfr,200,"uniform prior Beta(1,1)",0.5171904331,6717,0
+28,pfr,200,hierarchical prior,0.5171742315,6717,0
+28,aggression,200,raw frequency,0.6106184827,4779,0
+28,aggression,200,"uniform prior Beta(1,1)",0.6103383543,4779,0
+28,aggression,200,hierarchical prior,0.6101483905,4779,0
+28,vpip,400,raw frequency,0.6310066607,6717,0
+28,vpip,400,"uniform prior Beta(1,1)",0.6309889498,6717,0
+28,vpip,400,hierarchical prior,0.6310130535,6717,0
+28,pfr,400,raw frequency,0.5161204873,6717,0
+28,pfr,400,"uniform prior Beta(1,1)",0.5161057443,6717,0
+28,pfr,400,hierarchical prior,0.5160934439,6717,0
+28,aggression,400,raw frequency,0.6068642641,4779,0
+28,aggression,400,"uniform prior Beta(1,1)",0.606857786,4779,0
+28,aggression,400,hierarchical prior,0.6069369725,4779,0
+29,vpip,10,raw frequency,0.8632160873,6754,0.01347349719
+29,vpip,10,"uniform prior Beta(1,1)",0.6882529056,6754,0.01347349719
+29,vpip,10,hierarchical prior,0.670880638,6754,0.01347349719
+29,pfr,10,raw frequency,0.8984141343,6754,0.03464613562
+29,pfr,10,"uniform prior Beta(1,1)",0.5262656355,6754,0.03464613562
+29,pfr,10,hierarchical prior,0.5031876676,6754,0.03464613562
+29,aggression,10,raw frequency,1.517510175,4600,0.07086956522
+29,aggression,10,"uniform prior Beta(1,1)",0.6658340282,4600,0.07086956522
+29,aggression,10,hierarchical prior,0.6431790076,4600,0.07086956522
+29,vpip,25,raw frequency,0.6890501303,6754,0
+29,vpip,25,"uniform prior Beta(1,1)",0.6820190791,6754,0
+29,vpip,25,hierarchical prior,0.6726347054,6754,0
+29,pfr,25,raw frequency,0.5132505722,6754,0.0008883624519
+29,pfr,25,"uniform prior Beta(1,1)",0.4982313082,6754,0.0008883624519
+29,pfr,25,hierarchical prior,0.4935819434,6754,0.0008883624519
+29,aggression,25,raw frequency,0.7154464008,4600,0.005434782609
+29,aggression,25,"uniform prior Beta(1,1)",0.646317924,4600,0.005434782609
+29,aggression,25,hierarchical prior,0.6368889294,4600,0.005434782609
+29,vpip,50,raw frequency,0.6678385184,6754,0
+29,vpip,50,"uniform prior Beta(1,1)",0.6665680064,6754,0
+29,vpip,50,hierarchical prior,0.6648146418,6754,0
+29,pfr,50,raw frequency,0.500239693,6754,0.0008883624519
+29,pfr,50,"uniform prior Beta(1,1)",0.4905436632,6754,0.0008883624519
+29,pfr,50,hierarchical prior,0.4882019137,6754,0.0008883624519
+29,aggression,50,raw frequency,0.6374002922,4600,0
+29,aggression,50,"uniform prior Beta(1,1)",0.6341647963,4600,0
+29,aggression,50,hierarchical prior,0.6303197528,4600,0
+29,vpip,100,raw frequency,0.6627074801,6754,0
+29,vpip,100,"uniform prior Beta(1,1)",0.6622679115,6754,0
+29,vpip,100,hierarchical prior,0.6612334841,6754,0
+29,pfr,100,raw frequency,0.4850205449,6754,0
+29,pfr,100,"uniform prior Beta(1,1)",0.4843521542,6754,0
+29,pfr,100,hierarchical prior,0.4835806225,6754,0
+29,aggression,100,raw frequency,0.6278844617,4600,0
+29,aggression,100,"uniform prior Beta(1,1)",0.6272244473,4600,0
+29,aggression,100,hierarchical prior,0.6259018588,4600,0
+29,vpip,200,raw frequency,0.6585848618,6754,0
+29,vpip,200,"uniform prior Beta(1,1)",0.6584585392,6754,0
+29,vpip,200,hierarchical prior,0.6581735923,6754,0
+29,pfr,200,raw frequency,0.4816798127,6754,0
+29,pfr,200,"uniform prior Beta(1,1)",0.4816688867,6754,0
+29,pfr,200,hierarchical prior,0.4814756535,6754,0
+29,aggression,200,raw frequency,0.6231278926,4600,0
+29,aggression,200,"uniform prior Beta(1,1)",0.6227547938,4600,0
+29,aggression,200,hierarchical prior,0.6217580814,4600,0
+29,vpip,400,raw frequency,0.6576680662,6754,0
+29,vpip,400,"uniform prior Beta(1,1)",0.6576130995,6754,0
+29,vpip,400,hierarchical prior,0.6574771798,6754,0
+29,pfr,400,raw frequency,0.4802435414,6754,0
+29,pfr,400,"uniform prior Beta(1,1)",0.4802990972,6754,0
+29,pfr,400,hierarchical prior,0.4802294876,6754,0
+29,aggression,400,raw frequency,0.6216215679,4600,0
+29,aggression,400,"uniform prior Beta(1,1)",0.621431719,4600,0
+29,aggression,400,hierarchical prior,0.6209956707,4600,0

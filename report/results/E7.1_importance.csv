@@ -1,0 +1,175 @@
+task,features,feature,importance,sd
+fold,public,stat_vpip,0.07863965284,0.002427920867
+fold,public,position,0.006545217328,0.000539429024
+fold,public,log_pot,0.006531299848,0.0005851568959
+fold,public,street,0.006248882562,0.0008579986472
+fold,public,own_aggression_hand,0.005796522871,0.0005488897734
+fold,public,bet_faced,0.003857347149,0.0003520797698
+fold,public,board_high,0.002127076478,0.0003305719749
+fold,public,stat_aggression,0.001488781665,0.0002446950284
+fold,public,stat_went_to_showdown,0.001361327502,0.000119278848
+fold,public,raise_allowed,0.001063469643,0.0001015938384
+fold,public,stack_to_pot,0.0008965674672,0.0002268474295
+fold,public,stat_fold_to_cbet,0.0008266635377,7.748145006e-05
+fold,public,stat_pfr,0.0003514861595,0.000131247504
+fold,public,board_connected,0.0002945270238,0.0001364495901
+fold,public,button,0.0002299887709,7.543144153e-05
+fold,public,preflop_aggressor,0.0001250587017,1.800589205e-05
+fold,public,other_aggression_hand,5.720183926e-05,5.294598862e-06
+fold,public,board_monotone,5.570823577e-06,1.875395801e-06
+fold,public,stat_three_bet,1.179600174e-06,6.900590876e-05
+fold,public,board_two_tone,0,0
+fold,public,board_paired,0,0
+fold,public,other_aggression_street,0,0
+fold,public,own_aggression_street,0,0
+fold,public,pot_odds,0,0
+fold,public,facing,0,0
+fold,public,players_in_hand,0,0
+fold,public,players_dealt,0,0
+fold,public,log_hands_seen,0,0
+fold,with cards,equity,0.6584540199,0.005214267767
+fold,with cards,stat_vpip,0.158417178,0.002195993959
+fold,with cards,board_high,0.004015403642,0.0004008396485
+fold,with cards,street,0.003172945286,0.0003160636856
+fold,with cards,stat_fold_to_cbet,0.002185332813,0.0001558370026
+fold,with cards,stat_went_to_showdown,0.001814995212,0.0001212400044
+fold,with cards,stat_aggression,0.001058450955,0.0001563698879
+fold,with cards,stat_pfr,0.0008633629274,8.64599752e-05
+fold,with cards,log_pot,2.230143311e-05,2.185960936e-05
+fold,with cards,board_two_tone,2.191122435e-05,1.061892256e-05
+fold,with cards,own_aggression_hand,5.629975476e-06,7.197318094e-06
+fold,with cards,pot_odds,2.683412087e-06,1.866553467e-06
+fold,with cards,board_connected,2.137459494e-06,1.916461739e-06
+fold,with cards,board_paired,0,0
+fold,with cards,log_hands_seen,0,0
+fold,with cards,board_monotone,0,0
+fold,with cards,equity_squared,0,0
+fold,with cards,position,0,0
+fold,with cards,other_aggression_street,0,0
+fold,with cards,own_aggression_street,0,0
+fold,with cards,bet_faced,0,0
+fold,with cards,stack_to_pot,0,0
+fold,with cards,raise_allowed,0,0
+fold,with cards,facing,0,0
+fold,with cards,players_in_hand,0,0
+fold,with cards,players_dealt,0,0
+fold,with cards,button,0,0
+fold,with cards,preflop_aggressor,-1.720176713e-06,2.048497678e-06
+fold,with cards,stat_three_bet,-3.575543596e-06,3.376433927e-05
+fold,with cards,other_aggression_hand,-1.304856309e-05,5.536761079e-06
+response,public,stat_vpip,0.07705519308,0.002718599957
+response,public,street,0.03078993655,0.001236596133
+response,public,stat_pfr,0.02331961756,0.001157974118
+response,public,stat_aggression,0.008422288494,0.0006289327854
+response,public,position,0.007373255801,0.0004023181818
+response,public,log_pot,0.006624718092,0.0001897166433
+response,public,own_aggression_hand,0.004840275146,0.0007834807197
+response,public,bet_faced,0.004503445542,0.0002826855655
+response,public,board_high,0.004430908546,0.0002171019364
+response,public,stat_went_to_showdown,0.001658166381,0.0003308211535
+response,public,preflop_aggressor,0.0005802616683,0.0001198820541
+response,public,board_two_tone,0.0003546987483,0.0002068188759
+response,public,stack_to_pot,0.000264794342,6.491801227e-05
+response,public,button,0.0001820057685,6.641790461e-05
+response,public,other_aggression_hand,0.0001292928262,8.783524844e-05
+response,public,pot_odds,9.007658688e-05,6.455238903e-05
+response,public,other_aggression_street,0,0
+response,public,own_aggression_street,0,0
+response,public,raise_allowed,0,0
+response,public,facing,0,0
+response,public,players_in_hand,0,0
+response,public,players_dealt,0,0
+response,public,log_hands_seen,0,0
+response,public,board_monotone,-3.454203664e-06,7.459186831e-06
+response,public,board_paired,-8.300562324e-05,1.18202952e-05
+response,public,board_connected,-8.507015955e-05,0.0001429926441
+response,public,stat_fold_to_cbet,-0.0006846169367,0.0007116214805
+response,public,stat_three_bet,-0.002401878268,0.0006152094833
+response,with cards,equity,0.7888203151,0.009465496607
+response,with cards,stat_vpip,0.1718800807,0.004516136928
+response,with cards,street,0.06625031799,0.002148888761
+response,with cards,stat_pfr,0.04066943403,0.0008401471731
+response,with cards,board_high,0.008078664948,0.000633623636
+response,with cards,stat_aggression,0.007231941455,0.0005305906491
+response,with cards,stat_went_to_showdown,0.002900829229,0.0002401377258
+response,with cards,stat_fold_to_cbet,0.002645173109,0.001120421776
+response,with cards,stat_three_bet,0.002228024118,0.0002626141394
+response,with cards,log_pot,0.0001078600762,8.64319374e-05
+response,with cards,bet_faced,4.026321072e-05,3.862225658e-05
+response,with cards,board_monotone,3.855103858e-05,1.783261113e-05
+response,with cards,other_aggression_hand,3.738956938e-05,2.166453879e-05
+response,with cards,board_two_tone,2.871798147e-05,1.889712458e-05
+response,with cards,own_aggression_hand,2.487281639e-05,1.919108654e-05
+response,with cards,board_paired,2.381845113e-05,7.79625592e-06
+response,with cards,board_connected,8.496292617e-06,2.07447703e-05
+response,with cards,log_hands_seen,0,0
+response,with cards,equity_squared,0,0
+response,with cards,other_aggression_street,0,0
+response,with cards,own_aggression_street,0,0
+response,with cards,raise_allowed,0,0
+response,with cards,facing,0,0
+response,with cards,players_in_hand,0,0
+response,with cards,players_dealt,0,0
+response,with cards,preflop_aggressor,-1.876577827e-06,3.374235074e-06
+response,with cards,position,-4.919488958e-06,6.750513522e-06
+response,with cards,button,-8.63836829e-06,8.934275251e-06
+response,with cards,stack_to_pot,-5.108561823e-05,3.12889768e-05
+response,with cards,pot_odds,-0.0001013947891,7.362483383e-05
+bet,public,stat_aggression,0.03830624008,0.0009196960282
+bet,public,own_aggression_hand,0.01036918102,0.0005383163554
+bet,public,stat_pfr,0.005499946741,0.0003935710396
+bet,public,street,0.001313397406,0.0001670897171
+bet,public,stat_vpip,0.001060516753,0.0001049442829
+bet,public,preflop_aggressor,0.000712932295,6.363826046e-05
+bet,public,log_pot,0.0005206874456,9.705566392e-05
+bet,public,stat_went_to_showdown,0.0004934288968,0.0001277217968
+bet,public,stat_fold_to_cbet,0.0002753497375,7.362048129e-05
+bet,public,stack_to_pot,0.000167975933,7.689225008e-05
+bet,public,board_paired,0.0001650865516,4.108106854e-05
+bet,public,board_high,0.0001599873391,2.00320086e-05
+bet,public,stat_three_bet,0.0001416714799,0.0001337721023
+bet,public,other_aggression_hand,4.786947753e-05,3.518574123e-05
+bet,public,other_aggression_street,0,0
+bet,public,own_aggression_street,0,0
+bet,public,board_monotone,0,0
+bet,public,board_two_tone,0,0
+bet,public,pot_odds,0,0
+bet,public,bet_faced,0,0
+bet,public,raise_allowed,0,0
+bet,public,facing,0,0
+bet,public,players_in_hand,0,0
+bet,public,players_dealt,0,0
+bet,public,log_hands_seen,0,0
+bet,public,position,-1.327178037e-06,2.195501672e-05
+bet,public,button,-6.890111551e-06,8.327478299e-06
+bet,public,board_connected,-1.591749451e-05,1.880944233e-05
+bet,with cards,equity,0.1889396539,0.002511418025
+bet,with cards,stat_aggression,0.04468038993,0.0009908879163
+bet,with cards,stat_pfr,0.01142881103,0.0004423947398
+bet,with cards,street,0.003808183974,9.930610403e-05
+bet,with cards,stat_vpip,0.002167719531,0.000150400188
+bet,with cards,stat_went_to_showdown,0.001718039251,0.0003320722211
+bet,with cards,board_high,0.0008826566474,7.67348735e-05
+bet,with cards,stat_fold_to_cbet,0.0008297322219,0.0001173719142
+bet,with cards,stat_three_bet,0.0001826675238,9.821777757e-05
+bet,with cards,own_aggression_hand,9.08268753e-05,1.11476219e-05
+bet,with cards,board_two_tone,4.863505149e-05,3.837178748e-05
+bet,with cards,log_pot,4.467370329e-05,2.036762763e-05
+bet,with cards,stack_to_pot,1.583434019e-05,1.260578103e-05
+bet,with cards,board_connected,9.060035e-06,2.321212666e-06
+bet,with cards,position,2.907513599e-06,5.00598785e-06
+bet,with cards,board_monotone,0,0
+bet,with cards,log_hands_seen,0,0
+bet,with cards,preflop_aggressor,0,0
+bet,with cards,board_paired,0,0
+bet,with cards,other_aggression_street,0,0
+bet,with cards,own_aggression_street,0,0
+bet,with cards,pot_odds,0,0
+bet,with cards,bet_faced,0,0
+bet,with cards,raise_allowed,0,0
+bet,with cards,facing,0,0
+bet,with cards,players_in_hand,0,0
+bet,with cards,players_dealt,0,0
+bet,with cards,button,0,0
+bet,with cards,equity_squared,0,0
+bet,with cards,other_aggression_hand,-1.407472784e-05,9.762268498e-06

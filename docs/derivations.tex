@@ -1,0 +1,141 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+
+\title{PokerLab: derivations}
+\author{Varun A L}
+\date{\today}
+
+\begin{document}
+\maketitle
+Derivations of the identities used in the report and the code. Notation follows the report.
+
+\section{Monte Carlo}
+\begin{proposition}[Wilson interval]
+For $0\le\hat p\le1$ and $N\ge1$, the set of $p$ with $(\hat p-p)^2\le z^2p(1-p)/N$ is the
+interval with end points
+$\bigl(\hat p+\tfrac{z^2}{2N}\pm z\sqrt{\hat p(1-\hat p)/N+z^2/4N^2}\bigr)/(1+z^2/N)$.
+\end{proposition}
+\begin{proof}
+The condition is $(1+z^2/N)p^2-(2\hat p+z^2/N)p+\hat p^2\le0$. The leading coefficient is
+positive, so the set lies between the roots. A quarter of the discriminant is
+$(\hat p+z^2/2N)^2-\hat p^2(1+z^2/N)=z^2\hat p(1-\hat p)/N+z^4/4N^2$.
+\end{proof}
+
+\begin{proposition}[Conditioning]
+$\E[\E[X\mid T]]=\E X$ and $\Var(\E[X\mid T])=\Var X-\E\Var(X\mid T)\le\Var X$.
+\end{proposition}
+\begin{proof}
+The first is the tower property. For the second, expand
+$\Var X=\E\Var(X\mid T)+\Var(\E[X\mid T])$; both terms are non-negative.
+\end{proof}
+Per sample the variance cannot rise; efficiency can still fall if computing the
+conditional expectation is expensive.
+
+\paragraph{Stratification.} With strata of probability $p_c$, variances $s_c^2$ and $n_c$
+samples, $\Var\hat p=\sum_cp_c^2s_c^2/n_c$. With $n_c=Np_c$ this is
+$N^{-1}\sum p_cs_c^2\le N^{-1}\Var X$. Minimising under $\sum n_c=N$ gives
+$n_c\propto p_cs_c$ (Cauchy--Schwarz). If $n_c=Np_c\bigl(\tfrac12+\tfrac12s_c/\bar s\bigr)$,
+$\bar s=\sum p_cs_c$, then $n_c\ge Np_c/2$, so the variance is at most twice the
+proportional one whatever the values $s_c$ used in the allocation, in particular poor pilot
+estimates. If the $s_c$ are the true standard deviations, also $n_c\ge Np_cs_c/2\bar s$, so
+the variance is at most twice the Neyman minimum; with estimated $s_c$ this second bound does
+not follow.
+
+\paragraph{Control variate.} $\Var(X-c(Y-\E Y))=\Var X-2c\,\Cov(X,Y)+c^2\Var Y$ is
+minimised at $c^*=\Cov(X,Y)/\Var Y$ with value $(1-\rho^2)\Var X$.
+
+\paragraph{Importance sampling.} If $q>0$ wherever $\pi X\ne0$, then
+$\E_q[X\pi/q]=\sum_hq(h)X(h)\pi(h)/q(h)=\E_\pi X$. With $q=\pi/2+q^*/2$ the weight
+$\pi/q\le2$, so $\E_q[(X\pi/q)^2]\le2\,\E_\pi X^2$.
+
+\section{Opponent model}
+\paragraph{Beta--binomial.} The product of $p^{\alpha-1}(1-p)^{\beta-1}$ and
+$p^k(1-p)^{n-k}$ gives the posterior $\mathrm{Beta}(\alpha+k,\beta+n-k)$ with mean
+\[\frac{\alpha+k}{\alpha+\beta+n}=\frac{n}{n+\alpha+\beta}\cdot\frac kn
++\frac{\alpha+\beta}{n+\alpha+\beta}\cdot\frac{\alpha}{\alpha+\beta}.\]
+The marginal likelihood is $\binom nkB(\alpha+k,\beta+n-k)/B(\alpha,\beta)$.
+
+\paragraph{Sequential filtering.} If actions are conditionally independent given the
+holding and the public states, repeated application of Bayes' rule gives
+$\pi_T(h)\propto\pi_0(h)\prod_tP(a_t\mid h,s_t)$, which does not depend on the order of the
+factors.
+
+\paragraph{Changepoints.} Let $r_t$ be the number of observations since the last change and
+$H$ the hazard. With $\mathrm{pred}(x\mid r)$ the posterior predictive of the segment,
+\[P(r_t=r+1,x_{1:t})=(1-H)\,\mathrm{pred}(x_t\mid r)\,P(r_{t-1}=r,x_{1:t-1}),\]
+\[P(r_t=0,x_{1:t})=H\sum_r\mathrm{pred}(x_t\mid r)\,P(r_{t-1}=r,x_{1:t-1}),\]
+and normalising gives the run-length posterior.
+
+\section{Decisions}
+\paragraph{Bluff-catcher.} Facing $B$ into $P$ with a hand that beats exactly the bluffs,
+calling earns $b(P+B)-(1-b)B$, zero at $b=B/(P+2B)$. A pure bluff of $B$ earns
+$fP-(1-f)B$, zero at $f=B/(P+B)$, so defending with frequency $P/(P+B)$ makes it worthless.
+
+\section{Bankroll}
+\paragraph{Ruin.} By It\^o's formula $u(B_t)$ is a local martingale when
+$\tfrac12\sigma^2u''+\mu u'=0$, whose solutions are $c_1+c_2e^{-2\mu b/\sigma^2}$ for
+$\mu\ne0$ and affine for $\mu=0$. The boundary values $u(0)=1$, $u(K)=0$ fix the constants,
+and optional stopping of the bounded martingale identifies $u(b)$ with the probability of
+hitting $0$ first.
+
+\paragraph{Exit time.} $B_t-\mu t$ is a martingale, $\E\tau<\infty$ and $B$ is bounded up to
+$\tau$, so $\E[B_\tau]-\mu\E\tau=b$, and $\E B_\tau=K\,P(B_\tau=K)$.
+
+\paragraph{Bridge crossing.} For Brownian motion from $x>0$ to $y>0$ over time $\Delta$,
+the reflection principle gives the density of paths that touch $0$ as that of the
+unrestricted motion ending at $-y$ started from $x$. The ratio of the two Gaussian
+densities (the drift cancels) is $\exp(-2xy/\sigma^2\Delta)$.
+
+\paragraph{Lundberg.} If $\E e^{-RX}=1$ with $R>0$, then $M_n=e^{-RB_n}$ is a positive
+martingale. With $\tau=\inf\{n:B_n\le0\}$,
+$e^{-Rb}=M_0\ge\E[M_\tau1_{\tau\le n}]\ge P(\tau\le n)$, since $M_\tau\ge1$. Expanding
+$1=\E e^{-RX}\approx1-R\mu+\tfrac12R^2\E X^2$ gives $R\approx2\mu/\E X^2$.
+
+\paragraph{Siegmund.} Tilt the step law by $e^{-Rx}$. The tilted mean is negative, so
+$\tau<\infty$ almost surely, and the likelihood ratio of the original law on
+$\{\tau=n\}$ is $e^{R(B_n-b)}$. Hence $\psi(b)=\E_Q[e^{R(B_\tau-b)}]$. For continuous paths
+$B_\tau=0$ and the weight is the constant $e^{-Rb}$.
+
+\paragraph{Exponential down-steps.} Let downward steps be exponential with rate $\lambda$
+and $B_\tau=-Y$. By memorylessness $Y$ is exponential, with rate $\lambda$ originally and
+$\lambda-R$ after tilting. Therefore
+$\psi(b)=e^{-Rb}\E_Qe^{-RY}=e^{-Rb}(\lambda-R)/\lambda$.
+
+\paragraph{Kelly and drawdown.} With $dW/W=f(\mu\,dt+\sigma\,dZ)$,
+$d\ln W=(f\mu-\tfrac12f^2\sigma^2)\,dt+f\sigma\,dZ$. For $f=c\mu/\sigma^2$ the drift is
+$(c-c^2/2)\mu^2/\sigma^2$ and the squared volatility $c^2\mu^2/\sigma^2$. The probability
+that Brownian motion with drift $m>0$ and variance $v$ ever falls by $d$ is
+$e^{-2md/v}$; with $d=-\ln x$ this is $x^{2/c-1}$ for $0<c<2$.
+
+\section{Regret and exploitability}
+\begin{proposition}
+In a two-player zero-sum game let $\bar\sigma$ be the reach-weighted average of
+$\sigma^1,\dots,\sigma^T$ and $R_i$ the external regret of player $i$. Then
+$\varepsilon(\bar\sigma)=(R_0+R_1)/2T$.
+\end{proposition}
+\begin{proof}
+With perfect recall $u_0(\sigma_0',\bar\sigma_1)=T^{-1}\sum_tu_0(\sigma_0',\sigma_1^t)$.
+Hence
+\[\max_{\sigma_0'}u_0(\sigma_0',\bar\sigma_1)=T^{-1}\Bigl(\sum_tu_0(\sigma^t)+R_0\Bigr),\]
+and likewise for player $1$. Add the two and use $u_1=-u_0$.
+\end{proof}
+Counterfactual regret minimisation bounds $R_i$ by the sum over information sets of the
+positive local regrets, each $O(\sqrt T)$ under regret matching \textup{(Zinkevich et al.,
+2007)}.
+
+\section{Tournaments}
+\paragraph{Subset programme.} Under Malmuth--Harville the probability that the next place
+goes to $i$, after the set $A$ has been placed, is $s_i/(S-\sum_{j\in A}s_j)$ and depends
+on $A$ only. So $p(A\cup\{i\})$ accumulates $p(A)\,s_i/(S-s(A))$, and $p(A)s_i/(S-s(A))$
+contributes to $i$ finishing in place $|A|+1$.
+
+\paragraph{Risk premium.} If equity is concave in the player's chips with the other stacks
+adjusted, then by Jensen's inequality a fair gamble in chips has value at most that of
+standing still, so the required equity is at least the chip requirement. In a multiway
+field this concavity is not automatic, and the report computes the premium numerically.
+\end{document}

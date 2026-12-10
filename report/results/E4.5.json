@@ -1,0 +1,341 @@
+{
+  "experiment": "E4.5",
+  "seed": 20261205,
+  "parameters": {
+    "replicates": 30,
+    "paths": 10000,
+    "levels": [
+      0.01,
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06,
+      1e-07,
+      1e-08
+    ],
+    "multiples": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0
+    ],
+    "growth_paths": 200,
+    "drawdown_paths": 1000,
+    "players": 20000,
+    "samples": [
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "population": [
+      0.02,
+      0.04
+    ],
+    "sigma": 10.0,
+    "periods": 100,
+    "points": [
+      200,
+      400,
+      800
+    ],
+    "seed": 20261205,
+    "stakes": [
+      {
+        "name": "NL50",
+        "big_blind": 0.5,
+        "rate": {
+          "mu": 0.08,
+          "sigma": 9.0
+        }
+      },
+      {
+        "name": "NL100",
+        "big_blind": 1.0,
+        "rate": {
+          "mu": 0.05,
+          "sigma": 9.5
+        }
+      },
+      {
+        "name": "NL200",
+        "big_blind": 2.0,
+        "rate": {
+          "mu": 0.03,
+          "sigma": 10.0
+        }
+      }
+    ],
+    "hands_per_period": 500,
+    "outside_wealth": 1000.0
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:31:54+00:00",
+  "runtime_seconds": 0.27,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "refinement": [
+      {
+        "points": 200,
+        "value_at_3000": 8.714816187426104,
+        "NL50 to NL100": 1679.7099095619776,
+        "NL100 to NL200": 11383.333939531312
+      },
+      {
+        "points": 400,
+        "value_at_3000": 8.714545251401047,
+        "NL50 to NL100": 1657.5493520201117,
+        "NL100 to NL200": 11376.232599815587
+      },
+      {
+        "points": 800,
+        "value_at_3000": 8.7144779480332,
+        "NL50 to NL100": 1661.9439004513727,
+        "NL100 to NL200": 11444.526632719633
+      }
+    ],
+    "rules": {
+      "20 buy-ins": [
+        2000.0,
+        4000.0
+      ],
+      "30 buy-ins": [
+        3000.0,
+        6000.0
+      ],
+      "50 buy-ins": [
+        5000.0,
+        10000.0
+      ],
+      "one-period Kelly": [
+        2499.9999999999995,
+        14487.500000000007
+      ]
+    },
+    "by_policy": [
+      {
+        "policy": "optimal",
+        "bankroll": 500.0,
+        "certainty_equivalent": 1983.3442635389515,
+        "ruin_probability": 0.13672700400037677,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "optimal",
+        "bankroll": 1000.0,
+        "certainty_equivalent": 2846.994048052563,
+        "ruin_probability": 0.019007607244422874,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "optimal",
+        "bankroll": 2500.0,
+        "certainty_equivalent": 4547.333067578019,
+        "ruin_probability": 0.0008711285333546075,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "optimal",
+        "bankroll": 5000.0,
+        "certainty_equivalent": 7207.712257741125,
+        "ruin_probability": 6.437623521213903e-06,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "optimal",
+        "bankroll": 10000.0,
+        "certainty_equivalent": 12329.718801773353,
+        "ruin_probability": 5.7299388735682855e-12,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "optimal",
+        "bankroll": 20000.0,
+        "certainty_equivalent": 22563.58397305784,
+        "ruin_probability": 1.1102238077813649e-14,
+        "shortfall": 0.0
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 500.0,
+        "certainty_equivalent": 1972.3255066196853,
+        "ruin_probability": 0.1361029822902502,
+        "shortfall": 11.018756919266252
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 1000.0,
+        "certainty_equivalent": 2818.6716068384926,
+        "ruin_probability": 0.01781886406180149,
+        "shortfall": 28.322441214070295
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 2500.0,
+        "certainty_equivalent": 4420.7705054469825,
+        "ruin_probability": 0.00028223902036334935,
+        "shortfall": 126.56256213103643
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 5000.0,
+        "certainty_equivalent": 6888.342393316503,
+        "ruin_probability": 1.5785138385190438e-05,
+        "shortfall": 319.3698644246215
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 10000.0,
+        "certainty_equivalent": 12175.771372069907,
+        "ruin_probability": 1.2275262372245496e-07,
+        "shortfall": 153.9474297034467
+      },
+      {
+        "policy": "20 buy-ins",
+        "bankroll": 20000.0,
+        "certainty_equivalent": 22562.684613601283,
+        "ruin_probability": 2.4435233762444383e-13,
+        "shortfall": 0.8993594565581589
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 500.0,
+        "certainty_equivalent": 1974.730054318724,
+        "ruin_probability": 0.1360498058620809,
+        "shortfall": 8.614209220227622
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 1000.0,
+        "certainty_equivalent": 2826.503140813779,
+        "ruin_probability": 0.017693649708738737,
+        "shortfall": 20.490907238784075
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 2500.0,
+        "certainty_equivalent": 4482.909917548138,
+        "ruin_probability": 2.1446875359179376e-05,
+        "shortfall": 64.42315002988107
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 5000.0,
+        "certainty_equivalent": 7105.1652873298935,
+        "ruin_probability": 5.151611821318757e-08,
+        "shortfall": 102.54697041123109
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 10000.0,
+        "certainty_equivalent": 12211.282449133549,
+        "ruin_probability": 8.165124296029104e-11,
+        "shortfall": 118.43635263980468
+      },
+      {
+        "policy": "30 buy-ins",
+        "bankroll": 20000.0,
+        "certainty_equivalent": 22562.711094534992,
+        "ruin_probability": 1.112264644100221e-14,
+        "shortfall": 0.8728785228486231
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 500.0,
+        "certainty_equivalent": 1970.4998136357194,
+        "ruin_probability": 0.13604980140005457,
+        "shortfall": 12.84444990323209
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 1000.0,
+        "certainty_equivalent": 2814.5543827540196,
+        "ruin_probability": 0.01769362575331466,
+        "shortfall": 32.43966529854333
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 2500.0,
+        "certainty_equivalent": 4413.9601124215915,
+        "ruin_probability": 2.0435238438247513e-05,
+        "shortfall": 133.37295515642745
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 5000.0,
+        "certainty_equivalent": 7129.657567953795,
+        "ruin_probability": 1.6764959286892938e-11,
+        "shortfall": 78.05468978733006
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 10000.0,
+        "certainty_equivalent": 12303.815911365438,
+        "ruin_probability": 1.1104345784647391e-14,
+        "shortfall": 25.902890407915038
+      },
+      {
+        "policy": "50 buy-ins",
+        "bankroll": 20000.0,
+        "certainty_equivalent": 22562.997495918247,
+        "ruin_probability": 1.1102230246262067e-14,
+        "shortfall": 0.5864771395936259
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 500.0,
+        "certainty_equivalent": 1978.5925745252875,
+        "ruin_probability": 0.13605067088757422,
+        "shortfall": 4.751689013663963
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 1000.0,
+        "certainty_equivalent": 2835.794873813531,
+        "ruin_probability": 0.017696619766362647,
+        "shortfall": 11.19917423903189
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 2500.0,
+        "certainty_equivalent": 4528.074201761678,
+        "ruin_probability": 6.104133215254618e-05,
+        "shortfall": 19.258865816341313
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 5000.0,
+        "certainty_equivalent": 7207.250452033526,
+        "ruin_probability": 3.4699899426792756e-07,
+        "shortfall": 0.4618057075986144
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 10000.0,
+        "certainty_equivalent": 12328.658537948464,
+        "ruin_probability": 2.725017682317755e-13,
+        "shortfall": 1.0602638248892617
+      },
+      {
+        "policy": "one-period Kelly",
+        "bankroll": 20000.0,
+        "certainty_equivalent": 22563.260151609888,
+        "ruin_probability": 1.1102230246840933e-14,
+        "shortfall": 0.3238214479533781
+      }
+    ]
+  },
+  "files": [
+    "figures/E4.5_stake_switching.pdf",
+    "figures/E4.5_stake_switching.svg",
+    "results/E4.5_policies.csv",
+    "results/E4.5_refinement.csv",
+    "results/E4.5_switch_points.csv"
+  ]
+}

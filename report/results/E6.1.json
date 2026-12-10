@@ -1,0 +1,508 @@
+{
+  "experiment": "E6.1",
+  "seed": 20261205,
+  "parameters": {
+    "naive_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "exact_players": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "large_players": [
+      50,
+      100,
+      500
+    ],
+    "samples": [
+      10000,
+      100000
+    ],
+    "replicates": 30,
+    "tournaments": 100000,
+    "hero_stacks": [
+      500,
+      750,
+      1000,
+      1250,
+      1500,
+      1750,
+      2000,
+      2250,
+      2500,
+      2750,
+      3000,
+      3250,
+      3500,
+      3750,
+      4000,
+      4250,
+      4500,
+      4750,
+      5000,
+      5250,
+      5500,
+      5750,
+      6000
+    ],
+    "three_handed": true,
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:35:28+00:00",
+  "runtime_seconds": 73.03,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "methods": [
+      {
+        "players": 3,
+        "method": "subset programme",
+        "seconds": 2.1333000404410996e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 3,
+        "method": "enumeration",
+        "seconds": 1.5999999959603883e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 3,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.00041268749919254333,
+        "rmse_pct_pool": 0.09987670794412916,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.10260727189970953
+      },
+      {
+        "players": 3,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.003955937499995343,
+        "rmse_pct_pool": 0.03468368154117856,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.03243471221697826
+      },
+      {
+        "players": 4,
+        "method": "subset programme",
+        "seconds": 1.9582999811973423e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 4,
+        "method": "enumeration",
+        "seconds": 2.4499999199179e-05,
+        "rmse_pct_pool": 1.7763568394002505e-15,
+        "max_abs_error": 3.552713678800501e-15,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 4,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0005002500001864973,
+        "rmse_pct_pool": 0.15519555317203074,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.13335045969732134
+      },
+      {
+        "players": 4,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.004868583499046508,
+        "rmse_pct_pool": 0.04273463122005868,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.04217270610510453
+      },
+      {
+        "players": 5,
+        "method": "subset programme",
+        "seconds": 2.0416000552359037e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 5,
+        "method": "enumeration",
+        "seconds": 7.920899952296168e-05,
+        "rmse_pct_pool": 1.5888218580782547e-15,
+        "max_abs_error": 3.552713678800501e-15,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 5,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0006510414996228064,
+        "rmse_pct_pool": 0.1873557581837619,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.18907283459069957
+      },
+      {
+        "players": 5,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.006405604000065068,
+        "rmse_pct_pool": 0.051834145403381715,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.05978830315187892
+      },
+      {
+        "players": 6,
+        "method": "subset programme",
+        "seconds": 2.0375000531203113e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 6,
+        "method": "enumeration",
+        "seconds": 0.00047041700054251123,
+        "rmse_pct_pool": 2.0511601988091347e-15,
+        "max_abs_error": 3.552713678800501e-15,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 6,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0007114790005289251,
+        "rmse_pct_pool": 0.17244250911588033,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.16991973263125545
+      },
+      {
+        "players": 6,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.0069628749988623895,
+        "rmse_pct_pool": 0.049698070573403086,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.05374596758889955
+      },
+      {
+        "players": 7,
+        "method": "subset programme",
+        "seconds": 2.220799979113508e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 7,
+        "method": "enumeration",
+        "seconds": 0.003690208999614697,
+        "rmse_pct_pool": 4.503886622205666e-15,
+        "max_abs_error": 7.105427357601002e-15,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 7,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0008729789997232729,
+        "rmse_pct_pool": 0.1640508840441756,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.17622490653412576
+      },
+      {
+        "players": 7,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.008552832999157545,
+        "rmse_pct_pool": 0.05482753712496413,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.05571377944412988
+      },
+      {
+        "players": 8,
+        "method": "subset programme",
+        "seconds": 2.4041999495238997e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 8,
+        "method": "enumeration",
+        "seconds": 0.03346120900096139,
+        "rmse_pct_pool": 1.4377281004111775e-14,
+        "max_abs_error": 3.197442310920451e-14,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 8,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0009448539994991734,
+        "rmse_pct_pool": 0.17663442379189537,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.17076047310418113
+      },
+      {
+        "players": 8,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.009282125000027008,
+        "rmse_pct_pool": 0.052837657868979655,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.054009074360474967
+      },
+      {
+        "players": 9,
+        "method": "subset programme",
+        "seconds": 3.712499892571941e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 9,
+        "method": "enumeration",
+        "seconds": 0.3360619579998456,
+        "rmse_pct_pool": 4.481769877534477e-14,
+        "max_abs_error": 1.1013412404281553e-13,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 9,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0010169369998038746,
+        "rmse_pct_pool": 0.1529753149308818,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.1555043220930518
+      },
+      {
+        "players": 9,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.009930936999808182,
+        "rmse_pct_pool": 0.04807635318280905,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.049169111426023586
+      },
+      {
+        "players": 10,
+        "method": "subset programme",
+        "seconds": 5.879199852643069e-05,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 10,
+        "method": "enumeration",
+        "seconds": 3.6830102499989152,
+        "rmse_pct_pool": 1.0355570521168487e-13,
+        "max_abs_error": 1.936228954946273e-13,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 10,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0011101244999736082,
+        "rmse_pct_pool": 0.14182226220612884,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.15003717266955355
+      },
+      {
+        "players": 10,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.010883978999117971,
+        "rmse_pct_pool": 0.0465216165564906,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.047448562334458017
+      },
+      {
+        "players": 12,
+        "method": "subset programme",
+        "seconds": 0.0001797499990061624,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 12,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.001413541999681911,
+        "rmse_pct_pool": 0.149212312929899,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.15141498226644018
+      },
+      {
+        "players": 12,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.013921062998633715,
+        "rmse_pct_pool": 0.04658949932841924,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.04788235950851715
+      },
+      {
+        "players": 14,
+        "method": "subset programme",
+        "seconds": 0.0007951249990583165,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 14,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0016799999993963866,
+        "rmse_pct_pool": 0.13682886657192422,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.14044005557039504
+      },
+      {
+        "players": 14,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.01879108350021852,
+        "rmse_pct_pool": 0.04497000826696431,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.04441185046352542
+      },
+      {
+        "players": 16,
+        "method": "subset programme",
+        "seconds": 0.0034120420004910557,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 16,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.001969187499526015,
+        "rmse_pct_pool": 0.13713225600811085,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.1367064449566402
+      },
+      {
+        "players": 16,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.021545812499425665,
+        "rmse_pct_pool": 0.04235328953035506,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.04322431619735435
+      },
+      {
+        "players": 18,
+        "method": "subset programme",
+        "seconds": 0.014717000000018743,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 18,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.002644916999997804,
+        "rmse_pct_pool": 0.13736940623165916,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.13274069839197644
+      },
+      {
+        "players": 18,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.02770024950041261,
+        "rmse_pct_pool": 0.04166264392875588,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.04197456483254728
+      },
+      {
+        "players": 20,
+        "method": "subset programme",
+        "seconds": 0.06317433299955155,
+        "rmse_pct_pool": 0.0,
+        "max_abs_error": 0.0,
+        "reported_se_pct_pool": NaN
+      },
+      {
+        "players": 20,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.002875396000490582,
+        "rmse_pct_pool": 0.12155004909806519,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.1257038579699069
+      },
+      {
+        "players": 20,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.03173564600001555,
+        "rmse_pct_pool": 0.04008911445398483,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.03975472292626532
+      },
+      {
+        "players": 50,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.009642437499678636,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.08395552961464108
+      },
+      {
+        "players": 50,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.09439818800001376,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.026547532699805945
+      },
+      {
+        "players": 100,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.0217346039999029,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.06052769747992596
+      },
+      {
+        "players": 100,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 0.21714802099995723,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.019140342011986992
+      },
+      {
+        "players": 500,
+        "method": "Monte Carlo, 10,000",
+        "seconds": 0.14692989549985214,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.027471625015897623
+      },
+      {
+        "players": 500,
+        "method": "Monte Carlo, 100,000",
+        "seconds": 1.4631283750004513,
+        "rmse_pct_pool": NaN,
+        "max_abs_error": NaN,
+        "reported_se_pct_pool": 0.00868726055670057
+      }
+    ]
+  },
+  "files": [
+    "figures/E6.1_methods.pdf",
+    "figures/E6.1_methods.svg",
+    "results/E6.1_methods.csv"
+  ]
+}

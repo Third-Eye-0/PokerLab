@@ -1,0 +1,11 @@
+subset,arm,gain,gain_half,ranges,ranges_half,replicates
+did not fold,uniform,0,0,775.7666667,10.37536435,30
+did not fold,true parametric model,0.4962964176,0.01193524622,775.7666667,10.37536435,30
+did not fold,"parametric, fitted per player",0.4812329346,0.01242771261,775.7666667,10.37536435,30
+did not fold,"boosting, all cards",0.4681865781,0.01147007882,775.7666667,10.37536435,30
+did not fold,"boosting, showdowns only",0.3163013342,0.009169498865,775.7666667,10.37536435,30
+shown down,uniform,0,0,543.8666667,10.95293453,30
+shown down,true parametric model,0.5023463025,0.01432024568,543.8666667,10.95293453,30
+shown down,"parametric, fitted per player",0.4870789737,0.01496152463,543.8666667,10.95293453,30
+shown down,"boosting, all cards",0.4755410199,0.01360295234,543.8666667,10.95293453,30
+shown down,"boosting, showdowns only",0.2980765588,0.0101703959,543.8666667,10.95293453,30

@@ -1,0 +1,22 @@
+PokerStars Hand #1002:  Hold'em No Limit ($0.50/$1.00 USD) - 2024/01/05 12:01:00 ET
+Table 'Fixture' 2-max Seat #5 is the button
+Seat 2: Eve ($80 in chips)
+Seat 5: Dan ($100 in chips)
+Dan: posts small blind $0.50
+Eve: posts big blind $1
+*** HOLE CARDS ***
+Dan: raises $2 to $3
+Eve: calls $2
+*** FLOP *** [9c 8c 2d]
+Eve: checks
+Dan: bets $4
+Eve: raises $8 to $12
+Dan: folds
+Uncalled bet ($8) returned to Eve
+Eve collected $14 from pot
+Eve: doesn't show hand
+*** SUMMARY ***
+Total pot $14 | Rake $0
+Board [9c 8c 2d]
+Seat 2: Eve (big blind) collected ($14)
+Seat 5: Dan (button) (small blind) folded on the Flop

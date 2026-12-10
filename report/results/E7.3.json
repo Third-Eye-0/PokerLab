@@ -1,0 +1,173 @@
+{
+  "experiment": "E7.3",
+  "seed": 20261205,
+  "parameters": {
+    "players": 40,
+    "hands": 30000,
+    "boards": 300,
+    "replicates": 30,
+    "hands_per_player": [
+      50,
+      100,
+      250,
+      500,
+      1000,
+      1500
+    ],
+    "curve_test_hands": 7500,
+    "scored_hands": 750,
+    "workers": 8,
+    "seed": 20261205
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T15:26:26+00:00",
+  "runtime_seconds": 414.06,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "gain": [
+      {
+        "subset": "did not fold",
+        "arm": "uniform",
+        "gain": 0.0,
+        "gain_half": 0.0,
+        "ranges": 775.7666666666667,
+        "ranges_half": 10.375364345980195,
+        "replicates": 30
+      },
+      {
+        "subset": "did not fold",
+        "arm": "true parametric model",
+        "gain": 0.49629641764842886,
+        "gain_half": 0.011935246215576081,
+        "ranges": 775.7666666666667,
+        "ranges_half": 10.375364345980195,
+        "replicates": 30
+      },
+      {
+        "subset": "did not fold",
+        "arm": "parametric, fitted per player",
+        "gain": 0.4812329345946708,
+        "gain_half": 0.012427712608318967,
+        "ranges": 775.7666666666667,
+        "ranges_half": 10.375364345980195,
+        "replicates": 30
+      },
+      {
+        "subset": "did not fold",
+        "arm": "boosting, all cards",
+        "gain": 0.4681865780500641,
+        "gain_half": 0.011470078820143696,
+        "ranges": 775.7666666666667,
+        "ranges_half": 10.375364345980195,
+        "replicates": 30
+      },
+      {
+        "subset": "did not fold",
+        "arm": "boosting, showdowns only",
+        "gain": 0.3163013341792414,
+        "gain_half": 0.00916949886461054,
+        "ranges": 775.7666666666667,
+        "ranges_half": 10.375364345980195,
+        "replicates": 30
+      },
+      {
+        "subset": "shown down",
+        "arm": "uniform",
+        "gain": 0.0,
+        "gain_half": 0.0,
+        "ranges": 543.8666666666667,
+        "ranges_half": 10.952934526548908,
+        "replicates": 30
+      },
+      {
+        "subset": "shown down",
+        "arm": "true parametric model",
+        "gain": 0.5023463024529035,
+        "gain_half": 0.014320245677931104,
+        "ranges": 543.8666666666667,
+        "ranges_half": 10.952934526548908,
+        "replicates": 30
+      },
+      {
+        "subset": "shown down",
+        "arm": "parametric, fitted per player",
+        "gain": 0.48707897369085995,
+        "gain_half": 0.014961524627236942,
+        "ranges": 543.8666666666667,
+        "ranges_half": 10.952934526548908,
+        "replicates": 30
+      },
+      {
+        "subset": "shown down",
+        "arm": "boosting, all cards",
+        "gain": 0.4755410199158956,
+        "gain_half": 0.013602952342456153,
+        "ranges": 543.8666666666667,
+        "ranges_half": 10.952934526548908,
+        "replicates": 30
+      },
+      {
+        "subset": "shown down",
+        "arm": "boosting, showdowns only",
+        "gain": 0.29807655883786505,
+        "gain_half": 0.010170395895910372,
+        "ranges": 543.8666666666667,
+        "ranges_half": 10.952934526548908,
+        "replicates": 30
+      }
+    ],
+    "paired_differences": [
+      {
+        "subset": "did not fold",
+        "first": "boosting, all cards",
+        "second": "parametric, fitted per player",
+        "difference": -0.013046356544606789,
+        "half_width": 0.004313798283325354
+      },
+      {
+        "subset": "shown down",
+        "first": "boosting, all cards",
+        "second": "parametric, fitted per player",
+        "difference": -0.011537953774964343,
+        "half_width": 0.005093198544020747
+      },
+      {
+        "subset": "did not fold",
+        "first": "boosting, all cards",
+        "second": "boosting, showdowns only",
+        "difference": 0.15188524387082272,
+        "half_width": 0.005850414560861513
+      },
+      {
+        "subset": "shown down",
+        "first": "boosting, all cards",
+        "second": "boosting, showdowns only",
+        "difference": 0.1774644610780306,
+        "half_width": 0.007136644401676409
+      },
+      {
+        "subset": "did not fold",
+        "first": "true parametric model",
+        "second": "boosting, all cards",
+        "difference": 0.02810983959836487,
+        "half_width": 0.003674875024520437
+      },
+      {
+        "subset": "shown down",
+        "first": "true parametric model",
+        "second": "boosting, all cards",
+        "difference": 0.02680528253700789,
+        "half_width": 0.004309849071731377
+      }
+    ],
+    "warnings": []
+  },
+  "files": [
+    "figures/E7.3_range_accuracy.pdf",
+    "figures/E7.3_range_accuracy.svg",
+    "results/E7.3_differences.csv",
+    "results/E7.3_range_accuracy.csv"
+  ]
+}

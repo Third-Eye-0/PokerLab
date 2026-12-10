@@ -1,0 +1,25 @@
+PokerStars Hand #1003: Tournament #77, $10+$1 USD Hold'em No Limit - Level XII (500/1,000) - 2024/03/02 20:15:00 ET
+Table '77 1' 9-max Seat #9 is the button
+Seat 2: Fay (12,500 in chips)
+Seat 5: Gus (30,000 in chips)
+Seat 9: Hal (9,000 in chips)
+Fay: posts the ante 100
+Gus: posts the ante 100
+Hal: posts the ante 100
+Fay: posts small blind 500
+Gus: posts big blind 1,000
+*** HOLE CARDS ***
+Hal: raises 7,900 to 8,900 and is all-in
+Fay: calls 8,400
+Gus: folds
+*** FLOP *** [2c 7d 9h]
+*** TURN *** [2c 7d 9h] [Js]
+*** RIVER *** [2c 7d 9h Js] [3s]
+*** SHOW DOWN ***
+Fay: shows [Ah Kd] (high card Ace)
+Hal: shows [As Kc] (high card Ace)
+Fay collected 9,550 from pot
+Hal collected 9,550 from pot
+*** SUMMARY ***
+Total pot 19,100 | Rake 0
+Board [2c 7d 9h Js 3s]

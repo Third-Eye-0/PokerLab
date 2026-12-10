@@ -1,0 +1,1370 @@
+PokerStars Hand #1:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:00:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [4c Ac]
+SimAsh: raises $2.00 to $3.00
+SimDune: folds
+Uncalled bet ($2.00) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #2:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:01:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [7h 8d]
+SimCedar: folds
+Uncalled bet ($0.50) returned to SimAsh
+SimAsh collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #3:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:01:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Ac Ad]
+SimAsh: calls $0.50
+SimBirch: raises $2.00 to $3.00
+SimAsh: raises $6.00 to $9.00
+SimBirch: calls $6.00
+*** FLOP *** [Jh 3h Qs]
+SimBirch: checks
+SimAsh: bets $12.00
+SimBirch: raises $42.00 to $54.00
+SimAsh: calls $42.00
+*** TURN *** [Jh 3h Qs] [Qd]
+SimBirch: checks
+SimAsh: bets $37.00 and is all-in
+SimBirch: calls $37.00 and is all-in
+*** RIVER *** [Jh 3h Qs Qd] [7c]
+*** SHOW DOWN ***
+SimAsh: shows [Ac Ad]
+SimBirch: shows [7s Js]
+SimAsh collected $200.00 from pot
+*** SUMMARY ***
+Total pot $200.00 | Rake $0.00
+Board [Jh 3h Qs Qd 7c]
+
+
+PokerStars Hand #4:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:02:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [6s As]
+SimBirch: calls $0.50
+SimAsh: checks
+*** FLOP *** [Ts Qh 2d]
+SimAsh: checks
+SimBirch: checks
+*** TURN *** [Ts Qh 2d] [5c]
+SimAsh: checks
+SimBirch: checks
+*** RIVER *** [Ts Qh 2d 5c] [8c]
+SimAsh: checks
+SimBirch: checks
+*** SHOW DOWN ***
+SimBirch: shows [6s As]
+SimAsh: shows [Ah 5d]
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [Ts Qh 2d 5c 8c]
+
+
+PokerStars Hand #5:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:02:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Kh As]
+SimAsh: calls $0.50
+SimBirch: checks
+*** FLOP *** [3h Th Tc]
+SimBirch: checks
+SimAsh: checks
+*** TURN *** [3h Th Tc] [8h]
+SimBirch: checks
+SimAsh: bets $1.33
+SimBirch: folds
+Uncalled bet ($1.33) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [3h Th Tc 8h]
+
+
+PokerStars Hand #6:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:03:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [3d 7s]
+SimBirch: calls $0.50
+SimAsh: checks
+*** FLOP *** [3h Th Tc]
+SimAsh: checks
+SimBirch: checks
+*** TURN *** [3h Th Tc] [8h]
+SimAsh: checks
+SimBirch: checks
+*** RIVER *** [3h Th Tc 8h] [Ac]
+SimAsh: bets $1.33
+SimBirch: calls $1.33
+*** SHOW DOWN ***
+SimBirch: shows [3d 7s]
+SimAsh: shows [2h 9h]
+SimAsh collected $4.66 from pot
+*** SUMMARY ***
+Total pot $4.66 | Rake $0.00
+Board [3h Th Tc 8h Ac]
+
+
+PokerStars Hand #7:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:03:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Qs Ks]
+SimAsh: calls $0.50
+SimDune: raises $2.00 to $3.00
+SimAsh: raises $6.00 to $9.00
+SimDune: calls $6.00
+*** FLOP *** [7s Th Ad]
+SimDune: checks
+SimAsh: bets $12.00
+SimDune: folds
+Uncalled bet ($12.00) returned to SimAsh
+SimAsh collected $18.00 from pot
+*** SUMMARY ***
+Total pot $18.00 | Rake $0.00
+Board [7s Th Ad]
+
+
+PokerStars Hand #8:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:04:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [7d Jc]
+SimDune: calls $0.50
+SimAsh: checks
+*** FLOP *** [2h 4c 6s]
+SimAsh: bets $1.33
+SimDune: calls $1.33
+*** TURN *** [2h 4c 6s] [9s]
+SimAsh: bets $3.11
+SimDune: folds
+Uncalled bet ($3.11) returned to SimAsh
+SimAsh collected $4.66 from pot
+*** SUMMARY ***
+Total pot $4.66 | Rake $0.00
+Board [2h 4c 6s 9s]
+
+
+PokerStars Hand #9:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:04:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [6c Js]
+SimAsh: calls $0.50
+SimBirch: checks
+*** FLOP *** [Ts 3d 9d]
+SimBirch: checks
+SimAsh: checks
+*** TURN *** [Ts 3d 9d] [8h]
+SimBirch: checks
+SimAsh: bets $1.33
+SimBirch: folds
+Uncalled bet ($1.33) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [Ts 3d 9d 8h]
+
+
+PokerStars Hand #10:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:05:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [9d 4c]
+SimBirch: calls $0.50
+SimAsh: checks
+*** FLOP *** [3h 7s Jd]
+SimAsh: checks
+SimBirch: checks
+*** TURN *** [3h 7s Jd] [Jh]
+SimAsh: checks
+SimBirch: checks
+*** RIVER *** [3h 7s Jd Jh] [Ad]
+SimAsh: checks
+SimBirch: checks
+*** SHOW DOWN ***
+SimBirch: shows [9d 4c]
+SimAsh: shows [6c 4d]
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [3h 7s Jd Jh Ad]
+
+
+PokerStars Hand #11:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:05:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [5s 3d]
+SimAsh: folds
+Uncalled bet ($0.50) returned to SimCedar
+SimCedar collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #12:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:06:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [9d Ts]
+SimBirch: raises $2.00 to $3.00
+SimAsh: calls $2.00
+*** FLOP *** [8d 6h Ah]
+SimAsh: checks
+SimBirch: checks
+*** TURN *** [8d 6h Ah] [9c]
+SimAsh: checks
+SimBirch: bets $4.00
+SimAsh: folds
+Uncalled bet ($4.00) returned to SimBirch
+SimBirch collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [8d 6h Ah 9c]
+
+
+PokerStars Hand #13:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:06:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [9d Qh]
+SimAsh: calls $0.50
+SimBirch: checks
+*** FLOP *** [3h 7s Jd]
+SimBirch: bets $1.33
+SimAsh: folds
+Uncalled bet ($1.33) returned to SimBirch
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [3h 7s Jd]
+
+
+PokerStars Hand #14:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:07:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [6c Kc]
+SimCedar: calls $0.50
+SimAsh: raises $2.00 to $3.00
+SimCedar: folds
+Uncalled bet ($2.00) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #15:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:07:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [2c 2s]
+SimAsh: calls $0.50
+SimBirch: checks
+*** FLOP *** [Ts 3d 9d]
+SimBirch: checks
+SimAsh: checks
+*** TURN *** [Ts 3d 9d] [8h]
+SimBirch: checks
+SimAsh: checks
+*** RIVER *** [Ts 3d 9d 8h] [Tc]
+SimBirch: checks
+SimAsh: checks
+*** SHOW DOWN ***
+SimAsh: shows [2c 2s]
+SimBirch: shows [Qd 6c]
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [Ts 3d 9d 8h Tc]
+
+
+PokerStars Hand #16:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:08:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [Ts 2s]
+SimBirch: calls $0.50
+SimCedar: raises $2.00 to $3.00
+SimBirch: calls $2.00
+*** FLOP *** [Qc Jh 2h]
+SimCedar: checks
+SimBirch: checks
+*** TURN *** [Qc Jh 2h] [3c]
+SimCedar: checks
+SimBirch: checks
+*** RIVER *** [Qc Jh 2h 3c] [Ks]
+SimCedar: checks
+SimBirch: checks
+*** SHOW DOWN ***
+SimBirch: shows [Ts 2s]
+SimCedar: shows [As 5d]
+SimBirch collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [Qc Jh 2h 3c Ks]
+
+
+PokerStars Hand #17:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:08:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [7d 5s]
+SimCedar: folds
+Uncalled bet ($0.50) returned to SimBirch
+SimBirch collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #18:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:09:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [Kd 7c]
+SimBirch: raises $2.00 to $3.00
+SimCedar: folds
+Uncalled bet ($2.00) returned to SimBirch
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #19:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:09:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Qh Qc]
+SimAsh: calls $0.50
+SimBirch: checks
+*** FLOP *** [Ks Js 6h]
+SimBirch: checks
+SimAsh: checks
+*** TURN *** [Ks Js 6h] [5h]
+SimBirch: checks
+SimAsh: bets $1.33
+SimBirch: calls $1.33
+*** RIVER *** [Ks Js 6h 5h] [9c]
+SimBirch: checks
+SimAsh: checks
+*** SHOW DOWN ***
+SimAsh: shows [Qh Qc]
+SimBirch: shows [6s 2d]
+SimAsh collected $4.66 from pot
+*** SUMMARY ***
+Total pot $4.66 | Rake $0.00
+Board [Ks Js 6h 5h 9c]
+
+
+PokerStars Hand #20:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:10:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [Qc 6s]
+SimBirch: raises $2.00 to $3.00
+SimDune: calls $2.00
+*** FLOP *** [7s Th Js]
+SimDune: checks
+SimBirch: checks
+*** TURN *** [7s Th Js] [Qd]
+SimDune: bets $4.00
+SimBirch: calls $4.00
+*** RIVER *** [7s Th Js Qd] [9s]
+SimDune: bets $9.33
+SimBirch: folds
+Uncalled bet ($9.33) returned to SimDune
+SimDune collected $14.00 from pot
+*** SUMMARY ***
+Total pot $14.00 | Rake $0.00
+Board [7s Th Js Qd 9s]
+
+
+PokerStars Hand #21:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:10:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [2h 7c]
+SimDune: folds
+Uncalled bet ($0.50) returned to SimBirch
+SimBirch collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #22:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:11:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [6d 4h]
+SimBirch: folds
+Uncalled bet ($0.50) returned to SimDune
+SimDune collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #23:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:11:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [8c 3c]
+SimDune: calls $0.50
+SimBirch: raises $2.00 to $3.00
+SimDune: calls $2.00
+*** FLOP *** [7c 4c 9s]
+SimBirch: checks
+SimDune: checks
+*** TURN *** [7c 4c 9s] [5d]
+SimBirch: checks
+SimDune: checks
+*** RIVER *** [7c 4c 9s 5d] [Td]
+SimBirch: checks
+SimDune: checks
+*** SHOW DOWN ***
+SimDune: shows [8c 3c]
+SimBirch: shows [8h Qh]
+SimBirch collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [7c 4c 9s 5d Td]
+
+
+PokerStars Hand #24:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:12:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [8c 7d]
+SimBirch: calls $0.50
+SimCedar: checks
+*** FLOP *** [4d Tc 2d]
+SimCedar: bets $1.33
+SimBirch: calls $1.33
+*** TURN *** [4d Tc 2d] [9s]
+SimCedar: checks
+SimBirch: checks
+*** RIVER *** [4d Tc 2d 9s] [5h]
+SimCedar: checks
+SimBirch: checks
+*** SHOW DOWN ***
+SimBirch: shows [8c 7d]
+SimCedar: shows [Qh 4c]
+SimCedar collected $4.66 from pot
+*** SUMMARY ***
+Total pot $4.66 | Rake $0.00
+Board [4d Tc 2d 9s 5h]
+
+
+PokerStars Hand #25:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:12:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [Js 3c]
+SimDune: folds
+Uncalled bet ($0.50) returned to SimBirch
+SimBirch collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #26:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:13:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [8s Tc]
+SimBirch: calls $0.50
+SimDune: raises $2.00 to $3.00
+SimBirch: calls $2.00
+*** FLOP *** [Jh 3h Qs]
+SimDune: bets $4.00
+SimBirch: calls $4.00
+*** TURN *** [Jh 3h Qs] [Qd]
+SimDune: bets $9.33
+SimBirch: folds
+Uncalled bet ($9.33) returned to SimDune
+SimDune collected $14.00 from pot
+*** SUMMARY ***
+Total pot $14.00 | Rake $0.00
+Board [Jh 3h Qs Qd]
+
+
+PokerStars Hand #27:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:13:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [Qh Qs]
+SimDune: calls $0.50
+SimBirch: raises $2.00 to $3.00
+SimDune: raises $6.00 to $9.00
+SimBirch: calls $6.00
+*** FLOP *** [Ts 3d 9d]
+SimBirch: bets $12.00
+SimDune: calls $12.00
+*** TURN *** [Ts 3d 9d] [8h]
+SimBirch: bets $28.00
+SimDune: calls $28.00
+*** RIVER *** [Ts 3d 9d 8h] [Tc]
+SimBirch: checks
+SimDune: checks
+*** SHOW DOWN ***
+SimDune: shows [Qh Qs]
+SimBirch: shows [Ks Kc]
+SimBirch collected $98.00 from pot
+*** SUMMARY ***
+Total pot $98.00 | Rake $0.00
+Board [Ts 3d 9d 8h Tc]
+
+
+PokerStars Hand #28:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:14:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [6d 8c]
+SimBirch: calls $0.50
+SimAsh: raises $2.00 to $3.00
+SimBirch: calls $2.00
+*** FLOP *** [7c 8s 7d]
+SimAsh: checks
+SimBirch: bets $4.00
+SimAsh: calls $4.00
+*** TURN *** [7c 8s 7d] [6s]
+SimAsh: bets $9.33
+SimBirch: calls $9.33
+*** RIVER *** [7c 8s 7d 6s] [9h]
+SimAsh: bets $21.78
+SimBirch: calls $21.78
+*** SHOW DOWN ***
+SimBirch: shows [6d 8c]
+SimAsh: shows [4d Ad]
+SimBirch collected $76.22 from pot
+*** SUMMARY ***
+Total pot $76.22 | Rake $0.00
+Board [7c 8s 7d 6s 9h]
+
+
+PokerStars Hand #29:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:14:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [2c 3s]
+SimDune: calls $0.50
+SimBirch: raises $2.00 to $3.00
+SimDune: folds
+Uncalled bet ($2.00) returned to SimBirch
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #30:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:15:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [7s Ah]
+SimBirch: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [4d Tc 2d]
+SimCedar: checks
+SimBirch: checks
+*** TURN *** [4d Tc 2d] [9s]
+SimCedar: checks
+SimBirch: checks
+*** RIVER *** [4d Tc 2d 9s] [5h]
+SimCedar: bets $4.00
+SimBirch: folds
+Uncalled bet ($4.00) returned to SimCedar
+SimCedar collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [4d Tc 2d 9s 5h]
+
+
+PokerStars Hand #31:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:15:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [2c Kh]
+SimCedar: calls $0.50
+SimDune: checks
+*** FLOP *** [6c Jd 9s]
+SimDune: checks
+SimCedar: checks
+*** TURN *** [6c Jd 9s] [Jc]
+SimDune: checks
+SimCedar: checks
+*** RIVER *** [6c Jd 9s Jc] [6d]
+SimDune: checks
+SimCedar: checks
+*** SHOW DOWN ***
+SimCedar: shows [2c Kh]
+SimDune: shows [Ks 4s]
+SimCedar collected $1.00 from pot
+SimDune collected $1.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [6c Jd 9s Jc 6d]
+
+
+PokerStars Hand #32:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:16:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Kc Ks]
+SimAsh: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [Kd 7s 7c]
+SimCedar: checks
+SimAsh: bets $4.00
+SimCedar: calls $4.00
+*** TURN *** [Kd 7s 7c] [9s]
+SimCedar: checks
+SimAsh: bets $9.33
+SimCedar: folds
+Uncalled bet ($9.33) returned to SimAsh
+SimAsh collected $14.00 from pot
+*** SUMMARY ***
+Total pot $14.00 | Rake $0.00
+Board [Kd 7s 7c 9s]
+
+
+PokerStars Hand #33:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:16:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [3h Ks]
+SimCedar: calls $0.50
+SimAsh: raises $2.00 to $3.00
+SimCedar: folds
+Uncalled bet ($2.00) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #34:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:17:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Ah 2d]
+SimAsh: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [9c 5h Ts]
+SimCedar: checks
+SimAsh: checks
+*** TURN *** [9c 5h Ts] [Jd]
+SimCedar: checks
+SimAsh: checks
+*** RIVER *** [9c 5h Ts Jd] [8d]
+SimCedar: checks
+SimAsh: bets $4.00
+SimCedar: folds
+Uncalled bet ($4.00) returned to SimAsh
+SimAsh collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [9c 5h Ts Jd 8d]
+
+
+PokerStars Hand #35:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:17:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [Ts Qd]
+SimCedar: calls $0.50
+SimBirch: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [7c 4c 9s]
+SimBirch: bets $4.00
+SimCedar: folds
+Uncalled bet ($4.00) returned to SimBirch
+SimBirch collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [7c 4c 9s]
+
+
+PokerStars Hand #36:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:18:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [9h Tc]
+SimBirch: raises $2.00 to $3.00
+SimCedar: folds
+Uncalled bet ($2.00) returned to SimBirch
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #37:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:18:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [6h 7s]
+SimCedar: folds
+Uncalled bet ($0.50) returned to SimDune
+SimDune collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #38:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:19:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [8h Kh]
+SimDune: raises $2.00 to $3.00
+SimCedar: folds
+Uncalled bet ($2.00) returned to SimDune
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #39:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:19:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [6h 7h]
+SimCedar: folds
+Uncalled bet ($0.50) returned to SimAsh
+SimAsh collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #40:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:20:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [Qd Kd]
+SimDune: calls $0.50
+SimCedar: checks
+*** FLOP *** [Jd 7c Ks]
+SimCedar: checks
+SimDune: checks
+*** TURN *** [Jd 7c Ks] [8h]
+SimCedar: checks
+SimDune: checks
+*** RIVER *** [Jd 7c Ks 8h] [2h]
+SimCedar: checks
+SimDune: bets $1.33
+SimCedar: folds
+Uncalled bet ($1.33) returned to SimDune
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [Jd 7c Ks 8h 2h]
+
+
+PokerStars Hand #41:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:20:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [2s Kc]
+SimCedar: calls $0.50
+SimAsh: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [7c 8s 7d]
+SimAsh: checks
+SimCedar: checks
+*** TURN *** [7c 8s 7d] [6s]
+SimAsh: checks
+SimCedar: checks
+*** RIVER *** [7c 8s 7d 6s] [9h]
+SimAsh: bets $4.00
+SimCedar: folds
+Uncalled bet ($4.00) returned to SimAsh
+SimAsh collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [7c 8s 7d 6s 9h]
+
+
+PokerStars Hand #42:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:21:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [Jd Jc]
+SimAsh: raises $2.00 to $3.00
+SimCedar: calls $2.00
+*** FLOP *** [Th 6h Ks]
+SimCedar: checks
+SimAsh: checks
+*** TURN *** [Th 6h Ks] [2d]
+SimCedar: checks
+SimAsh: checks
+*** RIVER *** [Th 6h Ks 2d] [6c]
+SimCedar: checks
+SimAsh: bets $4.00
+SimCedar: folds
+Uncalled bet ($4.00) returned to SimAsh
+SimAsh collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [Th 6h Ks 2d 6c]
+
+
+PokerStars Hand #43:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:21:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [9d Js]
+SimCedar: calls $0.50
+SimAsh: checks
+*** FLOP *** [8h Ah 3h]
+SimAsh: checks
+SimCedar: checks
+*** TURN *** [8h Ah 3h] [Ks]
+SimAsh: checks
+SimCedar: checks
+*** RIVER *** [8h Ah 3h Ks] [9h]
+SimAsh: checks
+SimCedar: checks
+*** SHOW DOWN ***
+SimCedar: shows [9d Js]
+SimAsh: shows [7d 4s]
+SimCedar collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [8h Ah 3h Ks 9h]
+
+
+PokerStars Hand #44:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:22:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [2h 5d]
+SimDune: folds
+Uncalled bet ($0.50) returned to SimCedar
+SimCedar collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #45:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:22:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [Ts Qs]
+SimCedar: calls $0.50
+SimAsh: checks
+*** FLOP *** [3h 7s Jd]
+SimAsh: checks
+SimCedar: checks
+*** TURN *** [3h 7s Jd] [Jh]
+SimAsh: checks
+SimCedar: checks
+*** RIVER *** [3h 7s Jd Jh] [Ad]
+SimAsh: checks
+SimCedar: checks
+*** SHOW DOWN ***
+SimCedar: shows [Ts Qs]
+SimAsh: shows [8h 9s]
+SimCedar collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [3h 7s Jd Jh Ad]
+
+
+PokerStars Hand #46:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:23:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [6c Jh]
+SimDune: calls $0.50
+SimCedar: checks
+*** FLOP *** [2h 4c 6s]
+SimCedar: bets $1.33
+SimDune: calls $1.33
+*** TURN *** [2h 4c 6s] [9s]
+SimCedar: bets $3.11
+SimDune: calls $3.11
+*** RIVER *** [2h 4c 6s 9s] [4d]
+SimCedar: bets $7.26
+SimDune: calls $7.26
+*** SHOW DOWN ***
+SimDune: shows [6c Jh]
+SimCedar: shows [Ad As]
+SimCedar collected $25.40 from pot
+*** SUMMARY ***
+Total pot $25.40 | Rake $0.00
+Board [2h 4c 6s 9s 4d]
+
+
+PokerStars Hand #47:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:23:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [7s 8s]
+SimBirch: calls $0.50
+SimDune: checks
+*** FLOP *** [Ts Qh 2d]
+SimDune: bets $1.33
+SimBirch: folds
+Uncalled bet ($1.33) returned to SimDune
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [Ts Qh 2d]
+
+
+PokerStars Hand #48:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:24:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [2s Js]
+SimDune: raises $2.00 to $3.00
+SimAsh: folds
+Uncalled bet ($2.00) returned to SimDune
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #49:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:24:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [6c Ad]
+SimAsh: raises $2.00 to $3.00
+SimDune: calls $2.00
+*** FLOP *** [Kd 7s 7c]
+SimDune: checks
+SimAsh: checks
+*** TURN *** [Kd 7s 7c] [9s]
+SimDune: checks
+SimAsh: checks
+*** RIVER *** [Kd 7s 7c 9s] [3c]
+SimDune: checks
+SimAsh: checks
+*** SHOW DOWN ***
+SimAsh: shows [6c Ad]
+SimDune: shows [7d As]
+SimDune collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [Kd 7s 7c 9s 3c]
+
+
+PokerStars Hand #50:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:25:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [Ad 9s]
+SimDune: calls $0.50
+SimBirch: checks
+*** FLOP *** [3c 4d 5h]
+SimBirch: checks
+SimDune: checks
+*** TURN *** [3c 4d 5h] [8d]
+SimBirch: bets $1.33
+SimDune: calls $1.33
+*** RIVER *** [3c 4d 5h 8d] [Th]
+SimBirch: bets $3.11
+SimDune: calls $3.11
+*** SHOW DOWN ***
+SimDune: shows [Ad 9s]
+SimBirch: shows [2c Jh]
+SimDune collected $10.88 from pot
+*** SUMMARY ***
+Total pot $10.88 | Rake $0.00
+Board [3c 4d 5h 8d Th]
+
+
+PokerStars Hand #51:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:25:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [As 8h]
+SimBirch: raises $2.00 to $3.00
+SimDune: calls $2.00
+*** FLOP *** [3c 4d 5h]
+SimDune: checks
+SimBirch: checks
+*** TURN *** [3c 4d 5h] [8d]
+SimDune: checks
+SimBirch: bets $4.00
+SimDune: calls $4.00
+*** RIVER *** [3c 4d 5h 8d] [Th]
+SimDune: checks
+SimBirch: bets $9.33
+SimDune: calls $9.33
+*** SHOW DOWN ***
+SimBirch: shows [As 8h]
+SimDune: shows [3d Ks]
+SimBirch collected $32.66 from pot
+*** SUMMARY ***
+Total pot $32.66 | Rake $0.00
+Board [3c 4d 5h 8d Th]
+
+
+PokerStars Hand #52:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:26:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimBirch ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimBirch: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [6h 9h]
+SimDune: calls $0.50
+SimBirch: checks
+*** FLOP *** [Ad 9s Jd]
+SimBirch: bets $1.33
+SimDune: calls $1.33
+*** TURN *** [Ad 9s Jd] [6s]
+SimBirch: checks
+SimDune: checks
+*** RIVER *** [Ad 9s Jd 6s] [4d]
+SimBirch: bets $3.11
+SimDune: calls $3.11
+*** SHOW DOWN ***
+SimDune: shows [6h 9h]
+SimBirch: shows [9d Qd]
+SimBirch collected $10.88 from pot
+*** SUMMARY ***
+Total pot $10.88 | Rake $0.00
+Board [Ad 9s Jd 6s 4d]
+
+
+PokerStars Hand #53:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:26:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [6d 7d]
+SimAsh: calls $0.50
+SimDune: checks
+*** FLOP *** [2h 4c 6s]
+SimDune: bets $1.33
+SimAsh: calls $1.33
+*** TURN *** [2h 4c 6s] [9s]
+SimDune: bets $3.11
+SimAsh: raises $10.89 to $14.00
+SimDune: calls $10.89
+*** RIVER *** [2h 4c 6s 9s] [4d]
+SimDune: checks
+SimAsh: checks
+*** SHOW DOWN ***
+SimAsh: shows [6d 7d]
+SimDune: shows [Ks 2d]
+SimAsh collected $32.66 from pot
+*** SUMMARY ***
+Total pot $32.66 | Rake $0.00
+Board [2h 4c 6s 9s 4d]
+
+
+PokerStars Hand #54:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:27:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [3s 6d]
+SimDune: folds
+Uncalled bet ($0.50) returned to SimCedar
+SimCedar collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00
+
+
+PokerStars Hand #55:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:27:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimAsh ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimAsh: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimAsh [9h 2h]
+SimAsh: calls $0.50
+SimDune: checks
+*** FLOP *** [6c 2c Tc]
+SimDune: checks
+SimAsh: checks
+*** TURN *** [6c 2c Tc] [Ac]
+SimDune: bets $1.33
+SimAsh: folds
+Uncalled bet ($1.33) returned to SimDune
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [6c 2c Tc Ac]
+
+
+PokerStars Hand #56:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:28:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [6s 5s]
+SimDune: calls $0.50
+SimAsh: checks
+*** FLOP *** [4s 2d 4c]
+SimAsh: checks
+SimDune: checks
+*** TURN *** [4s 2d 4c] [Jh]
+SimAsh: bets $1.33
+SimDune: folds
+Uncalled bet ($1.33) returned to SimAsh
+SimAsh collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [4s 2d 4c Jh]
+
+
+PokerStars Hand #57:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:28:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimBirch ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimBirch: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimBirch [Qh 6d]
+SimBirch: raises $2.00 to $3.00
+SimDune: folds
+Uncalled bet ($2.00) returned to SimBirch
+SimBirch collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+
+
+PokerStars Hand #58:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:29:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimCedar ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimCedar: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [As 5c]
+SimDune: calls $0.50
+SimCedar: checks
+*** FLOP *** [3h 6s Qs]
+SimCedar: checks
+SimDune: checks
+*** TURN *** [3h 6s Qs] [Qc]
+SimCedar: checks
+SimDune: checks
+*** RIVER *** [3h 6s Qs Qc] [2s]
+SimCedar: checks
+SimDune: checks
+*** SHOW DOWN ***
+SimDune: shows [As 5c]
+SimCedar: shows [7h 8c]
+SimDune collected $2.00 from pot
+*** SUMMARY ***
+Total pot $2.00 | Rake $0.00
+Board [3h 6s Qs Qc 2s]
+
+
+PokerStars Hand #59:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:29:30 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimCedar ($100.00 in chips)
+Seat 2: SimDune ($100.00 in chips)
+SimCedar: posts small blind $0.50
+SimDune: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimCedar [Ts Td]
+SimCedar: raises $2.00 to $3.00
+SimDune: calls $2.00
+*** FLOP *** [8d 6h Ah]
+SimDune: checks
+SimCedar: checks
+*** TURN *** [8d 6h Ah] [9c]
+SimDune: checks
+SimCedar: bets $4.00
+SimDune: folds
+Uncalled bet ($4.00) returned to SimCedar
+SimCedar collected $6.00 from pot
+*** SUMMARY ***
+Total pot $6.00 | Rake $0.00
+Board [8d 6h Ah 9c]
+
+
+PokerStars Hand #60:  Hold'em No Limit ($0.50/$1.00 USD) - 2026/01/01 12:30:00 ET
+Table 'PokerLab Simulation' 2-max Seat #1 is the button
+Seat 1: SimDune ($100.00 in chips)
+Seat 2: SimAsh ($100.00 in chips)
+SimDune: posts small blind $0.50
+SimAsh: posts big blind $1.00
+*** HOLE CARDS ***
+Dealt to SimDune [2s 7s]
+SimDune: folds
+Uncalled bet ($0.50) returned to SimAsh
+SimAsh collected $1.00 from pot
+*** SUMMARY ***
+Total pot $1.00 | Rake $0.00

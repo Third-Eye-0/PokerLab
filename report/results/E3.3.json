@@ -1,0 +1,89 @@
+{
+  "experiment": "E3.3",
+  "seed": 20261205,
+  "parameters": {
+    "spots": 30,
+    "buckets": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "size_sets": [
+      [
+        0.75
+      ],
+      [
+        0.5,
+        1.0
+      ],
+      [
+        0.33,
+        0.75,
+        1.0
+      ]
+    ],
+    "equity_points": 81,
+    "stake_points": 99,
+    "seed": 20261205,
+    "pot_with_bet": 140.0,
+    "call": 40.0,
+    "gammas": [
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "scenario": {
+      "pot_before_bet": 100.0,
+      "bet": 40.0,
+      "bluff": 0.3,
+      "equity_vs_value": 0.0,
+      "fold": 0.35,
+      "called_equity": 0.35,
+      "raise_to": 200.0
+    }
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:30:58+00:00",
+  "runtime_seconds": 0.61,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "risk_neutral_required_equity": 0.2222222222222222,
+    "log_required_equity": {
+      "0.01": 0.22609532833453433,
+      "0.1": 0.25985100456466326,
+      "0.25": 0.3139637480162701,
+      "0.5": 0.40659800924006667,
+      "0.9": 0.6180286000348326
+    },
+    "consistency_gap_closed_form_vs_engine": 2.7755575615628914e-17,
+    "risk_neutral_indifference_fold": 0.23636363636363636,
+    "log_indifference_fold": {
+      "0.01": 0.2426068596949978,
+      "0.1": 0.2949036430480489,
+      "0.25": 0.3716582774306586,
+      "0.5": 0.4884041354013992
+    },
+    "reversed_share_of_call_raise_grid": 0.26300037411148525,
+    "reversals": [
+      {
+        "risk_neutral": "raise",
+        "log_utility": "call",
+        "cells": 2109
+      }
+    ],
+    "smallest_stake_with_reversal": 0.01
+  },
+  "files": [
+    "figures/E3.3_call_threshold.pdf",
+    "figures/E3.3_call_threshold.svg",
+    "figures/E3.3_reversal_map.pdf",
+    "figures/E3.3_reversal_map.svg",
+    "results/E3.3_reversal_grid.csv",
+    "results/E3.3_thresholds.csv"
+  ]
+}

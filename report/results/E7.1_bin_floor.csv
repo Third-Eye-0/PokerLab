@@ -1,0 +1,13 @@
+task,features,model,floor_shift,floor_shift_half,replicates
+fold,public,gradient boosting,0.0004860105156,8.073643364e-05,30
+fold,public,neural network,0.000440310534,8.837519238e-05,30
+fold,with cards,gradient boosting,0.000252670044,4.609429685e-05,30
+fold,with cards,neural network,0.0002707097994,4.498450738e-05,30
+response,public,gradient boosting,0,0,30
+response,public,neural network,0,0,30
+response,with cards,gradient boosting,9.412554371e-05,1.99446275e-05,30
+response,with cards,neural network,9.698178358e-05,2.393299606e-05,30
+bet,public,gradient boosting,0.0005529266187,0.000100896127,30
+bet,public,neural network,0.0004229652673,0.0001115218386,30
+bet,with cards,gradient boosting,0.0001884259216,6.741134472e-05,30
+bet,with cards,neural network,0.0002118564288,6.327763361e-05,30

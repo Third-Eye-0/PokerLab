@@ -1,0 +1,1377 @@
+{
+  "experiment": "E1.1",
+  "seed": 20261205,
+  "parameters": {
+    "spots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "convergence_ns": [
+      256,
+      1024,
+      4096,
+      16384,
+      65536
+    ],
+    "convergence_replicates": 100,
+    "coverage_ns": [
+      10,
+      20,
+      50,
+      100,
+      200,
+      1000,
+      10000
+    ],
+    "coverage_replicates": 1000,
+    "efficiency_n": 16384,
+    "efficiency_replicates": 40,
+    "seed": 20261205,
+    "workers": 0
+  },
+  "git_commit": "4355858e7e893999bd45854629d79ef17a1602e3",
+  "git_dirty": false,
+  "run_at_utc": "2026-12-05T14:21:10+00:00",
+  "runtime_seconds": 120.62,
+  "python": "3.12.16",
+  "machine": "arm64",
+  "summary": {
+    "pooled_spots": 24,
+    "slopes": [
+      {
+        "method": "plain",
+        "slope": -0.4972735113650649,
+        "ci_half_width": 0.0039463734066304745,
+        "spots": 50
+      },
+      {
+        "method": "conditional",
+        "slope": -0.4988901642971381,
+        "ci_half_width": 0.0038647115831369904,
+        "spots": 50
+      },
+      {
+        "method": "stratified_proportional",
+        "slope": -0.49983735814613434,
+        "ci_half_width": 0.004594941599532928,
+        "spots": 50
+      },
+      {
+        "method": "stratified_neyman",
+        "slope": -0.5485089811578806,
+        "ci_half_width": 0.007898495089479344,
+        "spots": 50
+      },
+      {
+        "method": "control_variate",
+        "slope": -0.4986619463828279,
+        "ci_half_width": 0.006506705785501946,
+        "spots": 27
+      },
+      {
+        "method": "importance",
+        "slope": -0.5044720890843403,
+        "ci_half_width": 0.004905313200808309,
+        "spots": 44
+      },
+      {
+        "method": "importance_self_normalised",
+        "slope": -0.5032145286975741,
+        "ci_half_width": 0.005123925614183084,
+        "spots": 44
+      },
+      {
+        "method": "qmc",
+        "slope": -0.6337948816039805,
+        "ci_half_width": 0.021902094915622075,
+        "spots": 50
+      },
+      {
+        "method": "qmc_single",
+        "slope": -0.7010402172597138,
+        "ci_half_width": 0.03026980526347454,
+        "spots": 50
+      }
+    ],
+    "pooled": [
+      {
+        "method": "plain",
+        "n": 256,
+        "rmse": 0.02985305734153592,
+        "low": 0.028972959809025298,
+        "high": 0.03070794140248851
+      },
+      {
+        "method": "plain",
+        "n": 1024,
+        "rmse": 0.015309640321571179,
+        "low": 0.014865578762723201,
+        "high": 0.01574117980333841
+      },
+      {
+        "method": "plain",
+        "n": 4096,
+        "rmse": 0.007591972723580912,
+        "low": 0.007382830697201225,
+        "high": 0.007795505792933285
+      },
+      {
+        "method": "plain",
+        "n": 16384,
+        "rmse": 0.0038889667287617963,
+        "low": 0.0037711709360520105,
+        "high": 0.004003297916207218
+      },
+      {
+        "method": "plain",
+        "n": 65536,
+        "rmse": 0.001888615043571944,
+        "low": 0.0018389447175468678,
+        "high": 0.0019370121040971793
+      },
+      {
+        "method": "conditional",
+        "n": 256,
+        "rmse": 0.021143865691603245,
+        "low": 0.020461995247509964,
+        "high": 0.021804423020570694
+      },
+      {
+        "method": "conditional",
+        "n": 1024,
+        "rmse": 0.010500278041716908,
+        "low": 0.010129952358153397,
+        "high": 0.010857980619261897
+      },
+      {
+        "method": "conditional",
+        "n": 4096,
+        "rmse": 0.005335882155552598,
+        "low": 0.005185121579033304,
+        "high": 0.005482498606158733
+      },
+      {
+        "method": "conditional",
+        "n": 16384,
+        "rmse": 0.0026479415752596823,
+        "low": 0.002573126952601498,
+        "high": 0.002720699700035486
+      },
+      {
+        "method": "conditional",
+        "n": 65536,
+        "rmse": 0.0012835337364317625,
+        "low": 0.001244815962881424,
+        "high": 0.0013211173012539635
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 256,
+        "rmse": 0.027561116277407965,
+        "low": 0.0268035073371743,
+        "high": 0.028298449698519672
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 1024,
+        "rmse": 0.013585642071055141,
+        "low": 0.013142686423326305,
+        "high": 0.014014604330617445
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 4096,
+        "rmse": 0.006762704294555667,
+        "low": 0.0065750472835855115,
+        "high": 0.0069452927922311605
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 16384,
+        "rmse": 0.003422888144776317,
+        "low": 0.003325616271673425,
+        "high": 0.003517471096808254
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 65536,
+        "rmse": 0.0017080409233519015,
+        "low": 0.0016500907859266084,
+        "high": 0.0017640884302919002
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 256,
+        "rmse": 0.03735305372095775,
+        "low": 0.03630301506609994,
+        "high": 0.038374370896107624
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 1024,
+        "rmse": 0.015868046585150473,
+        "low": 0.015379727038169914,
+        "high": 0.016341780842013407
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 4096,
+        "rmse": 0.00749346730250291,
+        "low": 0.0072930589591381914,
+        "high": 0.007688653682270691
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 16384,
+        "rmse": 0.003715696444041303,
+        "low": 0.0035857716986364375,
+        "high": 0.003841229159238007
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 65536,
+        "rmse": 0.0018447240200803994,
+        "low": 0.0017901359009254378,
+        "high": 0.0018977425738864193
+      },
+      {
+        "method": "control_variate",
+        "n": 256,
+        "rmse": 0.026728704001766433,
+        "low": 0.02601180517400761,
+        "high": 0.027426870525409215
+      },
+      {
+        "method": "control_variate",
+        "n": 1024,
+        "rmse": 0.01347847870145252,
+        "low": 0.013064939109593205,
+        "high": 0.013879702528283534
+      },
+      {
+        "method": "control_variate",
+        "n": 4096,
+        "rmse": 0.006816393044398482,
+        "low": 0.006600502775098014,
+        "high": 0.007025652381620616
+      },
+      {
+        "method": "control_variate",
+        "n": 16384,
+        "rmse": 0.003392449798120196,
+        "low": 0.0032909599250521464,
+        "high": 0.0034909904092151676
+      },
+      {
+        "method": "control_variate",
+        "n": 65536,
+        "rmse": 0.0016767728197750163,
+        "low": 0.0016202587003230676,
+        "high": 0.001731443306117738
+      },
+      {
+        "method": "importance",
+        "n": 256,
+        "rmse": 0.034697016273454465,
+        "low": 0.03370061154058157,
+        "high": 0.03566559488290568
+      },
+      {
+        "method": "importance",
+        "n": 1024,
+        "rmse": 0.01692109992540321,
+        "low": 0.016482491609254087,
+        "high": 0.017348622876811572
+      },
+      {
+        "method": "importance",
+        "n": 4096,
+        "rmse": 0.00840460777228733,
+        "low": 0.008160181137912599,
+        "high": 0.008642124010244275
+      },
+      {
+        "method": "importance",
+        "n": 16384,
+        "rmse": 0.004287896677645578,
+        "low": 0.004165385382555802,
+        "high": 0.004407003568312424
+      },
+      {
+        "method": "importance",
+        "n": 65536,
+        "rmse": 0.002075699119732592,
+        "low": 0.0020145478652000516,
+        "high": 0.0021350996628109026
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 256,
+        "rmse": 0.035299397329434504,
+        "low": 0.03425570115776705,
+        "high": 0.03631310840223311
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 1024,
+        "rmse": 0.0168636784368038,
+        "low": 0.016411187957212907,
+        "high": 0.01730434080434366
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 4096,
+        "rmse": 0.00835007842763242,
+        "low": 0.008117201302043747,
+        "high": 0.008576634684847192
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 16384,
+        "rmse": 0.004200458496481772,
+        "low": 0.004080144866138586,
+        "high": 0.004317420645785486
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 65536,
+        "rmse": 0.002079503265331519,
+        "low": 0.0020178215431809247,
+        "high": 0.0021394073667545996
+      },
+      {
+        "method": "qmc",
+        "n": 256,
+        "rmse": 0.027508701537200385,
+        "low": 0.0267562555740422,
+        "high": 0.028241106709583415
+      },
+      {
+        "method": "qmc",
+        "n": 1024,
+        "rmse": 0.01244996487896925,
+        "low": 0.012068401969086215,
+        "high": 0.012820176476464417
+      },
+      {
+        "method": "qmc",
+        "n": 4096,
+        "rmse": 0.005354371513736403,
+        "low": 0.00518060495021851,
+        "high": 0.005522673353005336
+      },
+      {
+        "method": "qmc",
+        "n": 16384,
+        "rmse": 0.002324765679337727,
+        "low": 0.002247317846627507,
+        "high": 0.002399715279753561
+      },
+      {
+        "method": "qmc",
+        "n": 65536,
+        "rmse": 0.00104386729153614,
+        "low": 0.0010125566533650094,
+        "high": 0.0010742657345388274
+      },
+      {
+        "method": "qmc_single",
+        "n": 256,
+        "rmse": 0.020335666014116516,
+        "low": 0.019789774617186645,
+        "high": 0.020867281688718875
+      },
+      {
+        "method": "qmc_single",
+        "n": 1024,
+        "rmse": 0.00888608410639041,
+        "low": 0.008639064553765249,
+        "high": 0.009126420170448287
+      },
+      {
+        "method": "qmc_single",
+        "n": 4096,
+        "rmse": 0.0038122701356261275,
+        "low": 0.0036709230533289667,
+        "high": 0.003948560637816221
+      },
+      {
+        "method": "qmc_single",
+        "n": 16384,
+        "rmse": 0.0016222640799498438,
+        "low": 0.0015680843453961127,
+        "high": 0.0016746919047737321
+      },
+      {
+        "method": "qmc_single",
+        "n": 65536,
+        "rmse": 0.0007250346527432382,
+        "low": 0.0006967661098571438,
+        "high": 0.0007522416390439701
+      }
+    ],
+    "acceptance_3_true_se": {
+      "runs": 146000.0,
+      "rate": 0.9969657534246575,
+      "qmc_single_runs": 20000.0,
+      "qmc_single_rate": 1.0,
+      "spots": 50.0
+    },
+    "within_3_true_se": [
+      {
+        "method": "plain",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9972000000000001,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "wilson_coverage": 0.955,
+        "worst_spot_wilson_coverage": 0.89
+      },
+      {
+        "method": "plain",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9966000000000002,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AcAd v KhQh v 76s | 9h8h2s",
+        "wilson_coverage": 0.95,
+        "worst_spot_wilson_coverage": 0.89
+      },
+      {
+        "method": "plain",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9965999999999999,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",
+        "wilson_coverage": 0.953,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "plain",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9958,
+        "spots_below_99": 6,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhQh v AA:0.5, QJ, QTs | Qs7d4c",
+        "wilson_coverage": 0.9446000000000001,
+        "worst_spot_wilson_coverage": 0.86
+      },
+      {
+        "method": "plain",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.998,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "8c7c v AK, AQ:0.7 | 9c6d2c",
+        "wilson_coverage": 0.9545999999999998,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "conditional",
+        "n": 256,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9954,
+        "worst_spot_wilson_coverage": 0.96
+      },
+      {
+        "method": "conditional",
+        "n": 1024,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9948,
+        "worst_spot_wilson_coverage": 0.97
+      },
+      {
+        "method": "conditional",
+        "n": 4096,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.995,
+        "worst_spot_wilson_coverage": 0.97
+      },
+      {
+        "method": "conditional",
+        "n": 16384,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9960000000000001,
+        "worst_spot_wilson_coverage": 0.98
+      },
+      {
+        "method": "conditional",
+        "n": 65536,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9952000000000001,
+        "worst_spot_wilson_coverage": 0.97
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9984000000000001,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "wilson_coverage": 0.9663999999999998,
+        "worst_spot_wilson_coverage": 0.91
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9994,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.971,
+        "worst_spot_wilson_coverage": 0.92
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9990000000000001,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "9h9d v AsKs v QJo | preflop",
+        "wilson_coverage": 0.973,
+        "worst_spot_wilson_coverage": 0.92
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9990000000000001,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",
+        "wilson_coverage": 0.9710000000000001,
+        "worst_spot_wilson_coverage": 0.92
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9987999999999999,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9712,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9778,
+        "spots_below_99": 28,
+        "worst_spot_rate": 0.89,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "wilson_coverage": 0.9466,
+        "worst_spot_wilson_coverage": 0.85
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9940000000000001,
+        "spots_below_99": 7,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "QsQh v AK, AQs:0.5, JTs | Qd8c3h",
+        "wilson_coverage": 0.9628,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9965999999999999,
+        "spots_below_99": 4,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9719999999999999,
+        "worst_spot_wilson_coverage": 0.93
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.997,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "AdJd v QQ:0.2, KTs, 44 | preflop",
+        "wilson_coverage": 0.9710000000000001,
+        "worst_spot_wilson_coverage": 0.89
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9978,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "AcAd v 76s, 65s:0.5, 88 | 5h4s3d",
+        "wilson_coverage": 0.9764000000000002,
+        "worst_spot_wilson_coverage": 0.91
+      },
+      {
+        "method": "importance",
+        "n": 256,
+        "spots": 44,
+        "rate": 0.9929545454545458,
+        "spots_below_99": 6,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",
+        "wilson_coverage": 0.9486363636363635,
+        "worst_spot_wilson_coverage": 0.82
+      },
+      {
+        "method": "importance",
+        "n": 1024,
+        "spots": 44,
+        "rate": 0.9915909090909092,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "JsTs v AA, KK, AJo:0.5 | JhTd4c",
+        "wilson_coverage": 0.9543181818181817,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "importance",
+        "n": 4096,
+        "spots": 44,
+        "rate": 0.9920454545454543,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",
+        "wilson_coverage": 0.953181818181818,
+        "worst_spot_wilson_coverage": 0.91
+      },
+      {
+        "method": "importance",
+        "n": 16384,
+        "spots": 44,
+        "rate": 0.990909090909091,
+        "spots_below_99": 11,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "wilson_coverage": 0.9484090909090909,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "importance",
+        "n": 65536,
+        "spots": 44,
+        "rate": 0.9945454545454546,
+        "spots_below_99": 6,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "TsTh v JJ, 99:0.5 | 9c5d2h",
+        "wilson_coverage": 0.9581818181818182,
+        "worst_spot_wilson_coverage": 0.93
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 256,
+        "spots": 44,
+        "rate": 0.9920454545454546,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "wilson_coverage": 0.9456818181818183,
+        "worst_spot_wilson_coverage": 0.89
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 1024,
+        "spots": 44,
+        "rate": 0.9913636363636363,
+        "spots_below_99": 9,
+        "worst_spot_rate": 0.97,
+        "worst_spot": "TsTc v AKo:0.5, AQs v 55 | preflop",
+        "wilson_coverage": 0.9561363636363637,
+        "worst_spot_wilson_coverage": 0.91
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 4096,
+        "spots": 44,
+        "rate": 0.9909090909090907,
+        "spots_below_99": 10,
+        "worst_spot_rate": 0.95,
+        "worst_spot": "AcAd v 76s, 65s:0.5, 88 | 5h4s3d",
+        "wilson_coverage": 0.9534090909090908,
+        "worst_spot_wilson_coverage": 0.89
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 16384,
+        "spots": 44,
+        "rate": 0.9924999999999998,
+        "spots_below_99": 9,
+        "worst_spot_rate": 0.95,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "wilson_coverage": 0.9497727272727274,
+        "worst_spot_wilson_coverage": 0.84
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 65536,
+        "spots": 44,
+        "rate": 0.9952272727272727,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhQh v AA:0.5, QJ, QTs | Qs7d4c",
+        "wilson_coverage": 0.9529545454545455,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "qmc",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9978,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "wilson_coverage": 0.9736000000000001,
+        "worst_spot_wilson_coverage": 0.92
+      },
+      {
+        "method": "qmc",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9998,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",
+        "wilson_coverage": 0.9875999999999999,
+        "worst_spot_wilson_coverage": 0.94
+      },
+      {
+        "method": "qmc",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9998,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "wilson_coverage": 0.9946,
+        "worst_spot_wilson_coverage": 0.96
+      },
+      {
+        "method": "qmc",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9998,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "wilson_coverage": 0.9965999999999999,
+        "worst_spot_wilson_coverage": 0.94
+      },
+      {
+        "method": "qmc",
+        "n": 65536,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9988000000000001,
+        "worst_spot_wilson_coverage": 0.98
+      },
+      {
+        "method": "qmc_single",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9998,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "wilson_coverage": 0.9975999999999999,
+        "worst_spot_wilson_coverage": 0.96
+      },
+      {
+        "method": "qmc_single",
+        "n": 1024,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9992,
+        "worst_spot_wilson_coverage": 0.99
+      },
+      {
+        "method": "qmc_single",
+        "n": 4096,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9994,
+        "worst_spot_wilson_coverage": 0.99
+      },
+      {
+        "method": "qmc_single",
+        "n": 16384,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 0.9998,
+        "worst_spot_wilson_coverage": 0.99
+      },
+      {
+        "method": "qmc_single",
+        "n": 65536,
+        "spots": 50,
+        "rate": 1.0,
+        "spots_below_99": 0,
+        "worst_spot_rate": 1.0,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "wilson_coverage": 1.0,
+        "worst_spot_wilson_coverage": 1.0
+      },
+      {
+        "method": "control_variate",
+        "n": 256,
+        "spots": 27,
+        "rate": 0.9988888888888888,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AsKs v JJ, TT:0.5 | preflop",
+        "wilson_coverage": 0.9685185185185184,
+        "worst_spot_wilson_coverage": 0.9
+      },
+      {
+        "method": "control_variate",
+        "n": 1024,
+        "spots": 27,
+        "rate": 0.9996296296296298,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsKs v JJ, TT:0.5 | preflop",
+        "wilson_coverage": 0.9659259259259259,
+        "worst_spot_wilson_coverage": 0.91
+      },
+      {
+        "method": "control_variate",
+        "n": 4096,
+        "spots": 27,
+        "rate": 0.9985185185185185,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AhKd v QcQs | preflop",
+        "wilson_coverage": 0.9648148148148148,
+        "worst_spot_wilson_coverage": 0.88
+      },
+      {
+        "method": "control_variate",
+        "n": 16384,
+        "spots": 27,
+        "rate": 0.9988888888888888,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhKd v QcQs | preflop",
+        "wilson_coverage": 0.9685185185185184,
+        "worst_spot_wilson_coverage": 0.92
+      },
+      {
+        "method": "control_variate",
+        "n": 65536,
+        "spots": 27,
+        "rate": 0.9974074074074074,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AhKd v QcQs | preflop",
+        "wilson_coverage": 0.9692592592592592,
+        "worst_spot_wilson_coverage": 0.89
+      }
+    ],
+    "within_3_estimated_se": [
+      {
+        "method": "plain",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9498000000000001,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.13,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "plain",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9743999999999999,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.52,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 1.3207927135135493
+      },
+      {
+        "method": "plain",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9922,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.91,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 1.0170414965802175
+      },
+      {
+        "method": "plain",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9948,
+        "spots_below_99": 7,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.8813869000288359
+      },
+      {
+        "method": "plain",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9976,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "8c7c v AK, AQ:0.7 | 9c6d2c",
+        "worst_spot_median_se_over_sd": 0.9059916290575654
+      },
+      {
+        "method": "conditional",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9964000000000002,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "9s9h v AA-TT, A9s:0.5 | 9d5c2h",
+        "worst_spot_median_se_over_sd": 1.0143177924739082
+      },
+      {
+        "method": "conditional",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9966000000000002,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",
+        "worst_spot_median_se_over_sd": 0.8601942957974651
+      },
+      {
+        "method": "conditional",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9960000000000001,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "7h6h v AA, AKs, KK:0.6 | 5h4s2h",
+        "worst_spot_median_se_over_sd": 0.7737228645409642
+      },
+      {
+        "method": "conditional",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9972,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AdKd v 22-55, T9s:0.3 | Tc9s4h",
+        "worst_spot_median_se_over_sd": 0.8663602432141222
+      },
+      {
+        "method": "conditional",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9980000000000001,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhKh v QQ v JTs, T9s:0.5 | preflop",
+        "worst_spot_median_se_over_sd": 0.9276779357135037
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9452000000000002,
+        "spots_below_99": 7,
+        "worst_spot_rate": 0.09,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9745999999999999,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.55,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 1.3277125113595518
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9942,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.91,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 1.0999627137603065
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9962000000000001,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhQh v AA:0.5, QJ, QTs | Qs7d4c",
+        "worst_spot_median_se_over_sd": 0.9601253503264437
+      },
+      {
+        "method": "stratified_proportional",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9964000000000002,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "KsKh v AA:0.2, QQ, AQ | 8d5s2c",
+        "worst_spot_median_se_over_sd": 0.8985622952334561
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9400000000000002,
+        "spots_below_99": 13,
+        "worst_spot_rate": 0.09,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.9684,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.46,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "worst_spot_median_se_over_sd": 0.07557229750497788
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9836000000000001,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.72,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 0.8360358467532595
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.9922000000000001,
+        "spots_below_99": 6,
+        "worst_spot_rate": 0.88,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 1.0269476510276252
+      },
+      {
+        "method": "stratified_neyman",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.998,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsAh v KK-99, AKo | 7c4d2s",
+        "worst_spot_median_se_over_sd": 0.9634233609319905
+      },
+      {
+        "method": "importance",
+        "n": 256,
+        "spots": 44,
+        "rate": 0.9422727272727275,
+        "spots_below_99": 7,
+        "worst_spot_rate": 0.22,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "importance",
+        "n": 1024,
+        "spots": 44,
+        "rate": 0.9670454545454547,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.49,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.2424399092568248
+      },
+      {
+        "method": "importance",
+        "n": 4096,
+        "spots": 44,
+        "rate": 0.9911363636363638,
+        "spots_below_99": 4,
+        "worst_spot_rate": 0.89,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 1.183470240604
+      },
+      {
+        "method": "importance",
+        "n": 16384,
+        "spots": 44,
+        "rate": 0.9952272727272727,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.96,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 0.9315050979368329
+      },
+      {
+        "method": "importance",
+        "n": 65536,
+        "spots": 44,
+        "rate": 0.9977272727272727,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "worst_spot_median_se_over_sd": 1.0019251549895434
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 256,
+        "spots": 44,
+        "rate": 0.9370454545454546,
+        "spots_below_99": 6,
+        "worst_spot_rate": 0.09,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 1024,
+        "spots": 44,
+        "rate": 0.9627272727272729,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.37,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 4096,
+        "spots": 44,
+        "rate": 0.9927272727272727,
+        "spots_below_99": 7,
+        "worst_spot_rate": 0.93,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.9240269581726193
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 16384,
+        "spots": 44,
+        "rate": 0.9963636363636365,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.95,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 0.8056850683135409
+      },
+      {
+        "method": "importance_self_normalised",
+        "n": 65536,
+        "spots": 44,
+        "rate": 0.9988636363636364,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "7s7h v AA, KK:0.5 | 7d7c2s",
+        "worst_spot_median_se_over_sd": 1.0152964894012637
+      },
+      {
+        "method": "qmc",
+        "n": 256,
+        "spots": 50,
+        "rate": 0.9468000000000001,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.13,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "qmc",
+        "n": 1024,
+        "spots": 50,
+        "rate": 0.971,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.49,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 0.0
+      },
+      {
+        "method": "qmc",
+        "n": 4096,
+        "spots": 50,
+        "rate": 0.9924,
+        "spots_below_99": 8,
+        "worst_spot_rate": 0.93,
+        "worst_spot": "2c2d v AA | Ah7s9d",
+        "worst_spot_median_se_over_sd": 0.9442499062849258
+      },
+      {
+        "method": "qmc",
+        "n": 16384,
+        "spots": 50,
+        "rate": 0.995,
+        "spots_below_99": 5,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "8s8h v AK:0.3, JJ, TT | 8d8c3s",
+        "worst_spot_median_se_over_sd": 1.0261816821211733
+      },
+      {
+        "method": "qmc",
+        "n": 65536,
+        "spots": 50,
+        "rate": 0.9948000000000001,
+        "spots_below_99": 3,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "KsQs v AK, 77:0.5, A7s | As7s3h",
+        "worst_spot_median_se_over_sd": 0.9467580012853356
+      },
+      {
+        "method": "control_variate",
+        "n": 256,
+        "spots": 27,
+        "rate": 0.9966666666666667,
+        "spots_below_99": 2,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "KsQs v AK, 77:0.5, A7s | As7s3h",
+        "worst_spot_median_se_over_sd": 0.9711299412868852
+      },
+      {
+        "method": "control_variate",
+        "n": 1024,
+        "spots": 27,
+        "rate": 0.9985185185185185,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "AsKs v QhQd | JsTs2h",
+        "worst_spot_median_se_over_sd": 0.9543236437338325
+      },
+      {
+        "method": "control_variate",
+        "n": 4096,
+        "spots": 27,
+        "rate": 0.9970370370370369,
+        "spots_below_99": 0,
+        "worst_spot_rate": 0.99,
+        "worst_spot": "6d5d v AA-QQ | Ad7d2c",
+        "worst_spot_median_se_over_sd": 0.840309697510271
+      },
+      {
+        "method": "control_variate",
+        "n": 16384,
+        "spots": 27,
+        "rate": 0.9977777777777779,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AhKd v QcQs | preflop",
+        "worst_spot_median_se_over_sd": 0.9676451963458971
+      },
+      {
+        "method": "control_variate",
+        "n": 65536,
+        "spots": 27,
+        "rate": 0.9955555555555555,
+        "spots_below_99": 1,
+        "worst_spot_rate": 0.98,
+        "worst_spot": "AsKs v JJ, TT:0.5 | preflop",
+        "worst_spot_median_se_over_sd": 0.9369181706879559
+      }
+    ]
+  },
+  "files": [
+    "figures/E1.1_convergence.pdf",
+    "figures/E1.1_convergence.svg",
+    "results/E1.1_rmse_by_spot.csv",
+    "results/E1.1_rmse_pooled.csv",
+    "results/E1.1_slopes.csv",
+    "results/E1.1_within_3_estimated_se.csv",
+    "results/E1.1_within_3_true_se.csv"
+  ]
+}

@@ -1,0 +1,57 @@
+# Python environment and tool caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local data: the app database, downloads (make data), caches and generated runs
+*.db
+*.sqlite
+*.db-journal
+data/raw/
+data/cache/
+data/experiments/
+data/models/
+out/
+
+# Secrets and local settings
+.env
+.env.*
+**/.streamlit/secrets.toml
+
+# Compiled LaTeX (make report) and its by-products
+report/main.pdf
+docs/derivations.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+
+# Build-process notes, kept locally and not part of the published project
+PROGRESS.md
+reports/
+CLAUDE.md
+SPEC.md
+DECISIONS.md
+CHANGELOG.md
+.claude/
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

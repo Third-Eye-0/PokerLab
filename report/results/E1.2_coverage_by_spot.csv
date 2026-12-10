@@ -1,0 +1,1401 @@
+spot,type,event,exact,n,interval,coverage,exact_coverage,replicates,zero_width_fraction
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,10,wald,0.557,,1000,0.44
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,10,wilson,0.971,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,10,wald,0.556,0.5275488337,1000,0.44
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,10,wilson,0.97,0.9683007897,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,20,wald,0.784,,1000,0.214
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,20,wilson,0.953,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,20,wald,0.784,0.7783162137,1000,0.214
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,20,wilson,0.945,0.9462386134,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,50,wald,0.883,,1000,0.028
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,50,wilson,0.953,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,50,wald,0.887,0.8857878873,1000,0.028
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,50,wilson,0.953,0.949887011,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,100,wald,0.913,,1000,0.001
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,100,wilson,0.953,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,100,wald,0.929,0.9337154017,1000,0.001
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,100,wilson,0.953,0.9495111308,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,200,wald,0.942,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,200,wilson,0.948,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,200,wald,0.947,0.9482486725,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,200,wilson,0.947,0.9445514887,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,1000,wald,0.951,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,1000,wilson,0.954,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,1000,wald,0.948,0.9454508825,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,1000,wilson,0.956,0.955340472,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,10000,wald,0.953,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,equity,0.9282828283,10000,wilson,0.953,,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,10000,wald,0.953,0.9494968596,1000,0
+"AsAh v KK-99, AKo | 7c4d2s",made,win,0.9269360269,10000,wilson,0.953,0.9499990508,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,10,wald,0.011,,1000,0.989
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,10,wilson,0.989,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,10,wald,0.011,0.01005521966,1000,0.989
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,10,wilson,0.989,0.9899447801,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,20,wald,0.023,,1000,0.977
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,20,wilson,0.977,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,20,wald,0.023,0.02000932732,1000,0.977
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,20,wilson,0.977,0.9799906677,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,50,wald,0.039,,1000,0.961
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,50,wilson,0.961,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,50,wald,0.039,0.04927490946,1000,0.961
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,50,wilson,0.961,0.9507248595,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,100,wald,0.086,,1000,0.914
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,100,wilson,0.914,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,100,wald,0.086,0.09611846373,1000,0.914
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,100,wilson,0.914,0.9038777585,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,200,wald,0.16,,1000,0.84
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,200,wilson,0.986,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,200,wald,0.16,0.1830027342,1000,0.84
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,200,wilson,0.986,0.982211383,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,1000,wald,0.656,,1000,0.344
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,1000,wilson,0.912,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,1000,wald,0.656,0.6353843054,1000,0.344
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,1000,wilson,0.912,0.9179242452,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,10000,wald,0.913,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,equity,0.998989899,10000,wilson,0.96,,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,10000,wald,0.913,0.928831357,1000,0
+"7s7h v AA, KK:0.5 | 7d7c2s",made,win,0.998989899,10000,wilson,0.96,0.9611951544,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,10,wald,0.409,,1000,0.589
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,10,wilson,0.911,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,10,wald,0.409,0.4038280808,1000,0.589
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,10,wilson,0.911,0.9121274536,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,20,wald,0.645,,1000,0.348
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,20,wilson,0.92,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,20,wald,0.645,0.6431519976,1000,0.348
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,20,wilson,0.92,0.9224333782,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,50,wald,0.936,,1000,0.06
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,50,wilson,0.96,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,50,wald,0.936,0.9219450026,1000,0.06
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,50,wilson,0.96,0.9603900413,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,100,wald,0.881,,1000,0.005
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,100,wilson,0.974,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,100,wald,0.881,0.881819912,1000,0.005
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,100,wilson,0.974,0.9642575979,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,200,wald,0.935,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,200,wilson,0.947,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,200,wald,0.935,0.9352432027,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,200,wilson,0.947,0.9493668902,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,1000,wald,0.94,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,1000,wilson,0.954,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,1000,wald,0.94,0.9450013884,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,1000,wilson,0.954,0.9570687594,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,10000,wald,0.965,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,equity,0.9494210397,10000,wilson,0.963,,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,10000,wald,0.965,0.9497272868,1000,0
+"QsQh v AK, AQs:0.5, JTs | Qd8c3h",made,win,0.9494210397,10000,wilson,0.963,0.9502831082,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,10,wald,0.725,,1000,0.267
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,10,wilson,0.967,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,10,wald,0.725,0.7276730232,1000,0.267
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,10,wilson,0.967,0.9737456468,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,20,wald,0.897,,1000,0.079
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,20,wilson,0.969,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,20,wald,0.91,0.9203310636,1000,0.079
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,20,wilson,0.968,0.9706198422,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,50,wald,0.93,,1000,0.001
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,50,wilson,0.956,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,50,wald,0.948,0.9488161186,1000,0.001
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,50,wilson,0.953,0.9501848878,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,100,wald,0.949,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,100,wilson,0.953,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,100,wald,0.927,0.9268824283,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,100,wilson,0.954,0.9520071017,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,200,wald,0.946,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,200,wilson,0.96,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,200,wald,0.957,0.953140908,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,200,wilson,0.953,0.9478093419,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,1000,wald,0.959,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,1000,wilson,0.957,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,1000,wald,0.957,0.9490065526,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,1000,wilson,0.955,0.9513435211,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,10000,wald,0.941,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,equity,0.8803030303,10000,wilson,0.944,,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,10000,wald,0.944,0.949950897,1000,0
+"AsKd v KQ, KJs:0.5, QQ | Kh7s2c",made,win,0.8766666667,10000,wilson,0.945,0.9501879918,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,10,wald,0.61,,1000,0.389
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,10,wilson,0.95,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,10,wald,0.61,0.6032882511,1000,0.389
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,10,wilson,0.95,0.9481593774,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,20,wald,0.83,,1000,0.165
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,20,wilson,0.976,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,20,wald,0.83,0.8370970566,1000,0.165
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,20,wilson,0.976,0.9727493891,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,50,wald,0.948,,1000,0.007
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,50,wilson,0.96,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,50,wald,0.948,0.9393580805,1000,0.007
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,50,wilson,0.96,0.960358071,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,100,wald,0.933,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,100,wilson,0.951,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,100,wald,0.933,0.9410352112,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,100,wilson,0.951,0.9505644222,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,200,wald,0.937,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,200,wilson,0.959,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,200,wald,0.937,0.9350193725,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,200,wilson,0.959,0.9543420585,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,1000,wald,0.94,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,1000,wilson,0.949,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,1000,wald,0.94,0.9462047079,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,1000,wilson,0.949,0.9551851504,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,10000,wald,0.96,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,equity,0.9114754098,10000,wilson,0.958,,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,10000,wald,0.96,0.9489248181,1000,0
+"9s9h v AA-TT, A9s:0.5 | 9d5c2h",made,win,0.9114754098,10000,wilson,0.958,0.9492931375,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,10,wald,0.893,,1000,0.08
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,10,wilson,0.976,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,10,wald,0.896,0.9243088312,1000,0.08
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,10,wilson,0.976,0.9798847858,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,20,wald,0.892,,1000,0.006
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,20,wilson,0.939,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,20,wald,0.892,0.8960547807,1000,0.006
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,20,wilson,0.933,0.9343153365,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,50,wald,0.944,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,50,wilson,0.957,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,50,wald,0.945,0.9416557862,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,50,wilson,0.952,0.9514503262,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,100,wald,0.943,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,100,wilson,0.959,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,100,wald,0.946,0.9467214828,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,100,wilson,0.956,0.9508455363,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,200,wald,0.936,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,200,wilson,0.943,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,200,wald,0.938,0.9454079236,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,200,wilson,0.939,0.9499702667,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,1000,wald,0.942,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,1000,wilson,0.943,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,1000,wald,0.94,0.9462553774,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,1000,wilson,0.938,0.9468279901,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,10000,wald,0.961,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,equity,0.7542819499,10000,wilson,0.963,,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,10000,wald,0.964,0.9500439024,1000,0
+"AhQh v AA:0.5, QJ, QTs | Qs7d4c",made,win,0.7490118577,10000,wilson,0.963,0.9500498206,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,10,wald,0.943,,1000,0.04
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,10,wilson,0.984,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,10,wald,0.944,0.9254506856,1000,0.04
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,10,wilson,0.984,0.9784428517,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,20,wald,0.891,,1000,0.004
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,20,wilson,0.924,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,20,wald,0.891,0.9000397539,1000,0.004
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,20,wilson,0.923,0.9324840499,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,50,wald,0.956,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,50,wilson,0.963,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,50,wald,0.957,0.944131504,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,50,wilson,0.966,0.9494435578,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,100,wald,0.959,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,100,wilson,0.956,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,100,wald,0.958,0.9485150491,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,100,wilson,0.956,0.9482636798,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,200,wald,0.946,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,200,wilson,0.948,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,200,wald,0.945,0.9481973928,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,200,wilson,0.949,0.9483586361,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,1000,wald,0.956,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,1000,wilson,0.962,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,1000,wald,0.959,0.9496314337,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,1000,wilson,0.959,0.950098069,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,10000,wald,0.956,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,equity,0.745959596,10000,wilson,0.955,,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,10000,wald,0.954,0.9489302937,1000,0
+"JsTs v AA, KK, AJo:0.5 | JhTd4c",made,win,0.7454545455,10000,wilson,0.953,0.948988915,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,10,wald,0.826,,1000,0.152
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,10,wilson,0.978,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,10,wald,0.826,0.8325119394,1000,0.152
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,10,wilson,0.978,0.9818446912,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,20,wald,0.861,,1000,0.016
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,20,wilson,0.945,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,20,wald,0.861,0.8701636066,1000,0.016
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,20,wilson,0.945,0.9330155637,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,50,wald,0.944,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,50,wilson,0.939,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,50,wald,0.944,0.9405437534,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,50,wilson,0.939,0.9407474745,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,100,wald,0.927,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,100,wilson,0.953,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,100,wald,0.927,0.9247686515,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,100,wilson,0.953,0.9526249517,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,200,wald,0.934,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,200,wilson,0.945,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,200,wald,0.934,0.9443682519,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,200,wilson,0.945,0.9507025141,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,1000,wald,0.943,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,1000,wilson,0.942,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,1000,wald,0.943,0.9501760764,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,1000,wilson,0.942,0.9505514189,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,10000,wald,0.956,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,equity,0.8268286311,10000,wilson,0.957,,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,10000,wald,0.956,0.9509311904,1000,0
+"KsKh v AA:0.2, QQ, AQ | 8d5s2c",made,win,0.8268286311,10000,wilson,0.957,0.9494982339,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,10,wald,0.953,,1000,0.001
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,10,wilson,0.968,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,10,wald,0.899,0.8805251547,1000,0.001
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,10,wilson,0.962,0.9478693587,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,20,wald,0.924,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,20,wilson,0.943,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,20,wald,0.92,0.9279954162,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,20,wilson,0.944,0.9578253508,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,50,wald,0.934,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,50,wilson,0.95,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,50,wald,0.931,0.9357547322,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,50,wilson,0.952,0.9527133764,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,100,wald,0.952,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,100,wilson,0.956,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,100,wald,0.949,0.9435980868,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,100,wilson,0.949,0.9435980868,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,200,wald,0.943,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,200,wilson,0.946,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,200,wald,0.943,0.9531881299,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,200,wilson,0.943,0.9531881299,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,1000,wald,0.942,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,1000,wilson,0.946,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,1000,wald,0.948,0.9507180267,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,1000,wilson,0.948,0.9470045341,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,10000,wald,0.944,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,equity,0.5473869126,10000,wilson,0.946,,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,10000,wald,0.946,0.9494963276,1000,0
+"AcAd v 76s, 65s:0.5, 88 | 5h4s3d",made,win,0.5379007466,10000,wilson,0.946,0.9494963276,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,10,wald,0.008,,1000,0.992
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,10,wilson,0.992,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,10,wald,0.008,0.007191626824,1000,0.992
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,10,wilson,0.992,0.9928083731,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,20,wald,0.017,,1000,0.983
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,20,wilson,0.983,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,20,wald,0.017,0.01433153296,1000,0.983
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,20,wilson,0.983,0.9856684657,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,50,wald,0.032,,1000,0.968
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,50,wilson,0.968,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,50,wald,0.032,0.03544458478,1000,0.968
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,50,wilson,0.968,0.9645553545,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,100,wald,0.077,,1000,0.923
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,100,wilson,0.923,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,100,wald,0.077,0.06963196283,1000,0.923
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,100,wilson,0.923,0.9303670318,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,200,wald,0.153,,1000,0.847
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,200,wilson,0.847,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,200,wald,0.153,0.1344167452,1000,0.847
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,200,wilson,0.847,0.8655828139,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,1000,wald,0.522,,1000,0.478
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,1000,wilson,0.968,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,1000,wald,0.522,0.5139994409,1000,0.478
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,1000,wilson,0.968,0.9632488468,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,10000,wald,0.935,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,equity,0.9992784993,10000,wilson,0.969,,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,10000,wald,0.935,0.9214532046,1000,0
+"8s8h v AK:0.3, JJ, TT | 8d8c3s",made,win,0.9992784993,10000,wilson,0.969,0.9609112105,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,10,wald,0.899,,1000,0.003
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,10,wilson,0.976,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,10,wald,0.84,0.8369177348,1000,0.032
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,10,wilson,0.922,0.925140445,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,20,wald,0.933,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,20,wilson,0.97,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,20,wald,0.952,0.9466702959,1000,0.001
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,20,wilson,0.947,0.9463075609,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,50,wald,0.943,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,50,wilson,0.976,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,50,wald,0.932,0.9336987188,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,50,wilson,0.956,0.9571788641,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,100,wald,0.94,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,100,wilson,0.967,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,100,wald,0.947,0.9492712524,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,100,wilson,0.949,0.9511868782,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,200,wald,0.953,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,200,wilson,0.965,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,200,wald,0.947,0.9466813638,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,200,wilson,0.955,0.9559752338,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,1000,wald,0.955,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,1000,wilson,0.967,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,1000,wald,0.947,0.9469288622,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,1000,wilson,0.951,0.9513256075,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,10000,wald,0.943,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,equity,0.3675990676,10000,wilson,0.963,,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,10000,wald,0.949,0.9509508194,1000,0
+"As2s v AK, AQ, KK:0.4 | AdAc7h",made,win,0.2976689977,10000,wilson,0.949,0.9497069144,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,10,wald,0.566,,1000,0.434
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,10,wilson,0.96,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,10,wald,0.566,0.5844877951,1000,0.434
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,10,wilson,0.96,0.9542710923,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,20,wald,0.834,,1000,0.164
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,20,wilson,0.984,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,20,wald,0.834,0.8230567001,1000,0.164
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,20,wilson,0.984,0.9775177825,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,50,wald,0.931,,1000,0.009
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,50,wilson,0.961,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,50,wald,0.931,0.9232207186,1000,0.009
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,50,wilson,0.961,0.9651716128,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,100,wald,0.926,,1000,0.001
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,100,wilson,0.952,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,100,wald,0.926,0.9214443481,1000,0.001
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,100,wilson,0.952,0.9511161977,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,200,wald,0.936,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,200,wilson,0.945,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,200,wald,0.936,0.944062437,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,200,wilson,0.945,0.9455572639,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,1000,wald,0.938,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,1000,wilson,0.941,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,1000,wald,0.938,0.9502155866,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,1000,wilson,0.941,0.9473788604,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,10000,wald,0.958,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,equity,0.08424242424,10000,wilson,0.958,,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,10000,wald,0.958,0.9499779357,1000,0
+"TsTh v JJ, 99:0.5 | 9c5d2h",made,win,0.08424242424,10000,wilson,0.958,0.9502494301,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,10,wald,0.591,,1000,0.408
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,10,wilson,0.964,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,10,wald,0.591,0.5916815784,1000,0.408
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,10,wilson,0.964,0.9520120759,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,20,wald,0.818,,1000,0.175
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,20,wilson,0.97,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,20,wald,0.818,0.8285461748,1000,0.175
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,20,wilson,0.97,0.9757896368,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,50,wald,0.937,,1000,0.014
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,50,wilson,0.976,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,50,wald,0.937,0.9268416237,1000,0.014
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,50,wilson,0.976,0.963600893,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,100,wald,0.928,,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,100,wilson,0.945,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,100,wald,0.928,0.9265397146,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,100,wilson,0.945,0.9525825634,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,200,wald,0.959,,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,200,wilson,0.952,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,200,wald,0.959,0.9483064569,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,200,wilson,0.952,0.9428847651,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,1000,wald,0.94,,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,1000,wilson,0.953,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,1000,wald,0.94,0.9415918342,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,1000,wilson,0.953,0.9520940816,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,10000,wald,0.953,,1000,0
+KdQd v AsAh | KhKs3c,made,equity,0.9141414141,10000,wilson,0.956,,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,10000,wald,0.953,0.949940127,1000,0
+KdQd v AsAh | KhKs3c,made,win,0.9141414141,10000,wilson,0.956,0.9504035231,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,10,wald,0.941,,1000,0.003
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,10,wilson,0.941,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,10,wald,0.941,0.9495621627,1000,0.003
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,10,wilson,0.941,0.9495621627,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,20,wald,0.946,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,20,wilson,0.946,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,20,wald,0.946,0.959476913,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,20,wilson,0.946,0.959476913,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,50,wald,0.939,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,50,wilson,0.939,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,50,wald,0.939,0.9371189284,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,50,wilson,0.939,0.9371189284,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,100,wald,0.939,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,100,wilson,0.939,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,100,wald,0.939,0.944949043,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,100,wilson,0.939,0.944949043,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,200,wald,0.941,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,200,wilson,0.941,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,200,wald,0.941,0.9458202952,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,200,wilson,0.941,0.9458202952,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,1000,wald,0.964,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,1000,wilson,0.964,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,1000,wald,0.964,0.9518043441,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,1000,wilson,0.964,0.9518043441,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,10000,wald,0.938,,1000,0
+AsKs v QhQd | JsTs2h,draw,equity,0.5606060606,10000,wilson,0.938,,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,10000,wald,0.938,0.9505316347,1000,0
+AsKs v QhQd | JsTs2h,draw,win,0.5606060606,10000,wilson,0.938,0.9505316347,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,10,wald,0.893,,1000,0.005
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,10,wilson,0.957,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,10,wald,0.893,0.8839670835,1000,0.005
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,10,wilson,0.957,0.9463756798,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,20,wald,0.93,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,20,wilson,0.93,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,20,wald,0.93,0.9292514779,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,20,wilson,0.93,0.9292514779,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,50,wald,0.954,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,50,wilson,0.954,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,50,wald,0.954,0.953804233,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,50,wilson,0.954,0.953804233,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,100,wald,0.941,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,100,wilson,0.941,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,100,wald,0.941,0.9435642328,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,100,wilson,0.941,0.9435642328,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,200,wald,0.956,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,200,wilson,0.956,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,200,wald,0.956,0.9444490671,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,200,wilson,0.956,0.9444490671,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,1000,wald,0.956,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,1000,wilson,0.956,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,1000,wald,0.956,0.9505318965,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,1000,wilson,0.956,0.9505318965,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,10000,wald,0.935,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,equity,0.4692279942,10000,wilson,0.935,,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,10000,wald,0.935,0.9504411461,1000,0
+"AsKs v QQ+, JTs:0.5, 87s | Qs7s2d",draw,win,0.4692279942,10000,wilson,0.935,0.9504411461,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,10,wald,0.94,,1000,0.002
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,10,wilson,0.94,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,10,wald,0.94,0.9477567618,1000,0.002
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,10,wilson,0.94,0.9477567618,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,20,wald,0.923,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,20,wilson,0.923,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,20,wald,0.923,0.932685876,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,20,wilson,0.923,0.932685876,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,50,wald,0.96,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,50,wilson,0.942,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,50,wald,0.96,0.9549660036,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,50,wilson,0.942,0.9382517022,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,100,wald,0.962,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,100,wilson,0.948,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,100,wald,0.962,0.9574124095,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,100,wilson,0.948,0.9458361672,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,200,wald,0.936,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,200,wilson,0.941,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,200,wald,0.936,0.9463487162,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,200,wilson,0.941,0.955241226,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,1000,wald,0.94,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,1000,wilson,0.935,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,1000,wald,0.94,0.9489883725,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,1000,wilson,0.935,0.949152278,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,10000,wald,0.953,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,equity,0.5776936027,10000,wilson,0.951,,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,10000,wald,0.953,0.9504506717,1000,0
+"JhTh v AA, KK, AQo:0.5 | 9h8c2h",draw,win,0.5776936027,10000,wilson,0.951,0.9492723239,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,10,wald,0.945,,1000,0.009
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,10,wilson,0.985,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,10,wald,0.945,0.9416425194,1000,0.009
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,10,wilson,0.985,0.981573016,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,20,wald,0.926,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,20,wilson,0.969,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,20,wald,0.926,0.92836094,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,20,wilson,0.969,0.9629120164,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,50,wald,0.957,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,50,wilson,0.944,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,50,wald,0.957,0.9562066298,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,50,wilson,0.944,0.9404934761,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,100,wald,0.951,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,100,wilson,0.951,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,100,wald,0.951,0.9479956259,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,100,wilson,0.951,0.9479956259,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,200,wald,0.946,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,200,wilson,0.954,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,200,wald,0.946,0.9472271945,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,200,wilson,0.954,0.9487999133,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,1000,wald,0.954,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,1000,wilson,0.954,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,1000,wald,0.954,0.9509868068,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,1000,wilson,0.954,0.9509868068,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,10000,wald,0.942,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,equity,0.4007575758,10000,wilson,0.942,,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,10000,wald,0.942,0.9498898157,1000,0
+"9s8s v AK:0.5, KK, QQ | 7d6c2h",draw,win,0.4007575758,10000,wilson,0.942,0.9498898157,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,10,wald,0.942,,1000,0.006
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,10,wilson,0.942,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,10,wald,0.942,0.9463854058,1000,0.006
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,10,wilson,0.942,0.9463854058,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,20,wald,0.933,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,20,wilson,0.956,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,20,wald,0.933,0.9324810222,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,20,wilson,0.956,0.9591020302,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,50,wald,0.94,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,50,wilson,0.957,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,50,wald,0.94,0.9385965461,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,50,wilson,0.957,0.9556494565,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,100,wald,0.95,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,100,wilson,0.96,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,100,wald,0.95,0.9458986486,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,100,wilson,0.96,0.9580478751,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,200,wald,0.954,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,200,wilson,0.947,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,200,wald,0.954,0.9555086483,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,200,wilson,0.947,0.9474267018,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,1000,wald,0.948,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,1000,wilson,0.948,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,1000,wald,0.948,0.9496922157,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,1000,wilson,0.948,0.9496922157,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,10000,wald,0.954,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,equity,0.4158767159,10000,wilson,0.954,,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,10000,wald,0.954,0.9497631562,1000,0
+"Ah5h v KK-TT, AKo:0.4 | Kh9h3s",draw,win,0.4158767159,10000,wilson,0.954,0.9497631562,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,10,wald,0.898,,1000,0.007
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,10,wilson,0.94,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,10,wald,0.898,0.8995358838,1000,0.007
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,10,wilson,0.94,0.9439548471,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,20,wald,0.917,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,20,wilson,0.953,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,20,wald,0.917,0.9237145327,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,20,wilson,0.953,0.9635048619,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,50,wald,0.936,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,50,wilson,0.958,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,50,wald,0.936,0.9399938983,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,50,wilson,0.958,0.9584138051,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,100,wald,0.956,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,100,wilson,0.955,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,100,wald,0.956,0.9460976415,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,100,wilson,0.955,0.9486355118,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,200,wald,0.944,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,200,wilson,0.947,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,200,wald,0.944,0.9490397473,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,200,wilson,0.947,0.9492274901,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,1000,wald,0.95,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,1000,wilson,0.955,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,1000,wald,0.95,0.9480083242,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,1000,wilson,0.955,0.951829675,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,10000,wald,0.966,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,equity,0.3921596922,10000,wilson,0.966,,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,10000,wald,0.966,0.9495385496,1000,0
+"QcJc v AA, A9s, 99:0.5 | Tc9d2s",draw,win,0.3921596922,10000,wilson,0.966,0.9507387882,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,10,wald,0.882,,1000,0.013
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,10,wilson,0.953,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,10,wald,0.882,0.8868815052,1000,0.013
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,10,wilson,0.953,0.9609142714,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,20,wald,0.927,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,20,wilson,0.96,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,20,wald,0.927,0.9352770503,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,20,wilson,0.96,0.9686380547,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,50,wald,0.936,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,50,wilson,0.951,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,50,wald,0.936,0.9443596649,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,50,wilson,0.951,0.9636070544,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,100,wald,0.936,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,100,wilson,0.954,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,100,wald,0.936,0.93935551,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,100,wilson,0.954,0.9544512681,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,200,wald,0.94,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,200,wilson,0.948,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,200,wald,0.94,0.9447905553,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,200,wilson,0.948,0.9466337781,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,1000,wald,0.939,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,1000,wilson,0.938,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,1000,wald,0.939,0.9494856853,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,1000,wilson,0.938,0.9498676846,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,10000,wald,0.95,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,equity,0.3480808081,10000,wilson,0.952,,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,10000,wald,0.95,0.9490822101,1000,0
+6d5d v AA-QQ | Ad7d2c,draw,win,0.3480808081,10000,wilson,0.952,0.9503354494,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,10,wald,0.89,,1000,0.013
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,10,wilson,0.961,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,10,wald,0.89,0.8889865783,1000,0.013
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,10,wilson,0.961,0.9601318399,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,20,wald,0.938,,1000,0.001
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,20,wilson,0.966,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,20,wald,0.938,0.9366570641,1000,0.001
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,20,wilson,0.966,0.9679608859,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,50,wald,0.957,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,50,wilson,0.968,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,50,wald,0.957,0.9455924865,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,50,wilson,0.968,0.9629491917,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,100,wald,0.927,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,100,wilson,0.946,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,100,wald,0.927,0.9407073886,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,100,wilson,0.946,0.9537902515,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,200,wald,0.951,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,200,wilson,0.944,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,200,wald,0.951,0.9538485711,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,200,wilson,0.944,0.946077842,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,1000,wald,0.951,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,1000,wilson,0.951,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,1000,wald,0.951,0.9492904869,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,1000,wilson,0.951,0.9492904869,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,10000,wald,0.951,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,equity,0.3517022073,10000,wilson,0.951,,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,10000,wald,0.951,0.9497451699,1000,0
+"KsQs v AK, 77:0.5, A7s | As7s3h",draw,win,0.3517022073,10000,wilson,0.951,0.9497891732,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,10,wald,0.911,,1000,0.074
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,10,wilson,0.935,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,10,wald,0.911,0.9163953215,1000,0.074
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,10,wilson,0.935,0.9389485346,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,20,wald,0.955,,1000,0.008
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,20,wilson,0.964,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,20,wald,0.955,0.9571446243,1000,0.008
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,20,wilson,0.964,0.967629972,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,50,wald,0.941,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,50,wilson,0.953,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,50,wald,0.941,0.9508736922,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,50,wilson,0.953,0.955837247,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,100,wald,0.935,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,100,wilson,0.943,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,100,wald,0.935,0.9345511573,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,100,wilson,0.943,0.9421860545,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,200,wald,0.924,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,200,wilson,0.934,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,200,wald,0.924,0.9415834391,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,200,wilson,0.934,0.9456519847,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,1000,wald,0.949,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,1000,wilson,0.953,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,1000,wald,0.949,0.9469391971,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,1000,wilson,0.953,0.9521894617,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,10000,wald,0.958,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,equity,0.2342312009,10000,wilson,0.957,,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,10000,wald,0.958,0.9499093896,1000,0
+"AdKd v 22-55, T9s:0.3 | Tc9s4h",draw,win,0.2342312009,10000,wilson,0.957,0.949987798,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,10,wald,0.959,,1000,0.004
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,10,wilson,0.959,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,10,wald,0.959,0.9496049404,1000,0.004
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,10,wilson,0.959,0.9496049404,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,20,wald,0.956,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,20,wilson,0.956,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,20,wald,0.956,0.9597097525,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,20,wilson,0.956,0.9597097525,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,50,wald,0.947,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,50,wilson,0.933,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,50,wald,0.947,0.9536359659,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,50,wilson,0.933,0.9368045761,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,100,wald,0.961,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,100,wilson,0.951,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,100,wald,0.961,0.9561898515,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,100,wilson,0.951,0.9445478306,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,200,wald,0.946,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,200,wilson,0.946,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,200,wald,0.946,0.9540434922,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,200,wilson,0.946,0.9540434922,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,1000,wald,0.963,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,1000,wilson,0.959,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,1000,wald,0.963,0.9515986752,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,1000,wilson,0.959,0.947917161,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,10000,wald,0.943,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,equity,0.5578877005,10000,wilson,0.943,,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,10000,wald,0.943,0.9491957583,1000,0
+"7h6h v AA, AKs, KK:0.6 | 5h4s2h",draw,win,0.5578877005,10000,wilson,0.943,0.9503819535,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,10,wald,0.877,,1000,0.018
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,10,wilson,0.96,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,10,wald,0.877,0.8832037406,1000,0.018
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,10,wilson,0.96,0.9619222114,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,20,wald,0.929,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,20,wilson,0.969,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,20,wald,0.929,0.9325296873,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,20,wilson,0.969,0.9693152039,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,50,wald,0.939,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,50,wilson,0.941,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,50,wald,0.939,0.9410500031,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,50,wilson,0.941,0.9483961832,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,100,wald,0.944,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,100,wilson,0.946,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,100,wald,0.944,0.952990615,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,100,wilson,0.946,0.9549745012,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,200,wald,0.941,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,200,wilson,0.948,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,200,wald,0.941,0.9451003275,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,200,wilson,0.948,0.9476206956,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,1000,wald,0.941,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,1000,wilson,0.939,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,1000,wald,0.941,0.9506187071,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,1000,wilson,0.939,0.9467828352,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,10000,wald,0.955,,1000,0
+Th9h v AsAd | 8c7d2s,draw,equity,0.3424242424,10000,wilson,0.955,,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,10000,wald,0.955,0.9499937851,1000,0
+Th9h v AsAd | 8c7d2s,draw,win,0.3424242424,10000,wilson,0.955,0.9499937851,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,10,wald,0.88,,1000,0.011
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,10,wilson,0.968,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,10,wald,0.881,0.874849703,1000,0.013
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,10,wilson,0.968,0.9631239224,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,20,wald,0.929,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,20,wilson,0.952,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,20,wald,0.927,0.9252471852,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,20,wilson,0.952,0.945472171,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,50,wald,0.943,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,50,wilson,0.944,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,50,wald,0.943,0.9490802681,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,50,wilson,0.943,0.9490802681,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,100,wald,0.955,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,100,wilson,0.957,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,100,wald,0.951,0.9442925114,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,100,wilson,0.962,0.9568516872,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,200,wald,0.943,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,200,wilson,0.941,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,200,wald,0.941,0.949433268,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,200,wilson,0.941,0.949433268,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,1000,wald,0.946,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,1000,wilson,0.951,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,1000,wald,0.947,0.948278422,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,1000,wilson,0.947,0.9486276055,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,10000,wald,0.942,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,equity,0.332983683,10000,wilson,0.943,,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,10000,wald,0.943,0.9505383415,1000,0
+"5s4s v KK, AK:0.5, QJs | Kd3h2c",draw,win,0.3316239316,10000,wilson,0.942,0.9505601465,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,10,wald,0.013,,1000,0.987
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,10,wilson,0.987,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,10,wald,0.013,0.01005521966,1000,0.987
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,10,wilson,0.987,0.9899447801,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,20,wald,0.024,,1000,0.976
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,20,wilson,0.976,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,20,wald,0.024,0.02000932732,1000,0.976
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,20,wilson,0.976,0.9799906677,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,50,wald,0.059,,1000,0.941
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,50,wilson,0.941,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,50,wald,0.059,0.04927490946,1000,0.941
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,50,wilson,0.941,0.9507248595,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,100,wald,0.089,,1000,0.911
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,100,wilson,0.911,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,100,wald,0.089,0.09611846373,1000,0.911
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,100,wilson,0.911,0.9038777585,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,200,wald,0.173,,1000,0.827
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,200,wilson,0.983,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,200,wald,0.173,0.1830027342,1000,0.827
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,200,wilson,0.983,0.982211383,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,1000,wald,0.637,,1000,0.361
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,1000,wilson,0.928,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,1000,wald,0.637,0.6353843054,1000,0.361
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,1000,wilson,0.928,0.9179242452,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,10000,wald,0.933,,1000,0
+2c2d v AA | Ah7s9d,draw,equity,0.00101010101,10000,wilson,0.964,,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,10000,wald,0.933,0.928831357,1000,0
+2c2d v AA | Ah7s9d,draw,win,0.00101010101,10000,wilson,0.964,0.9611951544,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,10,wald,0.957,,1000,0.004
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,10,wilson,0.959,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,10,wald,0.958,0.9484668911,1000,0.004
+AhKd v QcQs | preflop,coinflip,win,0.426642115,10,wilson,0.958,0.9484668911,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,20,wald,0.929,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,20,wilson,0.931,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,20,wald,0.929,0.9323061503,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,20,wilson,0.929,0.9323061503,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,50,wald,0.94,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,50,wilson,0.955,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,50,wald,0.958,0.9556342187,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,50,wilson,0.958,0.9556342187,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,100,wald,0.946,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,100,wilson,0.948,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,100,wald,0.946,0.9453094574,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,100,wilson,0.959,0.9572218706,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,200,wald,0.947,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,200,wilson,0.95,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,200,wald,0.952,0.9549041836,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,200,wilson,0.952,0.9549041836,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,1000,wald,0.958,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,1000,wilson,0.958,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,1000,wald,0.957,0.9488375542,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,1000,wilson,0.96,0.9525720821,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,10000,wald,0.961,,1000,0
+AhKd v QcQs | preflop,coinflip,equity,0.4283515077,10000,wilson,0.962,,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,10000,wald,0.96,0.9501525269,1000,0
+AhKd v QcQs | preflop,coinflip,win,0.426642115,10000,wilson,0.96,0.9501525269,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,10,wald,0.879,,1000,0.003
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,10,wilson,0.941,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,10,wald,0.879,0.8853079697,1000,0.003
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,10,wilson,0.942,0.9455350874,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,20,wald,0.936,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,20,wilson,0.943,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,20,wald,0.938,0.9294475106,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,20,wilson,0.938,0.9294475106,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,50,wald,0.942,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,50,wilson,0.942,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,50,wald,0.947,0.9535642783,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,50,wilson,0.947,0.9535642783,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,100,wald,0.933,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,100,wilson,0.934,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,100,wald,0.945,0.9551216871,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,100,wilson,0.945,0.9551216871,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,200,wald,0.95,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,200,wilson,0.95,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,200,wald,0.957,0.9528945903,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,200,wilson,0.957,0.9528945903,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,1000,wald,0.944,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,1000,wilson,0.944,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,1000,wald,0.946,0.9504762739,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,1000,wilson,0.946,0.9504762739,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,10000,wald,0.957,,1000,0
+2s2h v AdKc | preflop,coinflip,equity,0.5304034798,10000,wilson,0.957,,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,10000,wald,0.954,0.9491806352,1000,0
+2s2h v AdKc | preflop,coinflip,win,0.5274992057,10000,wilson,0.954,0.9491806352,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,10,wald,0.957,,1000,0.001
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,10,wilson,0.959,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,10,wald,0.959,0.9487062857,1000,0.001
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,10,wilson,0.959,0.9487062857,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,20,wald,0.917,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,20,wilson,0.945,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,20,wald,0.917,0.926249643,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,20,wilson,0.946,0.9589750797,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,50,wald,0.939,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,50,wilson,0.956,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,50,wald,0.937,0.9358401591,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,50,wilson,0.955,0.9531733797,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,100,wald,0.937,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,100,wilson,0.945,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,100,wald,0.937,0.943514275,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,100,wilson,0.955,0.9557301675,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,200,wald,0.953,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,200,wilson,0.953,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,200,wald,0.957,0.9533369229,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,200,wilson,0.957,0.9533369229,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,1000,wald,0.95,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,1000,wilson,0.951,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,1000,wald,0.952,0.9509853169,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,1000,wilson,0.952,0.9509853169,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,10000,wald,0.946,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,equity,0.5452905486,10000,wilson,0.946,,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,10000,wald,0.948,0.9497032835,1000,0
+"8h8s v AK, AQ:0.5 | preflop",coinflip,win,0.5433955263,10000,wilson,0.948,0.9497032835,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,10,wald,0.945,,1000,0.003
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,10,wilson,0.945,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,10,wald,0.945,0.9485950823,1000,0.003
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,10,wilson,0.945,0.9485950823,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,20,wald,0.925,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,20,wilson,0.955,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,20,wald,0.92,0.9265629926,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,20,wilson,0.955,0.9588291826,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,50,wald,0.928,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,50,wilson,0.928,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,50,wald,0.925,0.9359318743,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,50,wilson,0.943,0.9528644523,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,100,wald,0.941,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,100,wilson,0.945,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,100,wald,0.942,0.9437215169,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,100,wilson,0.958,0.9555394697,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,200,wald,0.955,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,200,wilson,0.956,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,200,wald,0.959,0.953365221,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,200,wilson,0.959,0.953365221,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,1000,wald,0.945,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,1000,wilson,0.945,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,1000,wald,0.948,0.9509577297,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,1000,wilson,0.948,0.9509577297,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,10000,wald,0.95,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,equity,0.459531378,10000,wilson,0.951,,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,10000,wald,0.948,0.9496593054,1000,0
+"AsKs v JJ, TT:0.5 | preflop",coinflip,win,0.4574514806,10000,wilson,0.951,0.9508378822,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,10,wald,0.951,,1000,0.003
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,10,wilson,0.955,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,10,wald,0.955,0.9496043885,1000,0.003
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,10,wilson,0.955,0.9496043885,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,20,wald,0.959,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,20,wilson,0.959,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,20,wald,0.959,0.9597008934,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,20,wilson,0.959,0.9597008934,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,50,wald,0.938,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,50,wilson,0.94,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,50,wald,0.949,0.9535971352,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,50,wilson,0.936,0.9368296246,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,100,wald,0.949,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,100,wilson,0.955,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,100,wald,0.963,0.9561644925,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,100,wilson,0.95,0.9445851677,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,200,wald,0.94,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,200,wilson,0.942,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,200,wald,0.946,0.9540417988,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,200,wilson,0.946,0.9540417988,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,1000,wald,0.956,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,1000,wilson,0.957,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,1000,wald,0.956,0.9479323577,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,1000,wilson,0.956,0.9479323577,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,10000,wald,0.948,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,equity,0.5600037781,10000,wilson,0.948,,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,10000,wald,0.951,0.9503878987,1000,0
+"TsTh v AK, KQs:0.3 | preflop",coinflip,win,0.5580236635,10000,wilson,0.951,0.9503878987,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,10,wald,0.891,,1000,0.003
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,10,wilson,0.949,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,10,wald,0.887,0.8858916174,1000,0.004
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,10,wilson,0.949,0.9451019588,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,20,wald,0.932,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,20,wilson,0.934,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,20,wald,0.932,0.9294568481,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,20,wilson,0.932,0.9294568481,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,50,wald,0.94,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,50,wilson,0.954,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,50,wald,0.936,0.934517892,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,50,wilson,0.955,0.9532873663,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,100,wald,0.926,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,100,wilson,0.935,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,100,wald,0.937,0.9553047587,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,100,wilson,0.937,0.9553047587,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,200,wald,0.94,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,200,wilson,0.946,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,200,wald,0.936,0.9442843283,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,200,wilson,0.946,0.9526310286,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,1000,wald,0.955,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,1000,wilson,0.956,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,1000,wald,0.952,0.9503502773,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,1000,wilson,0.952,0.9503502773,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,10000,wald,0.949,,1000,0
+AhQh v 99-77 | preflop,coinflip,equity,0.4760499596,10000,wilson,0.949,,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,10000,wald,0.946,0.9503178341,1000,0
+AhQh v 99-77 | preflop,coinflip,win,0.4740539647,10000,wilson,0.946,0.9503178341,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,10,wald,0.887,,1000,0.004
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,10,wilson,0.945,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,10,wald,0.882,0.887500526,1000,0.004
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,10,wilson,0.945,0.9436019933,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,20,wald,0.941,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,20,wilson,0.966,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,20,wald,0.941,0.9291375508,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,20,wilson,0.941,0.9291375508,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,50,wald,0.939,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,50,wilson,0.947,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,50,wald,0.935,0.9353087611,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,50,wilson,0.935,0.9353087611,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,100,wald,0.957,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,100,wilson,0.96,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,100,wald,0.955,0.9432822334,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,100,wilson,0.955,0.9432822334,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,200,wald,0.951,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,200,wilson,0.954,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,200,wald,0.947,0.9441438878,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,200,wilson,0.953,0.9525671936,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,1000,wald,0.947,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,1000,wilson,0.948,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,1000,wald,0.944,0.9465324534,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,1000,wilson,0.949,0.9502505402,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,10000,wald,0.961,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,equity,0.4815561603,10000,wilson,0.961,,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,10000,wald,0.963,0.950209193,1000,0
+"KcQc v 55, 66:0.5, AJo:0.2 | preflop",coinflip,win,0.4789198924,10000,wilson,0.963,0.950209193,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,10,wald,0.946,,1000,0.002
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,10,wilson,0.949,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,10,wald,0.946,0.949532088,1000,0.002
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,10,wilson,0.946,0.949532088,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,20,wald,0.957,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,20,wilson,0.957,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,20,wald,0.921,0.9212788771,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,20,wilson,0.958,0.9598382022,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,50,wald,0.946,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,50,wilson,0.95,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,50,wald,0.95,0.954459746,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,50,wilson,0.95,0.954459746,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,100,wald,0.931,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,100,wilson,0.944,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,100,wald,0.932,0.9439878682,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,100,wilson,0.949,0.9561603961,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,200,wald,0.943,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,200,wilson,0.943,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,200,wald,0.947,0.9537626644,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,200,wilson,0.947,0.9537626644,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,1000,wald,0.949,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,1000,wilson,0.95,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,1000,wald,0.952,0.9514362552,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,1000,wilson,0.952,0.9514362552,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,10000,wald,0.961,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,equity,0.5555347815,10000,wilson,0.961,,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,10000,wald,0.957,0.9489689824,1000,0
+"JsJh v AKs, AKo:0.5, AQs:0.3 | preflop",coinflip,win,0.5534730649,10000,wilson,0.957,0.9501517399,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,10,wald,0.899,,1000,0.005
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,10,wilson,0.953,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,10,wald,0.899,0.8887934655,1000,0.005
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,10,wilson,0.948,0.9418562321,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,20,wald,0.932,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,20,wilson,0.957,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,20,wald,0.932,0.9282728166,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,20,wilson,0.957,0.9565260611,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,50,wald,0.941,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,50,wilson,0.941,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,50,wald,0.938,0.9348191806,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,50,wilson,0.957,0.9526782143,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,100,wald,0.947,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,100,wilson,0.949,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,100,wald,0.959,0.9551055816,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,100,wilson,0.959,0.9551055816,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,200,wald,0.95,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,200,wilson,0.953,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,200,wald,0.946,0.9440388925,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,200,wilson,0.954,0.9525019252,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,1000,wald,0.943,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,1000,wilson,0.944,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,1000,wald,0.944,0.9501883365,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,1000,wilson,0.944,0.9501883365,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,10000,wald,0.956,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,equity,0.5186203428,10000,wilson,0.957,,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,10000,wald,0.956,0.9501284253,1000,0
+"AdJd v QQ:0.2, KTs, 44 | preflop",coinflip,win,0.5161395532,10000,wilson,0.956,0.9501284253,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,10,wald,0.895,,1000,0.014
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,10,wilson,0.939,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,10,wald,0.895,0.8995590773,1000,0.014
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,10,wilson,0.939,0.9445976033,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,20,wald,0.935,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,20,wilson,0.969,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,20,wald,0.935,0.922977006,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,20,wilson,0.969,0.9634982635,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,50,wald,0.939,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,50,wilson,0.954,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,50,wald,0.939,0.9396369817,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,50,wilson,0.954,0.958641712,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,100,wald,0.934,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,100,wilson,0.943,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,100,wald,0.934,0.9346449015,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,100,wilson,0.943,0.948966391,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,200,wald,0.95,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,200,wilson,0.949,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,200,wald,0.95,0.9484428238,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,200,wilson,0.949,0.9497289974,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,1000,wald,0.953,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,1000,wilson,0.958,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,1000,wald,0.953,0.9480803417,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,1000,wilson,0.958,0.951960664,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,10000,wald,0.943,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,equity,0.3910279263,10000,wilson,0.941,,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,10000,wald,0.943,0.949640825,1000,0
+"AsTs v 99, KQ:0.6 | Ks9d4s",coinflip,win,0.3910279263,10000,wilson,0.941,0.9496592411,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,10,wald,0.917,,1000,0.012
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,10,wilson,0.966,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,10,wald,0.917,0.897142257,1000,0.012
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,10,wilson,0.966,0.9538718983,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,20,wald,0.944,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,20,wilson,0.944,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,20,wald,0.944,0.9390457852,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,20,wilson,0.944,0.9390457852,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,50,wald,0.946,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,50,wilson,0.97,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,50,wald,0.946,0.9425020241,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,50,wilson,0.97,0.9605801154,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,100,wald,0.937,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,100,wilson,0.951,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,100,wald,0.937,0.9375401788,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,100,wilson,0.951,0.9511130423,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,200,wald,0.939,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,200,wilson,0.941,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,200,wald,0.939,0.9511428164,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,200,wilson,0.941,0.951750534,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,1000,wald,0.947,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,1000,wilson,0.947,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,1000,wald,0.947,0.9501288006,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,1000,wilson,0.947,0.9504084724,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,10000,wald,0.95,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,equity,0.6283225514,10000,wilson,0.95,,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,10000,wald,0.95,0.9494802094,1000,0
+"QhJh v AA:0.3, AK | Th9c2h",coinflip,win,0.6283225514,10000,wilson,0.95,0.9494802094,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,10,wald,0.886,,1000,0.014
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,10,wilson,0.958,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,10,wald,0.886,0.8865491585,1000,0.014
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,10,wilson,0.958,0.9610223352,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,20,wald,0.94,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,20,wilson,0.975,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,20,wald,0.94,0.9350447541,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,20,wilson,0.975,0.9687231542,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,50,wald,0.947,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,50,wilson,0.949,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,50,wald,0.947,0.9441154673,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,50,wilson,0.949,0.9459893924,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,100,wald,0.951,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,100,wilson,0.967,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,100,wald,0.951,0.939026789,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,100,wilson,0.967,0.9544431702,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,200,wald,0.961,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,200,wilson,0.954,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,200,wald,0.961,0.9548717231,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,200,wilson,0.954,0.9467779882,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,1000,wald,0.948,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,1000,wilson,0.948,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,1000,wald,0.948,0.9498699456,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,1000,wilson,0.948,0.9498699456,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,10000,wald,0.946,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,equity,0.6524621212,10000,wilson,0.943,,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,10000,wald,0.946,0.950402861,1000,0
+"8c7c v AK, AQ:0.7 | 9c6d2c",coinflip,win,0.6524621212,10000,wilson,0.943,0.9491878561,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,10,wald,0.833,,1000,0.018
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,10,wilson,0.971,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,10,wald,0.831,0.8556555341,1000,0.018
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,10,wilson,0.933,0.9192469087,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,20,wald,0.89,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,20,wilson,0.946,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,20,wald,0.885,0.8895345315,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,20,wilson,0.944,0.949144528,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,50,wald,0.93,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,50,wilson,0.961,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,50,wald,0.928,0.9248407625,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,50,wilson,0.956,0.9531201563,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,100,wald,0.944,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,100,wilson,0.953,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,100,wald,0.946,0.9483620108,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,100,wilson,0.946,0.9483620108,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,200,wald,0.943,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,200,wilson,0.953,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,200,wald,0.941,0.9432282219,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,200,wilson,0.954,0.9530277351,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,1000,wald,0.947,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,1000,wilson,0.945,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,1000,wald,0.946,0.9481050566,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,1000,wilson,0.95,0.9522088138,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,10000,wald,0.943,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,equity,0.3134426989,10000,wilson,0.944,,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,10000,wald,0.941,0.9503661143,1000,0
+9h9d v AsKs v QJo | preflop,multiway,win,0.3124652563,10000,wilson,0.941,0.9503973204,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,10,wald,0.884,,1000,0.013
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,10,wilson,0.965,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,10,wald,0.884,0.8835566527,1000,0.013
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,10,wilson,0.965,0.961841617,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,20,wald,0.933,,1000,0.001
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,20,wilson,0.945,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,20,wald,0.933,0.932808564,1000,0.001
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,20,wilson,0.968,0.9692729183,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,50,wald,0.936,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,50,wilson,0.949,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,50,wald,0.936,0.9414199864,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,50,wilson,0.946,0.9482152919,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,100,wald,0.963,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,100,wilson,0.963,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,100,wald,0.968,0.9532488329,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,100,wilson,0.966,0.9547390061,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,200,wald,0.959,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,200,wilson,0.955,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,200,wald,0.953,0.9455168135,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,200,wilson,0.955,0.9474945991,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,1000,wald,0.941,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,1000,wilson,0.942,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,1000,wald,0.939,0.9465522044,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,1000,wilson,0.942,0.9506791027,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,10000,wald,0.955,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,equity,0.657983996,10000,wilson,0.958,,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,10000,wald,0.953,0.9499136318,1000,0
+"AsAh v KQs v 77:0.5, 88 | preflop",multiway,win,0.657063193,10000,wilson,0.953,0.9499136318,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,10,wald,0.943,,1000,0.009
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,10,wilson,0.973,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,10,wald,0.944,0.9420541074,1000,0.01
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,10,wilson,0.974,0.9814457856,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,20,wald,0.939,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,20,wilson,0.973,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,20,wald,0.94,0.9288271654,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,20,wilson,0.973,0.9627566802,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,50,wald,0.955,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,50,wilson,0.944,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,50,wald,0.957,0.9564922272,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,50,wilson,0.944,0.9402799512,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,100,wald,0.944,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,100,wilson,0.943,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,100,wald,0.941,0.9448257884,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,100,wilson,0.943,0.9477236243,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,200,wald,0.952,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,200,wilson,0.957,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,200,wald,0.953,0.9478771413,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,200,wilson,0.952,0.948394389,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,1000,wald,0.941,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,1000,wilson,0.943,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,1000,wald,0.943,0.950899336,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,1000,wilson,0.943,0.950899336,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,10000,wald,0.931,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,equity,0.4029698355,10000,wilson,0.932,,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,10000,wald,0.927,0.9497879519,1000,0
+"AhKh v QQ v JTs, T9s:0.5 | preflop",multiway,win,0.401840915,10000,wilson,0.927,0.9497879519,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,10,wald,0.957,,1000,0.004
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,10,wilson,0.957,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,10,wald,0.957,0.9492752429,1000,0.004
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,10,wilson,0.957,0.9492752429,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,20,wald,0.928,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,20,wilson,0.965,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,20,wald,0.926,0.9237916811,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,20,wilson,0.965,0.9596501225,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,50,wald,0.94,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,50,wilson,0.957,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,50,wald,0.937,0.9342876449,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,50,wilson,0.957,0.9544273571,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,100,wald,0.954,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,100,wilson,0.948,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,100,wald,0.947,0.9442525964,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,100,wilson,0.947,0.9442525964,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,200,wald,0.952,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,200,wilson,0.954,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,200,wald,0.955,0.9534580998,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,200,wilson,0.955,0.9534580998,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,1000,wald,0.959,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,1000,wilson,0.959,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,1000,wald,0.959,0.9511375661,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,1000,wilson,0.956,0.9474676185,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,10000,wald,0.962,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,equity,0.4520701745,10000,wilson,0.963,,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,10000,wald,0.962,0.9499281433,1000,0
+"TsTc v AKo:0.5, AQs v 55 | preflop",multiway,win,0.45104541,10000,wilson,0.962,0.9499311257,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,10,wald,0.94,,1000,0.003
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,10,wilson,0.94,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,10,wald,0.94,0.9464425525,1000,0.003
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,10,wilson,0.94,0.9464425525,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,20,wald,0.938,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,20,wilson,0.938,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,20,wald,0.938,0.9325048157,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,20,wilson,0.938,0.9325048157,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,50,wald,0.931,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,50,wilson,0.952,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,50,wald,0.931,0.93862264,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,50,wilson,0.952,0.9555631659,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,100,wald,0.936,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,100,wilson,0.954,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,100,wald,0.936,0.9459680824,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,100,wilson,0.954,0.9580044277,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,200,wald,0.952,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,200,wilson,0.945,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,200,wald,0.952,0.9555476321,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,200,wilson,0.945,0.9473564924,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,1000,wald,0.952,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,1000,wilson,0.952,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,1000,wald,0.952,0.9496693494,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,1000,wilson,0.952,0.9496693494,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,10000,wald,0.95,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,equity,0.4161129568,10000,wilson,0.947,,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,10000,wald,0.95,0.9509199623,1000,0
+AcAd v KhQh v 76s | 9h8h2s,multiway,win,0.4161129568,10000,wilson,0.947,0.9497453517,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,10,wald,0.894,,1000,0.004
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,10,wilson,0.959,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,10,wald,0.894,0.898966643,1000,0.004
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,10,wilson,0.959,0.9498279142,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,20,wald,0.93,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,20,wilson,0.938,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,20,wald,0.93,0.9151046907,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,20,wilson,0.938,0.9371874264,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,50,wald,0.955,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,50,wilson,0.941,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,50,wald,0.955,0.9582845074,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,50,wilson,0.941,0.9428403024,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,100,wald,0.927,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,100,wilson,0.935,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,100,wald,0.927,0.9359346283,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,100,wilson,0.935,0.9501075574,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,200,wald,0.95,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,200,wilson,0.95,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,200,wald,0.95,0.9495225758,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,200,wilson,0.95,0.950856481,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,1000,wald,0.944,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,1000,wilson,0.949,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,1000,wald,0.944,0.9491768314,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,1000,wilson,0.949,0.9530398937,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,10000,wald,0.951,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,equity,0.380952381,10000,wilson,0.95,,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,10000,wald,0.951,0.9507621918,1000,0
+"AsKs v QQ, JJ:0.5 v 87s | Qs7d2s",multiway,win,0.380952381,10000,wilson,0.95,0.9495713093,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,10,wald,0.871,,1000,0.023
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,10,wilson,0.957,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,10,wald,0.871,0.8783081964,1000,0.023
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,10,wilson,0.957,0.9627690792,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,20,wald,0.93,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,20,wilson,0.95,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,20,wald,0.93,0.9284010652,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,20,wilson,0.95,0.9436387958,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,50,wald,0.95,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,50,wilson,0.95,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,50,wald,0.95,0.9495248055,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,50,wilson,0.95,0.9495248055,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,100,wald,0.935,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,100,wilson,0.951,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,100,wald,0.935,0.9396256137,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,100,wilson,0.951,0.9439376892,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,200,wald,0.945,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,200,wilson,0.945,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,200,wald,0.945,0.9485186322,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,200,wilson,0.945,0.9485186322,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,1000,wald,0.942,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,1000,wilson,0.946,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,1000,wald,0.942,0.9476947933,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,1000,wilson,0.946,0.9518225448,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,10000,wald,0.941,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,equity,0.3358250277,10000,wilson,0.941,,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,10000,wald,0.941,0.9498208356,1000,0
+"KdKc v AhQh v JJ:0.4, AJs | Jd8h3h",multiway,win,0.3358250277,10000,wilson,0.941,0.9498418307,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,10,wald,0.955,,1000,0.035
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,10,wilson,0.928,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,10,wald,0.955,0.9558687276,1000,0.035
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,10,wilson,0.928,0.9283029108,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,20,wald,0.932,,1000,0.001
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,20,wilson,0.951,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,20,wald,0.932,0.9380508181,1000,0.001
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,20,wilson,0.951,0.9568446748,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,50,wald,0.948,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,50,wilson,0.966,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,50,wald,0.948,0.9405277415,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,50,wilson,0.966,0.9606667776,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,100,wald,0.947,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,100,wilson,0.949,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,100,wald,0.947,0.9374484328,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,100,wilson,0.949,0.9421902269,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,200,wald,0.956,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,200,wilson,0.956,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,200,wald,0.956,0.9495465931,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,200,wilson,0.956,0.9510529195,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,1000,wald,0.939,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,1000,wilson,0.939,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,1000,wald,0.939,0.951078451,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,1000,wilson,0.939,0.9511698526,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,10000,wald,0.943,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,equity,0.2808539436,10000,wilson,0.942,,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,10000,wald,0.943,0.9497435615,1000,0
+"JhTh v AA v 99, 22:0.5 | 9c8h2d",multiway,win,0.2808539436,10000,wilson,0.942,0.9497890238,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,10,wald,0.417,,1000,0.579
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,10,wilson,0.98,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,10,wald,0.417,0.445014538,1000,0.579
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,10,wilson,0.98,0.983214566,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,20,wald,0.676,,1000,0.324
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,20,wilson,0.979,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,20,wald,0.676,0.693216305,1000,0.324
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,20,wilson,0.979,0.974798221,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,50,wald,0.938,,1000,0.057
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,50,wilson,0.973,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,50,wald,0.938,0.9461673813,1000,0.057
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,50,wilson,0.973,0.9764456933,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,100,wald,0.932,,1000,0.001
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,100,wilson,0.951,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,100,wald,0.932,0.9266258319,1000,0.001
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,100,wilson,0.951,0.9521200839,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,200,wald,0.933,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,200,wilson,0.931,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,200,wald,0.933,0.9329581974,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,200,wilson,0.931,0.9346064723,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,1000,wald,0.959,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,1000,wilson,0.959,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,1000,wald,0.959,0.9475474334,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,1000,wilson,0.959,0.943373247,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,10000,wald,0.949,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,equity,0.9425242693,10000,wilson,0.946,,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,10000,wald,0.949,0.9514019321,1000,0
+"7s7d v AK:0.3, KQs v A5s | Kh7c5s",multiway,win,0.9425242693,10000,wilson,0.946,0.9494520892,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,10,wald,0.888,,1000,0.001
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,10,wilson,0.935,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,10,wald,0.888,0.8876911809,1000,0.001
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,10,wilson,0.935,0.9433840627,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,20,wald,0.92,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,20,wilson,0.92,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,20,wald,0.92,0.9290544573,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,20,wilson,0.92,0.9290544573,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,50,wald,0.943,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,50,wilson,0.943,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,50,wald,0.943,0.9353187218,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,50,wilson,0.943,0.9353187218,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,100,wald,0.94,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,100,wilson,0.94,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,100,wald,0.94,0.9433150214,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,100,wilson,0.94,0.9433150214,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,200,wald,0.939,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,200,wilson,0.939,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,200,wald,0.939,0.9442246397,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,200,wilson,0.939,0.9442246397,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,1000,wald,0.937,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,1000,wilson,0.937,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,1000,wald,0.937,0.9503182823,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,1000,wilson,0.937,0.9503182823,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,10000,wald,0.952,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,equity,0.4795731707,10000,wilson,0.952,,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,10000,wald,0.952,0.9501981822,1000,0
+QsQd v AsKh v JcJd v T9s | 8s6h2c,multiway,win,0.4795731707,10000,wilson,0.952,0.9501981822,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,10,wald,0.935,,1000,0.042
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,10,wilson,0.977,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,10,wald,0.935,0.9271680916,1000,0.042
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,10,wilson,0.977,0.9753715734,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,20,wald,0.915,,1000,0.002
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,20,wilson,0.961,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,20,wald,0.915,0.9067223715,1000,0.002
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,20,wilson,0.961,0.96211845,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,50,wald,0.967,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,50,wilson,0.977,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,50,wald,0.967,0.9467137445,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,50,wilson,0.977,0.9649057184,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,100,wald,0.957,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,100,wilson,0.966,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,100,wald,0.957,0.9439712202,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,100,wilson,0.966,0.9475364381,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,200,wald,0.942,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,200,wilson,0.954,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,200,wald,0.942,0.9429608803,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,200,wilson,0.954,0.946895328,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,1000,wald,0.958,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,1000,wilson,0.957,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,1000,wald,0.958,0.9475870529,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,1000,wilson,0.957,0.9480329345,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,10000,wald,0.942,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,equity,0.261572536,10000,wilson,0.942,,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,10000,wald,0.942,0.9496092771,1000,0
+"AhJh v KsKd v QTs:0.5, 98s | Kh9h4d",multiway,win,0.261572536,10000,wilson,0.942,0.9496341547,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,10,wald,0.909,,1000,0.079
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,10,wilson,0.944,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,10,wald,0.909,0.9091998478,1000,0.079
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,10,wilson,0.944,0.9488892507,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,20,wald,0.94,,1000,0.005
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,20,wilson,0.976,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,20,wald,0.94,0.9365992406,1000,0.005
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,20,wilson,0.976,0.9730132667,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,50,wald,0.932,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,50,wilson,0.939,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,50,wald,0.932,0.9310614153,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,50,wilson,0.939,0.9395803468,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,100,wald,0.929,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,100,wilson,0.937,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,100,wald,0.929,0.9380475649,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,100,wilson,0.937,0.9462171342,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,200,wald,0.945,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,200,wilson,0.949,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,200,wald,0.945,0.9447604574,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,200,wilson,0.949,0.9494242294,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,1000,wald,0.938,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,1000,wilson,0.943,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,1000,wald,0.938,0.951277465,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,1000,wilson,0.943,0.9515615576,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,10000,wald,0.945,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,equity,0.2236987818,10000,wilson,0.946,,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,10000,wald,0.945,0.9494567421,1000,0
+5c5d v AsKs v QhJh | Ts9s2h,multiway,win,0.2236987818,10000,wilson,0.946,0.9495146586,1000,0
